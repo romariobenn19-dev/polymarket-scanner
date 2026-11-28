@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-389.5 hours, 2026-11-12 16:57:15 → 2026-11-28 22:29:46 UTC, budget $100
+390.0 hours, 2026-11-12 16:57:15 → 2026-11-28 22:59:56 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+9.55 |
+| Rewards earned | $+9.59 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.57 |
-| **Net result** | **$+7.98** (+8.0%) |
+| **Net result** | **$+8.02** (+8.0%) |
 | At this rate, per day | $+0.49 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -25,7 +25,7 @@
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
-| Iran leadership change by June 30, 2027? | $0.159 | 0 | 3.9% |
+| Iran leadership change by June 30, 2027? | $0.190 | 0 | 3.8% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.097 | 0 | 2.7% |
@@ -41,6 +41,7 @@
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.061 | 0 | 4.7% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.054 | 0 | 5.9% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.053 | 0 | 2.5% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.050 | 0 | 2.1% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.050 | 0 | 3.2% |
@@ -53,7 +54,6 @@
 | Will Alibaba have the best Chinese AI model at the end of November 202 | $0.041 | 0 | 9.8% |
 | Will Morgan Wallen be the Billboard #1 top artist in 2026? | $0.041 | 0 | 2.1% |
 | Callum Turner announced as next James Bond? | $0.040 | 0 | 4.9% |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.040 | 0 | 5.7% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.038 | 0 | 1.3% |
 | Will Chovy win Worlds 2026 Finals MVP? | $0.038 | 0 | 5.5% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
@@ -71,7 +71,7 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
 
-50 times it pulled its orders for safety (fast move or other makers leaving).
+52 times it pulled its orders for safety (fast move or other makers leaving).
 
 6 paper fills (price moved through our order).
 
