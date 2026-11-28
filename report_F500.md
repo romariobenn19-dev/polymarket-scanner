@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-108.1 hours, 2026-11-24 09:52:24 → 2026-11-28 21:59:00 UTC, budget $500
+108.6 hours, 2026-11-24 09:52:24 → 2026-11-28 22:29:47 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+12.30 |
+| Rewards earned | $+12.44 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-0.57 |
-| **Net result** | **$+11.73** (+2.3%) |
-| At this rate, per day | $+2.60 |
+| **Net result** | **$+11.87** (+2.4%) |
+| At this rate, per day | $+2.62 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -15,7 +15,7 @@
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
-| Will the Iranian regime fall before 2028? | $1.836 | 2 | 3.5% |
+| Will the Iranian regime fall before 2028? | $1.864 | 2 | 3.5% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.617 | 0 | 0.6% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.570 | 0 | 0.8% |
@@ -27,9 +27,9 @@
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.309 | 2 | 4.7% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
+| Iran leadership change by June 30, 2027? | $0.260 | 0 | 4.3% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.232 | 0 | 0.4% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.230 | 0 | 0.6% |
-| Iran leadership change by June 30, 2027? | $0.224 | 0 | 4.4% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.222 | 0 | 0.3% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.211 | 0 | 3.3% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
@@ -52,8 +52,10 @@
 | Will Magdalena Andersson be the next Prime Minister of Sweden? | $0.051 | 0 | 1.2% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.047 | 0 | 2.6% |
+| Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.041 | 0 | 6.9% |
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.031 | 0 | 6.6% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 
 37 times it pulled its orders for safety (fast move or other makers leaving).
