@@ -1,27 +1,27 @@
 # Rewards bot: paper results
 
-123.0 hours, 2026-11-24 09:52:24 → 2026-11-29 12:52:36 UTC, budget $500
+131.1 hours, 2026-11-24 09:52:24 → 2026-11-29 20:59:14 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+15.03 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-1.14 |
-| **Net result** | **$+13.88** (+2.8%) |
-| At this rate, per day | $+2.71 |
-| Still holding (at midpoint) | $41.75 |
+| Rewards earned | $+15.16 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-1.39 |
+| **Net result** | **$+13.77** (+2.8%) |
+| At this rate, per day | $+2.52 |
+| Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
 
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
-| Will the Iranian regime fall before 2028? | $2.312 | 2 | 3.5% |
+| Will the Iranian regime fall before 2028? | $2.343 | 2 | 3.5% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
-| Iran leadership change by June 30, 2027? | $0.876 | 1 | 3.7% |
+| Iran leadership change by June 30, 2027? | $0.876 | 2 | 3.7% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.617 | 0 | 0.6% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $0.602 | 0 | 0.8% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $0.570 | 0 | 0.8% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.486 | 2 | 3.4% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
@@ -32,6 +32,7 @@
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.234 | 0 | 0.2% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.232 | 0 | 0.4% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.211 | 0 | 3.3% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.202 | 0 | 1.6% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.201 | 0 | 4.4% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
@@ -39,7 +40,6 @@
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.6% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.135 | 0 | 1.4% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.131 | 0 | 1.0% |
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.120 | 0 | 1.6% |
@@ -62,8 +62,8 @@
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.017 | 0 | 1.5% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
 
-52 times it pulled its orders for safety (fast move or other makers leaving).
+54 times it pulled its orders for safety (fast move or other makers leaving).
 
-11 paper fills (price moved through our order).
+12 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._
