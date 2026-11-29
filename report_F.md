@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-404.7 hours, 2026-11-12 15:14:49 → 2026-11-29 11:54:16 UTC, budget $50
+405.2 hours, 2026-11-12 15:14:49 → 2026-11-29 12:24:26 UTC, budget $50
 
 | | |
 |---|---|
 | Rewards earned | $+1.49 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.04** (+0.1%) |
+| **Net result** | **$+0.05** (+0.1%) |
 | At this rate, per day | $+0.00 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -38,6 +38,7 @@
 | Will Google be the best AI lab on January 15, 2027? | $0.014 | 0 | 8.3% |
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
+| Will Riyadh airport be closed by December 15, 2026? | $0.003 | 0 | 14.6% |
 
 27 times it pulled its orders for safety (fast move or other makers leaving).
 

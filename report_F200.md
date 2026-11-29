@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-402.9 hours, 2026-11-12 16:57:15 → 2026-11-29 11:54:09 UTC, budget $200
+403.5 hours, 2026-11-12 16:57:15 → 2026-11-29 12:24:22 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+16.52 |
+| Rewards earned | $+16.61 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-2.57 |
-| **Net result** | **$+13.95** (+7.0%) |
-| At this rate, per day | $+0.83 |
+| **Net result** | **$+14.04** (+7.0%) |
+| At this rate, per day | $+0.84 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -17,8 +17,8 @@
 | Will the Iranian regime fall before 2028? | $2.212 | 2 | 5.4% |
 | Cuban regime falls by June 30, 2027? | $2.167 | 0 | 10.5% |
 | Will Russia invade another country by December 31, 2027? | $1.798 | 2 | 4.0% |
+| Iran leadership change by June 30, 2027? | $0.723 | 0 | 3.5% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
-| Iran leadership change by June 30, 2027? | $0.659 | 0 | 3.4% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.474 | 2 | 3.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.454 | 0 | 0.7% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.416 | 0 | 2.6% |
@@ -42,9 +42,9 @@
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.7% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.134 | 0 | 1.2% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.134 | 0 | 3.7% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.106 | 0 | 1.1% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
 | GTA VI Online released by June 30, 2027? | $0.097 | 0 | 0.5% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
@@ -82,8 +82,9 @@
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.009 | 0 | 0.3% |
+| Will Anthropic have a #1 AI model by December 31, 2026? | $0.001 | 0 | 2.1% |
 
-57 times it pulled its orders for safety (fast move or other makers leaving).
+58 times it pulled its orders for safety (fast move or other makers leaving).
 
 8 paper fills (price moved through our order).
 

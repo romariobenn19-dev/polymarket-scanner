@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-402.9 hours, 2026-11-12 16:57:15 → 2026-11-29 11:54:10 UTC, budget $100
+403.5 hours, 2026-11-12 16:57:15 → 2026-11-29 12:24:25 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+9.96 |
+| Rewards earned | $+10.03 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.57 |
-| **Net result** | **$+8.39** (+8.4%) |
+| **Net result** | **$+8.46** (+8.5%) |
 | At this rate, per day | $+0.50 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -18,7 +18,7 @@
 | Will Russia invade another country by December 31, 2027? | $1.246 | 0 | 4.0% |
 | Will the Iranian regime fall before 2028? | $1.111 | 2 | 5.8% |
 | Another GTA VI trailer released by November 30? | $0.822 | 0 | 4.0% |
-| Iran leadership change by June 30, 2027? | $0.525 | 0 | 3.4% |
+| Iran leadership change by June 30, 2027? | $0.590 | 0 | 3.6% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.309 | 2 | 4.8% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
@@ -71,8 +71,9 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
+| Will Riyadh airport be closed by December 15, 2026? | $0.003 | 0 | 14.0% |
 
-54 times it pulled its orders for safety (fast move or other makers leaving).
+55 times it pulled its orders for safety (fast move or other makers leaving).
 
 6 paper fills (price moved through our order).
 
