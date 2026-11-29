@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-118.5 hours, 2026-11-24 09:52:24 → 2026-11-29 08:22:39 UTC, budget $500
+119.0 hours, 2026-11-24 09:52:24 → 2026-11-29 08:53:07 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+13.57 |
+| Rewards earned | $+13.70 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-0.89 |
-| **Net result** | **$+12.67** (+2.5%) |
-| At this rate, per day | $+2.57 |
+| **Net result** | **$+12.81** (+2.6%) |
+| At this rate, per day | $+2.58 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -15,16 +15,16 @@
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
-| Will the Iranian regime fall before 2028? | $2.123 | 2 | 3.5% |
+| Will the Iranian regime fall before 2028? | $2.152 | 2 | 3.5% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
+| Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.661 | 0 | 3.3% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.617 | 0 | 0.6% |
-| Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.612 | 0 | 3.3% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.570 | 0 | 0.8% |
-| Iran leadership change by June 30, 2027? | $0.533 | 0 | 3.7% |
+| Iran leadership change by June 30, 2027? | $0.563 | 0 | 3.7% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.396 | 2 | 4.2% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.366 | 2 | 4.3% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |

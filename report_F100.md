@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-399.4 hours, 2026-11-12 16:57:15 → 2026-11-29 08:22:35 UTC, budget $100
+399.9 hours, 2026-11-12 16:57:15 → 2026-11-29 08:53:03 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+9.85 |
+| Rewards earned | $+9.89 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.57 |
-| **Net result** | **$+8.28** (+8.3%) |
+| **Net result** | **$+8.32** (+8.3%) |
 | At this rate, per day | $+0.50 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -18,7 +18,7 @@
 | Will Russia invade another country by December 31, 2027? | $1.246 | 0 | 4.0% |
 | Will the Iranian regime fall before 2028? | $1.111 | 2 | 5.8% |
 | Another GTA VI trailer released by November 30? | $0.822 | 0 | 4.0% |
-| Iran leadership change by June 30, 2027? | $0.432 | 0 | 3.5% |
+| Iran leadership change by June 30, 2027? | $0.462 | 0 | 3.4% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.309 | 2 | 4.8% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
@@ -38,10 +38,10 @@
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.064 | 0 | 0.5% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.062 | 0 | 4.4% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.061 | 0 | 4.7% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.054 | 0 | 5.9% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.053 | 0 | 2.5% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.050 | 0 | 2.1% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.050 | 0 | 3.2% |
