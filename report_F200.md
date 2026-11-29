@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-401.4 hours, 2026-11-12 16:57:15 → 2026-11-29 10:23:38 UTC, budget $200
+401.9 hours, 2026-11-12 16:57:15 → 2026-11-29 10:53:50 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+16.39 |
+| Rewards earned | $+16.44 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-2.57 |
-| **Net result** | **$+13.82** (+6.9%) |
+| **Net result** | **$+13.87** (+6.9%) |
 | At this rate, per day | $+0.83 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -59,6 +59,7 @@
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.071 | 0 | 5.6% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.068 | 0 | 5.8% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.066 | 0 | 1.2% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
@@ -78,7 +79,6 @@
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.024 | 0 | 0.2% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.018 | 0 | 1.0% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.009 | 0 | 0.3% |
