@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-412.0 hours, 2026-11-12 16:57:15 → 2026-11-29 20:59:10 UTC, budget $200
+412.5 hours, 2026-11-12 16:57:15 → 2026-11-29 21:29:04 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+16.73 |
+| Rewards earned | $+16.77 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.07 |
-| **Net result** | **$+13.66** (+6.8%) |
+| **Net result** | **$+13.70** (+6.8%) |
 | At this rate, per day | $+0.80 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -20,9 +20,9 @@
 | Iran leadership change by June 30, 2027? | $0.788 | 2 | 3.7% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.474 | 2 | 3.8% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $0.457 | 0 | 0.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.454 | 0 | 0.7% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.416 | 0 | 2.6% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $0.415 | 0 | 0.8% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.411 | 0 | 2.5% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.410 | 0 | 3.1% |
 | GTA VI Online released by March 31, 2027? | $0.384 | 0 | 0.8% |
