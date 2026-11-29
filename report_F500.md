@@ -1,29 +1,29 @@
 # Rewards bot: paper results
 
-119.0 hours, 2026-11-24 09:52:24 → 2026-11-29 08:53:07 UTC, budget $500
+119.5 hours, 2026-11-24 09:52:24 → 2026-11-29 09:23:20 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+13.70 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-0.89 |
-| **Net result** | **$+12.81** (+2.6%) |
-| At this rate, per day | $+2.58 |
-| Still holding (at midpoint) | $0.00 |
+| Rewards earned | $+13.84 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-22.89 |
+| **Net result** | **$-9.05** (-1.8%) |
+| At this rate, per day | $-1.82 |
+| Still holding (at midpoint) | $126.00 |
 
 ## Markets quoted
 
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
+| Will the Iranian regime fall before 2028? | $2.178 | 2 | 3.5% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
-| Will the Iranian regime fall before 2028? | $2.152 | 2 | 3.5% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
-| Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.661 | 0 | 3.3% |
+| Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.719 | 1 | 3.3% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.617 | 0 | 0.6% |
+| Iran leadership change by June 30, 2027? | $0.589 | 0 | 3.6% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.570 | 0 | 0.8% |
-| Iran leadership change by June 30, 2027? | $0.563 | 0 | 3.7% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.396 | 2 | 4.2% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.422 | 2 | 4.0% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
@@ -59,8 +59,8 @@
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
 
-44 times it pulled its orders for safety (fast move or other makers leaving).
+45 times it pulled its orders for safety (fast move or other makers leaving).
 
-8 paper fills (price moved through our order).
+9 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._
