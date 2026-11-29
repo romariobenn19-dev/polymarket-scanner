@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-392.1 hours, 2026-11-12 16:57:15 → 2026-11-29 01:00:38 UTC, budget $200
+392.5 hours, 2026-11-12 16:57:15 → 2026-11-29 01:28:52 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+15.97 |
+| Rewards earned | $+16.01 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-2.57 |
-| **Net result** | **$+13.40** (+6.7%) |
+| **Net result** | **$+13.44** (+6.7%) |
 | At this rate, per day | $+0.82 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -22,9 +22,9 @@
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.416 | 0 | 2.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.411 | 0 | 2.5% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.410 | 0 | 3.1% |
+| Iran leadership change by June 30, 2027? | $0.403 | 0 | 3.3% |
 | GTA VI Online released by March 31, 2027? | $0.384 | 0 | 0.8% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.383 | 0 | 0.8% |
-| Iran leadership change by June 30, 2027? | $0.380 | 0 | 3.3% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.312 | 0 | 1.4% |
@@ -57,11 +57,11 @@
 | JD Vance Republican nomination odds leader on March 31? | $0.075 | 0 | 3.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.074 | 2 | 6.1% |
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.071 | 0 | 5.6% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.068 | 0 | 5.8% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.057 | 0 | 6.0% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.050 | 0 | 3.4% |
@@ -83,7 +83,7 @@
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.009 | 0 | 0.3% |
 
-56 times it pulled its orders for safety (fast move or other makers leaving).
+57 times it pulled its orders for safety (fast move or other makers leaving).
 
 8 paper fills (price moved through our order).
 
