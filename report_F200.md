@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-402.4 hours, 2026-11-12 16:57:15 → 2026-11-29 11:24:00 UTC, budget $200
+402.9 hours, 2026-11-12 16:57:15 → 2026-11-29 11:54:09 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+16.46 |
+| Rewards earned | $+16.52 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-2.57 |
-| **Net result** | **$+13.89** (+6.9%) |
+| **Net result** | **$+13.95** (+7.0%) |
 | At this rate, per day | $+0.83 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -18,7 +18,7 @@
 | Cuban regime falls by June 30, 2027? | $2.167 | 0 | 10.5% |
 | Will Russia invade another country by December 31, 2027? | $1.798 | 2 | 4.0% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
-| Iran leadership change by June 30, 2027? | $0.622 | 0 | 3.3% |
+| Iran leadership change by June 30, 2027? | $0.659 | 0 | 3.4% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.474 | 2 | 3.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.454 | 0 | 0.7% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.416 | 0 | 2.6% |
@@ -44,13 +44,13 @@
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.7% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.134 | 0 | 3.7% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.106 | 0 | 1.1% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
 | GTA VI Online released by June 30, 2027? | $0.097 | 0 | 0.5% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.088 | 0 | 1.5% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.087 | 0 | 2.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.084 | 0 | 1.1% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.084 | 0 | 1.9% |
 | Tesla and SpaceX merger officially announced by December 31? | $0.081 | 0 | 1.3% |
 | Will it be confirmed that a software or configuration error caused the | $0.076 | 0 | 2.9% |

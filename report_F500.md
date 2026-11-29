@@ -1,24 +1,24 @@
 # Rewards bot: paper results
 
-121.5 hours, 2026-11-24 09:52:24 → 2026-11-29 11:24:02 UTC, budget $500
+122.0 hours, 2026-11-24 09:52:24 → 2026-11-29 11:54:15 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+14.61 |
+| Rewards earned | $+14.73 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-0.89 |
-| **Net result** | **$+13.72** (+2.7%) |
-| At this rate, per day | $+2.71 |
+| **Net result** | **$+13.84** (+2.8%) |
+| At this rate, per day | $+2.72 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
 
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
-| Will the Iranian regime fall before 2028? | $2.250 | 2 | 3.5% |
+| Will the Iranian regime fall before 2028? | $2.283 | 2 | 3.5% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
-| Iran leadership change by June 30, 2027? | $0.710 | 0 | 3.5% |
+| Iran leadership change by June 30, 2027? | $0.747 | 0 | 3.5% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.617 | 0 | 0.6% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.570 | 0 | 0.8% |
@@ -45,17 +45,17 @@
 | JD Vance Republican nomination odds leader on March 31? | $0.108 | 0 | 1.7% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.083 | 0 | 3.8% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.082 | 0 | 1.4% |
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.071 | 0 | 1.6% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.060 | 0 | 1.5% |
+| Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.066 | 0 | 0.9% |
 | Netanyahu out by June 30, 2027? | $0.058 | 0 | 1.9% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.056 | 0 | 2.0% |
 | Will Magdalena Andersson be the next Prime Minister of Sweden? | $0.051 | 0 | 1.2% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.047 | 0 | 2.6% |
-| Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.036 | 0 | 0.7% |
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
