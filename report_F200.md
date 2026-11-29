@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-391.6 hours, 2026-11-12 16:57:15 → 2026-11-29 00:30:26 UTC, budget $200
+392.1 hours, 2026-11-12 16:57:15 → 2026-11-29 01:00:38 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+15.93 |
+| Rewards earned | $+15.97 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-2.57 |
-| **Net result** | **$+13.36** (+6.7%) |
+| **Net result** | **$+13.40** (+6.7%) |
 | At this rate, per day | $+0.82 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -24,7 +24,7 @@
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.410 | 0 | 3.1% |
 | GTA VI Online released by March 31, 2027? | $0.384 | 0 | 0.8% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.383 | 0 | 0.8% |
-| Iran leadership change by June 30, 2027? | $0.347 | 0 | 3.4% |
+| Iran leadership change by June 30, 2027? | $0.380 | 0 | 3.3% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.312 | 0 | 1.4% |
@@ -61,9 +61,9 @@
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.057 | 0 | 6.0% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.056 | 0 | 6.0% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.050 | 0 | 3.4% |
 | Russia x Ukraine ceasefire agreement by December 31, 2027? | $0.050 | 0 | 3.7% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
@@ -79,11 +79,11 @@
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.017 | 0 | 1.0% |
+| Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
-| Claude 6 released by March 31, 2027? | $0.013 | 0 | 1.4% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.009 | 0 | 0.3% |
 
-55 times it pulled its orders for safety (fast move or other makers leaving).
+56 times it pulled its orders for safety (fast move or other makers leaving).
 
 8 paper fills (price moved through our order).
 

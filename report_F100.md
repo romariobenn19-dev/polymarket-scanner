@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-391.6 hours, 2026-11-12 16:57:15 → 2026-11-29 00:30:28 UTC, budget $100
+392.1 hours, 2026-11-12 16:57:15 → 2026-11-29 01:00:36 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+9.73 |
+| Rewards earned | $+9.76 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.57 |
-| **Net result** | **$+8.16** (+8.2%) |
+| **Net result** | **$+8.19** (+8.2%) |
 | At this rate, per day | $+0.50 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -19,7 +19,7 @@
 | Will the Iranian regime fall before 2028? | $1.111 | 2 | 5.8% |
 | Another GTA VI trailer released by November 30? | $0.822 | 0 | 4.0% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
-| Iran leadership change by June 30, 2027? | $0.312 | 0 | 3.8% |
+| Iran leadership change by June 30, 2027? | $0.345 | 0 | 3.7% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.309 | 2 | 4.8% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.258 | 0 | 0.5% |
@@ -67,12 +67,12 @@
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.028 | 0 | 1.4% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.027 | 0 | 1.9% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.023 | 0 | 1.6% |
+| Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
-| Claude 6 released by March 31, 2027? | $0.013 | 0 | 1.4% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
 
-53 times it pulled its orders for safety (fast move or other makers leaving).
+54 times it pulled its orders for safety (fast move or other makers leaving).
 
 6 paper fills (price moved through our order).
 
