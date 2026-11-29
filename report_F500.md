@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-122.5 hours, 2026-11-24 09:52:24 → 2026-11-29 12:24:26 UTC, budget $500
+123.0 hours, 2026-11-24 09:52:24 → 2026-11-29 12:52:36 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+14.89 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-0.89 |
-| **Net result** | **$+14.00** (+2.8%) |
-| At this rate, per day | $+2.74 |
-| Still holding (at midpoint) | $0.00 |
+| Rewards earned | $+15.03 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-1.14 |
+| **Net result** | **$+13.88** (+2.8%) |
+| At this rate, per day | $+2.71 |
+| Still holding (at midpoint) | $41.75 |
 
 ## Markets quoted
 
@@ -17,7 +17,7 @@
 | Will the Iranian regime fall before 2028? | $2.312 | 2 | 3.5% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
-| Iran leadership change by June 30, 2027? | $0.812 | 0 | 3.6% |
+| Iran leadership change by June 30, 2027? | $0.876 | 1 | 3.7% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.617 | 0 | 0.6% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
@@ -39,12 +39,12 @@
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.6% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.135 | 0 | 1.4% |
+| Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.131 | 0 | 1.0% |
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.120 | 0 | 1.6% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.111 | 0 | 1.4% |
 | Jon Ossoff 2028 presidential odds leader on December 31? | $0.109 | 0 | 1.8% |
 | JD Vance Republican nomination odds leader on March 31? | $0.108 | 0 | 1.7% |
-| Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.103 | 0 | 1.0% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.083 | 0 | 3.8% |
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
@@ -59,11 +59,11 @@
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
+| Will Anthropic have a #1 AI model by December 31, 2026? | $0.017 | 0 | 1.5% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
-| Will Anthropic have a #1 AI model by December 31, 2026? | $0.001 | 0 | 2.1% |
 
-51 times it pulled its orders for safety (fast move or other makers leaving).
+52 times it pulled its orders for safety (fast move or other makers leaving).
 
-10 paper fills (price moved through our order).
+11 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._

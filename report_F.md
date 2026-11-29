@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-405.2 hours, 2026-11-12 15:14:49 → 2026-11-29 12:24:26 UTC, budget $50
+405.6 hours, 2026-11-12 15:14:49 → 2026-11-29 12:52:37 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+1.49 |
+| Rewards earned | $+1.55 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.05** (+0.1%) |
-| At this rate, per day | $+0.00 |
+| **Net result** | **$+0.11** (+0.2%) |
+| At this rate, per day | $+0.01 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -20,6 +20,7 @@
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Re | $0.097 | 2 | 4.1% |
 | Will Gemini Krypton debut in the top 3 of the Text Arena leaderboard b | $0.070 | 0 | 8.0% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
+| Will Riyadh airport be closed by December 15, 2026? | $0.066 | 0 | 15.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.065 | 0 | 0.5% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
 | 17 or fewer votes for Chris Van Hollen for Senate Democratic Leader? | $0.054 | 0 | 10.0% |
@@ -38,7 +39,6 @@
 | Will Google be the best AI lab on January 15, 2027? | $0.014 | 0 | 8.3% |
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
-| Will Riyadh airport be closed by December 15, 2026? | $0.003 | 0 | 14.6% |
 
 27 times it pulled its orders for safety (fast move or other makers leaving).
 

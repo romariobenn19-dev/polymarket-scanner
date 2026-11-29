@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-403.5 hours, 2026-11-12 16:57:15 → 2026-11-29 12:24:25 UTC, budget $100
+403.9 hours, 2026-11-12 16:57:15 → 2026-11-29 12:52:37 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+10.03 |
+| Rewards earned | $+10.15 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.57 |
-| **Net result** | **$+8.46** (+8.5%) |
-| At this rate, per day | $+0.50 |
+| **Net result** | **$+8.58** (+8.6%) |
+| At this rate, per day | $+0.51 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -18,7 +18,7 @@
 | Will Russia invade another country by December 31, 2027? | $1.246 | 0 | 4.0% |
 | Will the Iranian regime fall before 2028? | $1.111 | 2 | 5.8% |
 | Another GTA VI trailer released by November 30? | $0.822 | 0 | 4.0% |
-| Iran leadership change by June 30, 2027? | $0.590 | 0 | 3.6% |
+| Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.309 | 2 | 4.8% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
@@ -37,6 +37,7 @@
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.070 | 0 | 3.6% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
+| Will Riyadh airport be closed by December 15, 2026? | $0.065 | 0 | 15.7% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.064 | 0 | 0.5% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.061 | 0 | 4.7% |
@@ -71,9 +72,8 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
-| Will Riyadh airport be closed by December 15, 2026? | $0.003 | 0 | 14.0% |
 
-55 times it pulled its orders for safety (fast move or other makers leaving).
+56 times it pulled its orders for safety (fast move or other makers leaving).
 
 6 paper fills (price moved through our order).
 
