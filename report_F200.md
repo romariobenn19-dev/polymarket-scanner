@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-414.0 hours, 2026-11-12 16:57:15 → 2026-11-29 22:59:55 UTC, budget $200
+414.5 hours, 2026-11-12 16:57:15 → 2026-11-29 23:30:07 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+17.10 |
+| Rewards earned | $+17.29 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.07 |
-| **Net result** | **$+14.03** (+7.0%) |
-| At this rate, per day | $+0.81 |
+| **Net result** | **$+14.22** (+7.1%) |
+| At this rate, per day | $+0.82 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -17,7 +17,7 @@
 | Will the Iranian regime fall before 2028? | $2.212 | 2 | 5.4% |
 | Cuban regime falls by June 30, 2027? | $2.167 | 0 | 10.5% |
 | Will Russia invade another country by December 31, 2027? | $1.798 | 2 | 4.0% |
-| Iran leadership change by June 30, 2027? | $0.918 | 2 | 3.7% |
+| Iran leadership change by June 30, 2027? | $0.962 | 2 | 3.7% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.474 | 2 | 3.8% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.458 | 0 | 0.8% |
@@ -26,6 +26,7 @@
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.411 | 0 | 2.5% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.410 | 0 | 3.1% |
 | GTA VI Online released by March 31, 2027? | $0.384 | 0 | 0.8% |
+| Next Israeli government formed by December 31, 2026? | $0.345 | 0 | 3.3% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.312 | 0 | 1.4% |
@@ -34,7 +35,6 @@
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.259 | 0 | 0.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
-| Next Israeli government formed by December 31, 2026? | $0.206 | 0 | 3.9% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.178 | 0 | 3.7% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.172 | 0 | 3.0% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |

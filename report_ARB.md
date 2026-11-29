@@ -1,12 +1,12 @@
 # Sum-to-one gaps (watch only, no trades)
 
-150 scans over 214.0 hours. A gap = buying 5 shares of every outcome costs under $0.99.
+151 scans over 214.5 hours. A gap = buying 5 shares of every outcome costs under $0.99.
 
 **Different markets with a gap: 20. Of those, settling within 14 days and not open to new outcomes: 3.**
 
 | Market | Outcomes | Best cost | Profit | Days to end | Yearly | New outcomes possible | Times seen |
 |---|---|---|---|---|---|---|---|
-| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 1330 | 3% | yes | 15 |
+| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 1330 | 3% | yes | 16 |
 | Maduro Prison Time? | 5 | $0.940 | 6.0% | 403 | 6% | no | 14 |
 | Next leader out of power before 2027? | 22 | $0.943 | 5.7% | 36 | 69% | no | 2 |
 | Gavin Newsom 2028 election exact outcome? | 4 | $0.944 | 5.6% | 717 | 3% | no | 7 |
@@ -21,9 +21,9 @@
 | Bank of Israel Decision in January? | 5 | $0.973 | 2.7% | 44 | 26% | no | 1 |
 | Japan Core-Core CPI YoY in 2026 | 6 | $0.973 | 2.7% | 129 | 8% | no | 12 |
 | How many tropical cyclones will make landfall in China  | 6 | $0.976 | 2.4% | 214 | 4% | no | 1 |
+| South Africa Annual Inflation 2026 | 10 | $0.977 | 2.3% | 52 | 18% | no | 7 |
 | Swiss National Bank Decision in June? | 5 | $0.977 | 2.3% | 216 | 4% | no | 1 |
 | Which Millennium Prize Problem will AI solve next? | 6 | $0.977 | 2.3% | 402 | 2% | no | 3 |
 | Largest private company end of November? | 10 | $0.977 | 2.3% | 10 | 129% | no | 2 |
-| South Africa Annual Inflation 2026 | 10 | $0.979 | 2.1% | 52 | 16% | no | 6 |
 | Swiss National Bank Decision in March? | 5 | $0.980 | 2.0% | 118 | 7% | no | 9 |
 
