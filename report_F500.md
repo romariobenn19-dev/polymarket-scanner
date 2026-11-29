@@ -1,29 +1,29 @@
 # Rewards bot: paper results
 
-120.0 hours, 2026-11-24 09:52:24 → 2026-11-29 09:53:30 UTC, budget $500
+120.5 hours, 2026-11-24 09:52:24 → 2026-11-29 10:23:44 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+13.91 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-22.89 |
-| **Net result** | **$-8.98** (-1.8%) |
-| At this rate, per day | $-1.80 |
-| Still holding (at midpoint) | $126.00 |
+| Rewards earned | $+13.98 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-3.89 |
+| **Net result** | **$+10.09** (+2.0%) |
+| At this rate, per day | $+2.01 |
+| Still holding (at midpoint) | $145.00 |
 
 ## Markets quoted
 
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
-| Will the Iranian regime fall before 2028? | $2.216 | 2 | 3.5% |
+| Will the Iranian regime fall before 2028? | $2.249 | 2 | 3.5% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
-| Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.719 | 1 | 3.3% |
+| Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.728 | 1 | 3.4% |
+| Iran leadership change by June 30, 2027? | $0.624 | 0 | 3.4% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.617 | 0 | 0.6% |
-| Iran leadership change by June 30, 2027? | $0.607 | 0 | 3.5% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.570 | 0 | 0.8% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.435 | 2 | 3.8% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.449 | 2 | 3.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
@@ -58,8 +58,10 @@
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
+| Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.000 | 0 | 0.5% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.000 | 0 | 0.5% |
 
-45 times it pulled its orders for safety (fast move or other makers leaving).
+46 times it pulled its orders for safety (fast move or other makers leaving).
 
 9 paper fills (price moved through our order).
 
