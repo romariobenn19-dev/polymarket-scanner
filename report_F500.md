@@ -1,29 +1,29 @@
 # Rewards bot: paper results
 
-119.5 hours, 2026-11-24 09:52:24 → 2026-11-29 09:23:20 UTC, budget $500
+120.0 hours, 2026-11-24 09:52:24 → 2026-11-29 09:53:30 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+13.84 |
+| Rewards earned | $+13.91 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-22.89 |
-| **Net result** | **$-9.05** (-1.8%) |
-| At this rate, per day | $-1.82 |
+| **Net result** | **$-8.98** (-1.8%) |
+| At this rate, per day | $-1.80 |
 | Still holding (at midpoint) | $126.00 |
 
 ## Markets quoted
 
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
-| Will the Iranian regime fall before 2028? | $2.178 | 2 | 3.5% |
+| Will the Iranian regime fall before 2028? | $2.216 | 2 | 3.5% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.719 | 1 | 3.3% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.617 | 0 | 0.6% |
-| Iran leadership change by June 30, 2027? | $0.589 | 0 | 3.6% |
+| Iran leadership change by June 30, 2027? | $0.607 | 0 | 3.5% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.570 | 0 | 0.8% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.422 | 2 | 4.0% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.435 | 2 | 3.8% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |

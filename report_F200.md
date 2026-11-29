@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-400.4 hours, 2026-11-12 16:57:15 → 2026-11-29 09:23:15 UTC, budget $200
+400.9 hours, 2026-11-12 16:57:15 → 2026-11-29 09:53:21 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+16.24 |
+| Rewards earned | $+16.32 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-2.57 |
-| **Net result** | **$+13.67** (+6.8%) |
+| **Net result** | **$+13.75** (+6.9%) |
 | At this rate, per day | $+0.82 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -18,9 +18,9 @@
 | Cuban regime falls by June 30, 2027? | $2.167 | 0 | 10.5% |
 | Will Russia invade another country by December 31, 2027? | $1.798 | 2 | 4.0% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
-| Iran leadership change by June 30, 2027? | $0.522 | 0 | 3.2% |
+| Iran leadership change by June 30, 2027? | $0.575 | 0 | 3.3% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.454 | 0 | 0.7% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.421 | 2 | 4.0% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.448 | 2 | 3.9% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.416 | 0 | 2.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.411 | 0 | 2.5% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.410 | 0 | 3.1% |
