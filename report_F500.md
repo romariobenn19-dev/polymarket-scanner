@@ -1,31 +1,31 @@
 # Rewards bot: paper results
 
-111.6 hours, 2026-11-24 09:52:24 → 2026-11-29 01:28:56 UTC, budget $500
+118.0 hours, 2026-11-24 09:52:24 → 2026-11-29 07:52:47 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+13.31 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-1.32 |
-| **Net result** | **$+11.99** (+2.4%) |
-| At this rate, per day | $+2.58 |
-| Still holding (at midpoint) | $102.75 |
+| Rewards earned | $+13.43 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-0.89 |
+| **Net result** | **$+12.54** (+2.5%) |
+| At this rate, per day | $+2.55 |
+| Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
 
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
-| Will the Iranian regime fall before 2028? | $2.051 | 2 | 3.5% |
-| Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 1 | 2.1% |
+| Will the Iranian regime fall before 2028? | $2.084 | 2 | 3.5% |
+| Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.617 | 0 | 0.6% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
+| Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.576 | 0 | 3.3% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.570 | 0 | 0.8% |
-| Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.548 | 0 | 3.4% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
-| Iran leadership change by June 30, 2027? | $0.469 | 0 | 3.8% |
+| Iran leadership change by June 30, 2027? | $0.498 | 0 | 3.7% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.309 | 2 | 4.7% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.338 | 2 | 4.5% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.242 | 0 | 0.6% |
@@ -59,8 +59,8 @@
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
 
-43 times it pulled its orders for safety (fast move or other makers leaving).
+44 times it pulled its orders for safety (fast move or other makers leaving).
 
-7 paper fills (price moved through our order).
+8 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._

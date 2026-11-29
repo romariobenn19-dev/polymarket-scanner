@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-392.5 hours, 2026-11-12 16:57:15 → 2026-11-29 01:28:52 UTC, budget $200
+398.9 hours, 2026-11-12 16:57:15 → 2026-11-29 07:52:39 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+16.01 |
+| Rewards earned | $+16.07 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-2.57 |
-| **Net result** | **$+13.44** (+6.7%) |
-| At this rate, per day | $+0.82 |
+| **Net result** | **$+13.50** (+6.7%) |
+| At this rate, per day | $+0.81 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -19,17 +19,17 @@
 | Will Russia invade another country by December 31, 2027? | $1.798 | 2 | 4.0% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.454 | 0 | 0.7% |
+| Iran leadership change by June 30, 2027? | $0.432 | 0 | 3.2% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.416 | 0 | 2.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.411 | 0 | 2.5% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.410 | 0 | 3.1% |
-| Iran leadership change by June 30, 2027? | $0.403 | 0 | 3.3% |
 | GTA VI Online released by March 31, 2027? | $0.384 | 0 | 0.8% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.383 | 0 | 0.8% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.337 | 2 | 4.5% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.312 | 0 | 1.4% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.309 | 2 | 4.8% |
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.259 | 0 | 0.5% |
