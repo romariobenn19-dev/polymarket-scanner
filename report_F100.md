@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-413.5 hours, 2026-11-12 16:57:15 → 2026-11-29 22:29:06 UTC, budget $100
+414.0 hours, 2026-11-12 16:57:15 → 2026-11-29 23:00:01 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+10.15 |
+| Rewards earned | $+10.35 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.57 |
-| **Net result** | **$+8.58** (+8.6%) |
-| At this rate, per day | $+0.50 |
+| **Net result** | **$+8.78** (+8.8%) |
+| At this rate, per day | $+0.51 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -24,6 +24,7 @@
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.258 | 0 | 0.5% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
+| Next Israeli government formed by December 31, 2026? | $0.207 | 0 | 3.9% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |

@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-413.5 hours, 2026-11-12 16:57:15 → 2026-11-29 22:29:06 UTC, budget $200
+414.0 hours, 2026-11-12 16:57:15 → 2026-11-29 22:59:55 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+16.86 |
+| Rewards earned | $+17.10 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.07 |
-| **Net result** | **$+13.78** (+6.9%) |
-| At this rate, per day | $+0.80 |
+| **Net result** | **$+14.03** (+7.0%) |
+| At this rate, per day | $+0.81 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -17,7 +17,7 @@
 | Will the Iranian regime fall before 2028? | $2.212 | 2 | 5.4% |
 | Cuban regime falls by June 30, 2027? | $2.167 | 0 | 10.5% |
 | Will Russia invade another country by December 31, 2027? | $1.798 | 2 | 4.0% |
-| Iran leadership change by June 30, 2027? | $0.875 | 2 | 3.7% |
+| Iran leadership change by June 30, 2027? | $0.918 | 2 | 3.7% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.474 | 2 | 3.8% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.458 | 0 | 0.8% |
@@ -34,6 +34,7 @@
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.259 | 0 | 0.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
+| Next Israeli government formed by December 31, 2026? | $0.206 | 0 | 3.9% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.178 | 0 | 3.7% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.172 | 0 | 3.0% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
