@@ -1,29 +1,29 @@
 # Rewards bot: paper results
 
-121.0 hours, 2026-11-24 09:52:24 → 2026-11-29 10:53:51 UTC, budget $500
+121.5 hours, 2026-11-24 09:52:24 → 2026-11-29 11:24:02 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+14.38 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-2.89 |
-| **Net result** | **$+11.49** (+2.3%) |
-| At this rate, per day | $+2.28 |
-| Still holding (at midpoint) | $146.00 |
+| Rewards earned | $+14.61 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-0.89 |
+| **Net result** | **$+13.72** (+2.7%) |
+| At this rate, per day | $+2.71 |
+| Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
 
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
-| Will the Iranian regime fall before 2028? | $2.249 | 2 | 3.5% |
+| Will the Iranian regime fall before 2028? | $2.250 | 2 | 3.5% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
-| Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.023 | 1 | 4.2% |
+| Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
-| Iran leadership change by June 30, 2027? | $0.662 | 0 | 3.4% |
+| Iran leadership change by June 30, 2027? | $0.710 | 0 | 3.5% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.617 | 0 | 0.6% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.570 | 0 | 0.8% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.463 | 2 | 3.5% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.486 | 2 | 3.4% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
@@ -48,21 +48,21 @@
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.071 | 0 | 1.6% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.060 | 0 | 1.5% |
 | Netanyahu out by June 30, 2027? | $0.058 | 0 | 1.9% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.056 | 0 | 2.0% |
 | Will Magdalena Andersson be the next Prime Minister of Sweden? | $0.051 | 0 | 1.2% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.047 | 0 | 2.6% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.042 | 0 | 2.1% |
+| Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.036 | 0 | 0.7% |
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
-| Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.013 | 0 | 0.5% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
 
-48 times it pulled its orders for safety (fast move or other makers leaving).
+50 times it pulled its orders for safety (fast move or other makers leaving).
 
-9 paper fills (price moved through our order).
+10 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._

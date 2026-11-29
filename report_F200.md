@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-401.9 hours, 2026-11-12 16:57:15 → 2026-11-29 10:53:50 UTC, budget $200
+402.4 hours, 2026-11-12 16:57:15 → 2026-11-29 11:24:00 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+16.44 |
+| Rewards earned | $+16.46 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-2.57 |
-| **Net result** | **$+13.87** (+6.9%) |
+| **Net result** | **$+13.89** (+6.9%) |
 | At this rate, per day | $+0.83 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -18,7 +18,7 @@
 | Cuban regime falls by June 30, 2027? | $2.167 | 0 | 10.5% |
 | Will Russia invade another country by December 31, 2027? | $1.798 | 2 | 4.0% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
-| Iran leadership change by June 30, 2027? | $0.621 | 0 | 3.3% |
+| Iran leadership change by June 30, 2027? | $0.622 | 0 | 3.3% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.474 | 2 | 3.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.454 | 0 | 0.7% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.416 | 0 | 2.6% |
@@ -50,6 +50,7 @@
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.088 | 0 | 1.5% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.087 | 0 | 2.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.084 | 0 | 1.1% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.084 | 0 | 1.9% |
 | Tesla and SpaceX merger officially announced by December 31? | $0.081 | 0 | 1.3% |
 | Will it be confirmed that a software or configuration error caused the | $0.076 | 0 | 2.9% |
@@ -59,7 +60,6 @@
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.071 | 0 | 5.6% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.068 | 0 | 5.8% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.066 | 0 | 1.2% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
