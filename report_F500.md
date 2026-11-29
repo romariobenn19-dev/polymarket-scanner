@@ -1,30 +1,30 @@
 # Rewards bot: paper results
 
-109.6 hours, 2026-11-24 09:52:24 → 2026-11-28 23:30:07 UTC, budget $500
+110.1 hours, 2026-11-24 09:52:24 → 2026-11-29 00:00:22 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+12.74 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-2.82 |
-| **Net result** | **$+9.92** (+2.0%) |
-| At this rate, per day | $+2.17 |
-| Still holding (at midpoint) | $101.25 |
+| Rewards earned | $+12.91 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-1.32 |
+| **Net result** | **$+11.59** (+2.3%) |
+| At this rate, per day | $+2.53 |
+| Still holding (at midpoint) | $102.75 |
 
 ## Markets quoted
 
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
-| Will the Iranian regime fall before 2028? | $1.928 | 2 | 3.5% |
+| Will the Iranian regime fall before 2028? | $1.965 | 2 | 3.5% |
+| Will Elon Musk post 1400+ tweets in December 2026? | $0.620 | 1 | 1.9% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.617 | 0 | 0.6% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
-| Will Elon Musk post 1400+ tweets in December 2026? | $0.577 | 1 | 1.8% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.570 | 0 | 0.8% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.548 | 0 | 3.4% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
+| Iran leadership change by June 30, 2027? | $0.376 | 0 | 4.1% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
-| Iran leadership change by June 30, 2027? | $0.328 | 0 | 4.0% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.309 | 2 | 4.7% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
@@ -35,11 +35,11 @@
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.201 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.167 | 0 | 1.2% |
+| Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.160 | 0 | 6.8% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.6% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
-| Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.123 | 0 | 7.0% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.120 | 0 | 1.6% |
 | Jon Ossoff 2028 presidential odds leader on December 31? | $0.109 | 0 | 1.8% |
 | JD Vance Republican nomination odds leader on March 31? | $0.108 | 0 | 1.7% |
@@ -57,8 +57,9 @@
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
+| Claude 6 released by March 31, 2027? | $0.001 | 0 | 1.3% |
 
-38 times it pulled its orders for safety (fast move or other makers leaving).
+39 times it pulled its orders for safety (fast move or other makers leaving).
 
 7 paper fills (price moved through our order).
 

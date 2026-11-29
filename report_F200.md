@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-390.5 hours, 2026-11-12 16:57:15 → 2026-11-28 23:30:07 UTC, budget $200
+391.0 hours, 2026-11-12 16:57:15 → 2026-11-29 00:00:11 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+15.80 |
+| Rewards earned | $+15.89 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-2.57 |
-| **Net result** | **$+13.23** (+6.6%) |
-| At this rate, per day | $+0.81 |
+| **Net result** | **$+13.32** (+6.7%) |
+| At this rate, per day | $+0.82 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -28,10 +28,10 @@
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.312 | 0 | 1.4% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
+| Iran leadership change by June 30, 2027? | $0.310 | 0 | 3.4% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.309 | 2 | 4.8% |
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
-| Iran leadership change by June 30, 2027? | $0.262 | 0 | 3.2% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.259 | 0 | 0.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.178 | 0 | 3.7% |
@@ -57,6 +57,7 @@
 | JD Vance Republican nomination odds leader on March 31? | $0.075 | 0 | 3.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.074 | 2 | 6.1% |
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
+| Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.068 | 0 | 5.8% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
@@ -72,7 +73,6 @@
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
-| Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.032 | 0 | 5.2% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.024 | 0 | 0.2% |
@@ -81,6 +81,7 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.017 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.009 | 0 | 0.3% |
+| Claude 6 released by March 31, 2027? | $0.001 | 0 | 3.9% |
 
 54 times it pulled its orders for safety (fast move or other makers leaving).
 

@@ -1,10 +1,10 @@
 # Rewards bot: paper results
 
-392.3 hours, 2026-11-12 15:14:49 → 2026-11-28 23:30:09 UTC, budget $50
+392.8 hours, 2026-11-12 15:14:49 → 2026-11-29 00:00:23 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+1.47 |
+| Rewards earned | $+1.48 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
 | **Net result** | **$+0.03** (+0.1%) |
 | At this rate, per day | $+0.00 |
@@ -37,6 +37,7 @@
 | Will Google be the best AI lab on January 15, 2027? | $0.014 | 0 | 8.3% |
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
+| Claude 6 released by March 31, 2027? | $0.002 | 0 | 3.9% |
 
 24 times it pulled its orders for safety (fast move or other makers leaving).
 

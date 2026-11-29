@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-390.5 hours, 2026-11-12 16:57:15 → 2026-11-28 23:30:02 UTC, budget $100
+391.1 hours, 2026-11-12 16:57:15 → 2026-11-29 00:00:19 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+9.63 |
+| Rewards earned | $+9.68 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.57 |
-| **Net result** | **$+8.06** (+8.1%) |
+| **Net result** | **$+8.11** (+8.1%) |
 | At this rate, per day | $+0.50 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -21,9 +21,9 @@
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.309 | 2 | 4.8% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
+| Iran leadership change by June 30, 2027? | $0.275 | 0 | 3.8% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.258 | 0 | 0.5% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
-| Iran leadership change by June 30, 2027? | $0.227 | 0 | 3.7% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
@@ -70,6 +70,7 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
+| Claude 6 released by March 31, 2027? | $0.002 | 0 | 3.9% |
 
 52 times it pulled its orders for safety (fast move or other makers leaving).
 
