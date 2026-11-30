@@ -1,24 +1,24 @@
 # Rewards bot: paper results
 
-146.4 hours, 2026-11-24 09:52:24 → 2026-11-30 12:16:54 UTC, budget $500
+146.9 hours, 2026-11-24 09:52:24 → 2026-11-30 12:47:06 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+17.38 |
+| Rewards earned | $+17.47 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-0.89 |
-| **Net result** | **$+16.49** (+3.3%) |
-| At this rate, per day | $+2.70 |
+| **Net result** | **$+16.58** (+3.3%) |
+| At this rate, per day | $+2.71 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
 
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
-| Will the Iranian regime fall before 2028? | $2.748 | 2 | 3.4% |
+| Will the Iranian regime fall before 2028? | $2.781 | 2 | 3.4% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
-| Iran leadership change by June 30, 2027? | $1.546 | 2 | 3.8% |
+| Iran leadership change by June 30, 2027? | $1.583 | 2 | 3.7% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $0.886 | 0 | 0.7% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $0.903 | 0 | 0.7% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.617 | 0 | 0.6% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |

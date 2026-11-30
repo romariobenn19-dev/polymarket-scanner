@@ -1,12 +1,12 @@
 # Sum-to-one gaps (watch only, no trades)
 
-164 scans over 227.3 hours. A gap = buying 5 shares of every outcome costs under $0.99.
+165 scans over 227.8 hours. A gap = buying 5 shares of every outcome costs under $0.99.
 
 **Different markets with a gap: 20. Of those, settling within 14 days and not open to new outcomes: 3.**
 
 | Market | Outcomes | Best cost | Profit | Days to end | Yearly | New outcomes possible | Times seen |
 |---|---|---|---|---|---|---|---|
-| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 1330 | 3% | yes | 29 |
+| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 1330 | 3% | yes | 30 |
 | Maduro Prison Time? | 5 | $0.940 | 6.0% | 403 | 6% | no | 14 |
 | South Africa Annual Inflation 2026 | 10 | $0.942 | 5.8% | 52 | 52% | no | 12 |
 | Next leader out of power before 2027? | 22 | $0.943 | 5.7% | 36 | 69% | no | 2 |

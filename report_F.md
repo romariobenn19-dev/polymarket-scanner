@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-429.0 hours, 2026-11-12 15:14:49 → 2026-11-30 12:16:55 UTC, budget $50
+429.5 hours, 2026-11-12 15:14:49 → 2026-11-30 12:47:06 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+1.59 |
+| Rewards earned | $+1.61 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.15** (+0.3%) |
+| **Net result** | **$+0.16** (+0.3%) |
 | At this rate, per day | $+0.01 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -24,6 +24,7 @@
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.065 | 0 | 0.5% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
 | 17 or fewer votes for Chris Van Hollen for Senate Democratic Leader? | $0.054 | 0 | 10.0% |
+| Russian missile or drone impact in an EU country by December 31, 2026? | $0.051 | 0 | 6.1% |
 | Will Darius Acuff Jr. win the 2026-27 NBA Rookie of the Year? | $0.047 | 0 | 13.7% |
 | Will Anthropic raise between $65B and $75B in its IPO? | $0.047 | 0 | 2.6% |
 | Will Z.ai be the third-best Chinese AI company at the end of November  | $0.047 | 0 | 4.2% |
@@ -31,7 +32,6 @@
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will Alibaba have the best Chinese AI model at the end of November 202 | $0.041 | 0 | 9.8% |
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
-| Russian missile or drone impact in an EU country by December 31, 2026? | $0.036 | 0 | 5.7% |
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
 | Netanyahu out by June 30, 2027? | $0.019 | 0 | 5.5% |
