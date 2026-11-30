@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-428.3 hours, 2026-11-12 16:57:15 → 2026-11-30 13:17:09 UTC, budget $100
+428.8 hours, 2026-11-12 16:57:15 → 2026-11-30 13:45:21 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+10.63 |
+| Rewards earned | $+10.64 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.07 |
-| **Net result** | **$+9.56** (+9.6%) |
+| **Net result** | **$+9.57** (+9.6%) |
 | At this rate, per day | $+0.54 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -72,9 +72,9 @@
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.023 | 0 | 1.6% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
+| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.013 | 0 | 0.3% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
-| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.001 | 0 | 0.5% |
 
 60 times it pulled its orders for safety (fast move or other makers leaving).
 
