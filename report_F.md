@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-429.5 hours, 2026-11-12 15:14:49 → 2026-11-30 12:47:06 UTC, budget $50
+430.0 hours, 2026-11-12 15:14:49 → 2026-11-30 13:17:19 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+1.61 |
+| Rewards earned | $+1.62 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.16** (+0.3%) |
+| **Net result** | **$+0.18** (+0.4%) |
 | At this rate, per day | $+0.01 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -20,11 +20,11 @@
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Re | $0.097 | 2 | 4.1% |
 | Will Gemini Krypton debut in the top 3 of the Text Arena leaderboard b | $0.070 | 0 | 8.0% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
+| Russian missile or drone impact in an EU country by December 31, 2026? | $0.067 | 0 | 5.9% |
 | Will Riyadh airport be closed by December 15, 2026? | $0.066 | 0 | 15.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.065 | 0 | 0.5% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
 | 17 or fewer votes for Chris Van Hollen for Senate Democratic Leader? | $0.054 | 0 | 10.0% |
-| Russian missile or drone impact in an EU country by December 31, 2026? | $0.051 | 0 | 6.1% |
 | Will Darius Acuff Jr. win the 2026-27 NBA Rookie of the Year? | $0.047 | 0 | 13.7% |
 | Will Anthropic raise between $65B and $75B in its IPO? | $0.047 | 0 | 2.6% |
 | Will Z.ai be the third-best Chinese AI company at the end of November  | $0.047 | 0 | 4.2% |

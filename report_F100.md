@@ -1,6 +1,6 @@
 # Rewards bot: paper results
 
-427.8 hours, 2026-11-12 16:57:15 → 2026-11-30 12:46:58 UTC, budget $100
+428.3 hours, 2026-11-12 16:57:15 → 2026-11-30 13:17:09 UTC, budget $100
 
 | | |
 |---|---|
@@ -74,6 +74,7 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
+| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.001 | 0 | 0.5% |
 
 60 times it pulled its orders for safety (fast move or other makers leaving).
 
