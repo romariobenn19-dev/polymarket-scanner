@@ -1,22 +1,22 @@
 # Rewards bot: paper results
 
-135.6 hours, 2026-11-24 09:52:24 → 2026-11-30 01:31:04 UTC, budget $500
+136.1 hours, 2026-11-24 09:52:24 → 2026-11-30 01:59:03 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+16.62 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-1.89 |
-| **Net result** | **$+14.73** (+2.9%) |
-| At this rate, per day | $+2.61 |
-| Still holding (at midpoint) | $39.50 |
+| Rewards earned | $+16.68 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-2.14 |
+| **Net result** | **$+14.54** (+2.9%) |
+| At this rate, per day | $+2.56 |
+| Still holding (at midpoint) | $39.25 |
 
 ## Markets quoted
 
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
-| Will the Iranian regime fall before 2028? | $2.491 | 2 | 3.5% |
+| Will the Iranian regime fall before 2028? | $2.521 | 2 | 3.5% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
-| Iran leadership change by June 30, 2027? | $1.190 | 2 | 3.7% |
+| Iran leadership change by June 30, 2027? | $1.215 | 2 | 3.7% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.832 | 0 | 0.7% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
@@ -49,7 +49,7 @@
 | Will Anthropic's valuation hit (HIGH) $1.6T by December 31? | $0.119 | 0 | 2.8% |
 | Jon Ossoff 2028 presidential odds leader on December 31? | $0.109 | 0 | 1.8% |
 | JD Vance Republican nomination odds leader on March 31? | $0.108 | 0 | 1.7% |
-| Netanyahu out by end of 2026? | $0.099 | 3 | 10.4% |
+| Netanyahu out by end of 2026? | $0.103 | 3 | 8.8% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |

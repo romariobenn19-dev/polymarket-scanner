@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-416.6 hours, 2026-11-12 16:57:15 → 2026-11-30 01:31:03 UTC, budget $100
+417.0 hours, 2026-11-12 16:57:15 → 2026-11-30 01:59:06 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+10.59 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-2.07 |
-| **Net result** | **$+8.52** (+8.5%) |
-| At this rate, per day | $+0.49 |
-| Still holding (at midpoint) | $39.50 |
+| Rewards earned | $+10.60 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-2.32 |
+| **Net result** | **$+8.28** (+8.3%) |
+| At this rate, per day | $+0.48 |
+| Still holding (at midpoint) | $39.25 |
 
 ## Markets quoted
 
@@ -27,7 +27,7 @@
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
-| Netanyahu out by end of 2026? | $0.145 | 3 | 2.9% |
+| Netanyahu out by end of 2026? | $0.150 | 3 | 2.8% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.097 | 0 | 2.7% |

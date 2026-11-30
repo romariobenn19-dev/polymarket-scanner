@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-416.6 hours, 2026-11-12 16:57:15 → 2026-11-30 01:31:05 UTC, budget $200
+417.0 hours, 2026-11-12 16:57:15 → 2026-11-30 01:59:01 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+17.53 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-3.57 |
-| **Net result** | **$+13.96** (+7.0%) |
-| At this rate, per day | $+0.80 |
-| Still holding (at midpoint) | $39.50 |
+| Rewards earned | $+17.56 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-3.82 |
+| **Net result** | **$+13.74** (+6.9%) |
+| At this rate, per day | $+0.79 |
+| Still holding (at midpoint) | $39.25 |
 
 ## Markets quoted
 
@@ -17,7 +17,7 @@
 | Will the Iranian regime fall before 2028? | $2.212 | 2 | 5.4% |
 | Cuban regime falls by June 30, 2027? | $2.167 | 0 | 10.5% |
 | Will Russia invade another country by December 31, 2027? | $1.798 | 2 | 4.0% |
-| Iran leadership change by June 30, 2027? | $1.102 | 2 | 3.7% |
+| Iran leadership change by June 30, 2027? | $1.127 | 2 | 3.7% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.474 | 2 | 3.8% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.458 | 0 | 0.8% |
@@ -41,8 +41,8 @@
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.162 | 0 | 2.2% |
 | Next Claude Opus (5.6+) released by November 30, 2026? | $0.160 | 0 | 2.6% |
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
+| Netanyahu out by end of 2026? | $0.149 | 3 | 2.8% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
-| Netanyahu out by end of 2026? | $0.145 | 3 | 2.8% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.7% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.134 | 0 | 1.2% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.134 | 0 | 3.7% |
