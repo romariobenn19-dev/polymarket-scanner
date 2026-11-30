@@ -1,22 +1,22 @@
 # Rewards bot: paper results
 
-136.1 hours, 2026-11-24 09:52:24 → 2026-11-30 01:59:03 UTC, budget $500
+142.9 hours, 2026-11-24 09:52:24 → 2026-11-30 08:45:29 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+16.68 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-2.14 |
-| **Net result** | **$+14.54** (+2.9%) |
-| At this rate, per day | $+2.56 |
-| Still holding (at midpoint) | $39.25 |
+| Rewards earned | $+16.78 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-0.89 |
+| **Net result** | **$+15.89** (+3.2%) |
+| At this rate, per day | $+2.67 |
+| Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
 
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
-| Will the Iranian regime fall before 2028? | $2.521 | 2 | 3.5% |
+| Will the Iranian regime fall before 2028? | $2.548 | 2 | 3.4% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
-| Iran leadership change by June 30, 2027? | $1.215 | 2 | 3.7% |
+| Iran leadership change by June 30, 2027? | $1.253 | 2 | 3.7% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.832 | 0 | 0.7% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
@@ -37,11 +37,11 @@
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.201 | 0 | 4.4% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
+| Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.174 | 0 | 3.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.167 | 0 | 1.2% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.6% |
-| Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.139 | 0 | 3.5% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.131 | 0 | 1.0% |
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
@@ -49,7 +49,7 @@
 | Will Anthropic's valuation hit (HIGH) $1.6T by December 31? | $0.119 | 0 | 2.8% |
 | Jon Ossoff 2028 presidential odds leader on December 31? | $0.109 | 0 | 1.8% |
 | JD Vance Republican nomination odds leader on March 31? | $0.108 | 0 | 1.7% |
-| Netanyahu out by end of 2026? | $0.103 | 3 | 8.8% |
+| Netanyahu out by end of 2026? | $0.103 | 4 | 8.8% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
@@ -65,8 +65,8 @@
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.017 | 0 | 1.5% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
 
-58 times it pulled its orders for safety (fast move or other makers leaving).
+59 times it pulled its orders for safety (fast move or other makers leaving).
 
-15 paper fills (price moved through our order).
+16 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._

@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-418.7 hours, 2026-11-12 15:14:49 → 2026-11-30 01:59:05 UTC, budget $50
+425.5 hours, 2026-11-12 15:14:49 → 2026-11-30 08:45:29 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+1.55 |
+| Rewards earned | $+1.58 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.11** (+0.2%) |
+| **Net result** | **$+0.13** (+0.3%) |
 | At this rate, per day | $+0.01 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -33,6 +33,7 @@
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
+| Russian missile or drone impact in an EU country by December 31, 2026? | $0.022 | 0 | 7.1% |
 | Netanyahu out by June 30, 2027? | $0.019 | 0 | 5.5% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.016 | 0 | 2.2% |
