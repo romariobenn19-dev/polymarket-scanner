@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-415.1 hours, 2026-11-12 16:57:15 → 2026-11-30 00:00:24 UTC, budget $200
+415.6 hours, 2026-11-12 16:57:15 → 2026-11-30 00:30:32 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+17.33 |
+| Rewards earned | $+17.37 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.07 |
-| **Net result** | **$+14.26** (+7.1%) |
-| At this rate, per day | $+0.82 |
+| **Net result** | **$+14.30** (+7.2%) |
+| At this rate, per day | $+0.83 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -17,7 +17,7 @@
 | Will the Iranian regime fall before 2028? | $2.212 | 2 | 5.4% |
 | Cuban regime falls by June 30, 2027? | $2.167 | 0 | 10.5% |
 | Will Russia invade another country by December 31, 2027? | $1.798 | 2 | 4.0% |
-| Iran leadership change by June 30, 2027? | $1.006 | 2 | 3.8% |
+| Iran leadership change by June 30, 2027? | $1.040 | 2 | 3.7% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.474 | 2 | 3.8% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.458 | 0 | 0.8% |
@@ -66,10 +66,10 @@
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
+| Netanyahu out by end of 2026? | $0.052 | 0 | 1.3% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.050 | 0 | 3.4% |
 | Russia x Ukraine ceasefire agreement by December 31, 2027? | $0.050 | 0 | 3.7% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
-| Netanyahu out by end of 2026? | $0.045 | 0 | 1.2% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.043 | 0 | 2.5% |
 | Will the Xi and Takaichi handshake last 6–10 seconds during the summit | $0.041 | 0 | 1.8% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |

@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-415.1 hours, 2026-11-12 16:57:15 → 2026-11-30 00:00:29 UTC, budget $100
+415.6 hours, 2026-11-12 16:57:15 → 2026-11-30 00:30:33 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+10.49 |
+| Rewards earned | $+10.50 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.57 |
-| **Net result** | **$+8.92** (+8.9%) |
+| **Net result** | **$+8.93** (+8.9%) |
 | At this rate, per day | $+0.52 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -45,9 +45,9 @@
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.053 | 0 | 2.5% |
+| Netanyahu out by end of 2026? | $0.052 | 0 | 1.3% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.050 | 0 | 2.1% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.050 | 0 | 3.2% |
-| Netanyahu out by end of 2026? | $0.045 | 0 | 1.2% |
 | Will it be confirmed that a software or configuration error caused the | $0.044 | 0 | 2.3% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.044 | 0 | 0.3% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.043 | 0 | 0.4% |
