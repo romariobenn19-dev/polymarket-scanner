@@ -1,22 +1,22 @@
 # Rewards bot: paper results
 
-142.9 hours, 2026-11-24 09:52:24 → 2026-11-30 08:45:29 UTC, budget $500
+143.4 hours, 2026-11-24 09:52:24 → 2026-11-30 09:15:16 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+16.78 |
+| Rewards earned | $+16.87 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-0.89 |
-| **Net result** | **$+15.89** (+3.2%) |
-| At this rate, per day | $+2.67 |
+| **Net result** | **$+15.98** (+3.2%) |
+| At this rate, per day | $+2.68 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
 
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
-| Will the Iranian regime fall before 2028? | $2.548 | 2 | 3.4% |
+| Will the Iranian regime fall before 2028? | $2.574 | 2 | 3.4% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
-| Iran leadership change by June 30, 2027? | $1.253 | 2 | 3.7% |
+| Iran leadership change by June 30, 2027? | $1.297 | 2 | 3.7% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.832 | 0 | 0.7% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
@@ -35,9 +35,9 @@
 | Will AI solve the Riemann Hypothesis in 2026? | $0.232 | 0 | 0.4% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.211 | 0 | 3.3% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
+| Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.202 | 0 | 3.4% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.201 | 0 | 4.4% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
-| Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.174 | 0 | 3.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.167 | 0 | 1.2% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
@@ -65,7 +65,7 @@
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.017 | 0 | 1.5% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
 
-59 times it pulled its orders for safety (fast move or other makers leaving).
+60 times it pulled its orders for safety (fast move or other makers leaving).
 
 16 paper fills (price moved through our order).
 
