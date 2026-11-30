@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-143.9 hours, 2026-11-24 09:52:24 → 2026-11-30 09:45:52 UTC, budget $500
+144.4 hours, 2026-11-24 09:52:24 → 2026-11-30 10:15:20 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+16.95 |
+| Rewards earned | $+17.02 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-0.89 |
-| **Net result** | **$+16.06** (+3.2%) |
+| **Net result** | **$+16.13** (+3.2%) |
 | At this rate, per day | $+2.68 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -14,9 +14,9 @@
 
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
-| Will the Iranian regime fall before 2028? | $2.609 | 2 | 3.4% |
+| Will the Iranian regime fall before 2028? | $2.641 | 2 | 3.4% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
-| Iran leadership change by June 30, 2027? | $1.337 | 2 | 3.7% |
+| Iran leadership change by June 30, 2027? | $1.377 | 2 | 3.7% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.832 | 0 | 0.7% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
