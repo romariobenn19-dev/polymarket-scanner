@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-424.3 hours, 2026-11-12 16:57:15 → 2026-11-30 09:15:14 UTC, budget $200
+424.8 hours, 2026-11-12 16:57:15 → 2026-11-30 09:45:49 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+17.64 |
+| Rewards earned | $+17.68 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-2.57 |
-| **Net result** | **$+15.07** (+7.5%) |
+| **Net result** | **$+15.11** (+7.6%) |
 | At this rate, per day | $+0.85 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -17,7 +17,7 @@
 | Will the Iranian regime fall before 2028? | $2.212 | 2 | 5.4% |
 | Cuban regime falls by June 30, 2027? | $2.167 | 0 | 10.5% |
 | Will Russia invade another country by December 31, 2027? | $1.798 | 2 | 4.0% |
-| Iran leadership change by June 30, 2027? | $1.209 | 2 | 3.7% |
+| Iran leadership change by June 30, 2027? | $1.249 | 2 | 3.7% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.474 | 2 | 3.8% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.458 | 0 | 0.8% |
