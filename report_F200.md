@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-426.8 hours, 2026-11-12 16:57:15 → 2026-11-30 11:46:34 UTC, budget $200
+427.3 hours, 2026-11-12 16:57:15 → 2026-11-30 12:16:42 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+17.87 |
+| Rewards earned | $+17.92 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-2.57 |
-| **Net result** | **$+15.29** (+7.6%) |
+| **Net result** | **$+15.35** (+7.7%) |
 | At this rate, per day | $+0.86 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -17,7 +17,7 @@
 | Will the Iranian regime fall before 2028? | $2.212 | 2 | 5.4% |
 | Cuban regime falls by June 30, 2027? | $2.167 | 0 | 10.5% |
 | Will Russia invade another country by December 31, 2027? | $1.798 | 2 | 4.0% |
-| Iran leadership change by June 30, 2027? | $1.418 | 2 | 3.7% |
+| Iran leadership change by June 30, 2027? | $1.457 | 2 | 3.7% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.474 | 2 | 3.8% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.458 | 0 | 0.8% |
@@ -70,11 +70,11 @@
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.050 | 0 | 3.4% |
 | Russia x Ukraine ceasefire agreement by December 31, 2027? | $0.050 | 0 | 3.7% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
+| Will Anthropic have a #1 AI model by December 31, 2026? | $0.046 | 0 | 1.4% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.043 | 0 | 2.5% |
 | Will the Xi and Takaichi handshake last 6–10 seconds during the summit | $0.041 | 0 | 1.8% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
-| Will Anthropic have a #1 AI model by December 31, 2026? | $0.034 | 0 | 1.5% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |

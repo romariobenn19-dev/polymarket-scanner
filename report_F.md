@@ -1,6 +1,6 @@
 # Rewards bot: paper results
 
-428.5 hours, 2026-11-12 15:14:49 → 2026-11-30 11:46:44 UTC, budget $50
+429.0 hours, 2026-11-12 15:14:49 → 2026-11-30 12:16:55 UTC, budget $50
 
 | | |
 |---|---|
@@ -41,7 +41,7 @@
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 
-27 times it pulled its orders for safety (fast move or other makers leaving).
+28 times it pulled its orders for safety (fast move or other makers leaving).
 
 4 paper fills (price moved through our order).
 

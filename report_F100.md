@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-426.8 hours, 2026-11-12 16:57:15 → 2026-11-30 11:46:37 UTC, budget $100
+427.3 hours, 2026-11-12 16:57:15 → 2026-11-30 12:16:46 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+10.61 |
+| Rewards earned | $+10.63 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.07 |
-| **Net result** | **$+9.54** (+9.5%) |
+| **Net result** | **$+9.56** (+9.6%) |
 | At this rate, per day | $+0.54 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -63,13 +63,13 @@
 | Will Nate Sheppard be the 2026 D1 Rushing Yards Leader? | $0.035 | 0 | 5.9% |
 | Will the Central Bank of Chile make no change to the monetary policy r | $0.033 | 0 | 2.9% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
+| Will Anthropic have a #1 AI model by December 31, 2026? | $0.029 | 0 | 1.3% |
 | Will Rockstar release GTA VI on PC in January 2027 (ET)? | $0.029 | 0 | 5.5% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will Fernando Mendoza win the 2026 NFL Offensive Rookie of the Year aw | $0.028 | 0 | 4.7% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.028 | 0 | 1.4% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.027 | 0 | 1.9% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.023 | 0 | 1.6% |
-| Will Anthropic have a #1 AI model by December 31, 2026? | $0.017 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |

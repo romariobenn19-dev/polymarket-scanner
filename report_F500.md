@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-145.9 hours, 2026-11-24 09:52:24 → 2026-11-30 11:46:36 UTC, budget $500
+146.4 hours, 2026-11-24 09:52:24 → 2026-11-30 12:16:54 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+17.30 |
+| Rewards earned | $+17.38 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-0.89 |
-| **Net result** | **$+16.41** (+3.3%) |
+| **Net result** | **$+16.49** (+3.3%) |
 | At this rate, per day | $+2.70 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -14,9 +14,9 @@
 
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
-| Will the Iranian regime fall before 2028? | $2.721 | 2 | 3.4% |
+| Will the Iranian regime fall before 2028? | $2.748 | 2 | 3.4% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
-| Iran leadership change by June 30, 2027? | $1.506 | 2 | 3.7% |
+| Iran leadership change by June 30, 2027? | $1.546 | 2 | 3.8% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.886 | 0 | 0.7% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
@@ -58,9 +58,9 @@
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.056 | 0 | 2.0% |
 | Will Magdalena Andersson be the next Prime Minister of Sweden? | $0.051 | 0 | 1.2% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
+| Will Anthropic have a #1 AI model by December 31, 2026? | $0.047 | 0 | 1.4% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.047 | 0 | 2.6% |
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
-| Will Anthropic have a #1 AI model by December 31, 2026? | $0.035 | 0 | 1.5% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
