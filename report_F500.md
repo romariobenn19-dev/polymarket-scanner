@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-134.6 hours, 2026-11-24 09:52:24 → 2026-11-30 00:30:41 UTC, budget $500
+135.1 hours, 2026-11-24 09:52:24 → 2026-11-30 01:00:54 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+16.30 |
+| Rewards earned | $+16.48 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.39 |
-| **Net result** | **$+14.91** (+3.0%) |
-| At this rate, per day | $+2.66 |
+| **Net result** | **$+15.09** (+3.0%) |
+| At this rate, per day | $+2.68 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -16,8 +16,8 @@
 |---|---|---|---|
 | Will the Iranian regime fall before 2028? | $2.490 | 2 | 3.5% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
+| Iran leadership change by June 30, 2027? | $1.159 | 2 | 3.8% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
-| Iran leadership change by June 30, 2027? | $1.128 | 2 | 3.8% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.832 | 0 | 0.7% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.617 | 0 | 0.6% |
@@ -44,29 +44,29 @@
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.131 | 0 | 1.0% |
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
+| Will AI solve 2 more Millennium Prize Problems in 2026? | $0.126 | 0 | 2.2% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.120 | 0 | 1.6% |
 | Jon Ossoff 2028 presidential odds leader on December 31? | $0.109 | 0 | 1.8% |
 | JD Vance Republican nomination odds leader on March 31? | $0.108 | 0 | 1.7% |
+| Will Anthropic's valuation hit (HIGH) $1.6T by December 31? | $0.088 | 0 | 2.7% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
-| Will AI solve 2 more Millennium Prize Problems in 2026? | $0.072 | 0 | 1.6% |
+| Netanyahu out by end of 2026? | $0.061 | 2 | 12.0% |
 | Netanyahu out by June 30, 2027? | $0.058 | 0 | 1.9% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.056 | 0 | 2.0% |
 | Will Magdalena Andersson be the next Prime Minister of Sweden? | $0.051 | 0 | 1.2% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
-| Will Anthropic's valuation hit (HIGH) $1.6T by December 31? | $0.047 | 0 | 2.2% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.047 | 0 | 2.6% |
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.017 | 0 | 1.5% |
-| Netanyahu out by end of 2026? | $0.008 | 0 | 17.8% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
 
-55 times it pulled its orders for safety (fast move or other makers leaving).
+57 times it pulled its orders for safety (fast move or other makers leaving).
 
-12 paper fills (price moved through our order).
+14 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._

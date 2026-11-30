@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-415.6 hours, 2026-11-12 16:57:15 → 2026-11-30 00:30:33 UTC, budget $100
+416.1 hours, 2026-11-12 16:57:15 → 2026-11-30 01:00:51 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+10.50 |
+| Rewards earned | $+10.55 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.57 |
-| **Net result** | **$+8.93** (+8.9%) |
+| **Net result** | **$+8.98** (+9.0%) |
 | At this rate, per day | $+0.52 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -28,6 +28,7 @@
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
+| Netanyahu out by end of 2026? | $0.107 | 2 | 2.3% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.097 | 0 | 2.7% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
@@ -45,7 +46,6 @@
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.053 | 0 | 2.5% |
-| Netanyahu out by end of 2026? | $0.052 | 0 | 1.3% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.050 | 0 | 2.1% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.050 | 0 | 3.2% |
 | Will it be confirmed that a software or configuration error caused the | $0.044 | 0 | 2.3% |
@@ -74,8 +74,8 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
 
-56 times it pulled its orders for safety (fast move or other makers leaving).
+58 times it pulled its orders for safety (fast move or other makers leaving).
 
-6 paper fills (price moved through our order).
+8 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._
