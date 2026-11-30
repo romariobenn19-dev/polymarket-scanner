@@ -1,6 +1,6 @@
 # Rewards bot: paper results
 
-425.8 hours, 2026-11-12 16:57:15 → 2026-11-30 10:46:10 UTC, budget $100
+426.3 hours, 2026-11-12 16:57:15 → 2026-11-30 11:16:22 UTC, budget $100
 
 | | |
 |---|---|
@@ -73,6 +73,7 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
+| Will Anthropic have a #1 AI model by December 31, 2026? | $0.001 | 0 | 1.9% |
 
 60 times it pulled its orders for safety (fast move or other makers leaving).
 
