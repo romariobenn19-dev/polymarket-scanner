@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-444.0 hours, 2026-11-12 16:57:15 → 2026-12-01 04:59:37 UTC, budget $200
+444.5 hours, 2026-11-12 16:57:15 → 2026-12-01 05:29:51 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+18.64 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-2.32 |
-| **Net result** | **$+16.32** (+8.2%) |
-| At this rate, per day | $+0.88 |
-| Still holding (at midpoint) | $40.25 |
+| Rewards earned | $+18.73 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-4.82 |
+| **Net result** | **$+13.91** (+7.0%) |
+| At this rate, per day | $+0.75 |
+| Still holding (at midpoint) | $37.75 |
 
 ## Markets quoted
 
@@ -19,7 +19,7 @@
 | Will Russia invade another country by December 31, 2027? | $1.798 | 2 | 4.0% |
 | Iran leadership change by June 30, 2027? | $1.532 | 2 | 3.7% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
-| Netanyahu out by end of 2026? | $0.521 | 5 | 4.9% |
+| Netanyahu out by end of 2026? | $0.536 | 5 | 4.7% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.474 | 2 | 3.8% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.458 | 0 | 0.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.454 | 0 | 0.7% |
@@ -33,9 +33,9 @@
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
+| Will AI solve the Riemann Hypothesis in 2026? | $0.298 | 0 | 0.5% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
-| Will AI solve the Riemann Hypothesis in 2026? | $0.260 | 0 | 0.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.172 | 0 | 3.0% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
@@ -76,6 +76,7 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.043 | 0 | 2.5% |
 | Will the Xi and Takaichi handshake last 6–10 seconds during the summit | $0.041 | 0 | 1.8% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
+| Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.038 | 0 | 1.5% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
@@ -86,9 +87,8 @@
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.009 | 0 | 0.3% |
-| Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.001 | 0 | 1.6% |
 
-66 times it pulled its orders for safety (fast move or other makers leaving).
+68 times it pulled its orders for safety (fast move or other makers leaving).
 
 15 paper fills (price moved through our order).
 

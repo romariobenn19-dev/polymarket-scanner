@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-444.0 hours, 2026-11-12 16:57:15 → 2026-12-01 04:59:38 UTC, budget $100
+444.5 hours, 2026-11-12 16:57:15 → 2026-12-01 05:29:52 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+11.01 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-0.82 |
-| **Net result** | **$+10.19** (+10.2%) |
-| At this rate, per day | $+0.55 |
-| Still holding (at midpoint) | $40.25 |
+| Rewards earned | $+11.10 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-3.32 |
+| **Net result** | **$+7.77** (+7.8%) |
+| At this rate, per day | $+0.42 |
+| Still holding (at midpoint) | $37.75 |
 
 ## Markets quoted
 
@@ -19,12 +19,12 @@
 | Will the Iranian regime fall before 2028? | $1.111 | 2 | 5.8% |
 | Another GTA VI trailer released by November 30? | $0.822 | 0 | 4.0% |
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
-| Netanyahu out by end of 2026? | $0.519 | 5 | 4.9% |
+| Netanyahu out by end of 2026? | $0.534 | 5 | 4.7% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Next Israeli government formed by December 31, 2026? | $0.345 | 0 | 3.3% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.309 | 2 | 4.8% |
+| Will AI solve the Riemann Hypothesis in 2026? | $0.298 | 0 | 0.5% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
-| Will AI solve the Riemann Hypothesis in 2026? | $0.260 | 0 | 0.5% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
@@ -62,6 +62,7 @@
 | Will Rockstar release GTA VI on PC after March 2027? | $0.036 | 0 | 1.6% |
 | Will Nate Sheppard be the 2026 D1 Rushing Yards Leader? | $0.035 | 0 | 5.9% |
 | Will the Central Bank of Chile make no change to the monetary policy r | $0.033 | 0 | 2.9% |
+| Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.032 | 0 | 1.2% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.029 | 0 | 1.3% |
 | Will Rockstar release GTA VI on PC in January 2027 (ET)? | $0.029 | 0 | 5.5% |
@@ -75,9 +76,8 @@
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.013 | 0 | 0.3% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
-| Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.002 | 0 | 1.5% |
 
-62 times it pulled its orders for safety (fast move or other makers leaving).
+64 times it pulled its orders for safety (fast move or other makers leaving).
 
 11 paper fills (price moved through our order).
 
