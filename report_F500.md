@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-147.9 hours, 2026-11-24 09:52:24 → 2026-11-30 13:45:18 UTC, budget $500
+160.6 hours, 2026-11-24 09:52:24 → 2026-12-01 02:28:29 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+17.69 |
+| Rewards earned | $+17.83 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-0.89 |
-| **Net result** | **$+16.80** (+3.4%) |
-| At this rate, per day | $+2.73 |
+| **Net result** | **$+16.94** (+3.4%) |
+| At this rate, per day | $+2.53 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -18,7 +18,7 @@
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $0.917 | 0 | 0.7% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $0.935 | 0 | 0.6% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.630 | 0 | 0.6% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
@@ -38,6 +38,7 @@
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.202 | 0 | 3.4% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.201 | 0 | 4.4% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
+| Netanyahu out by end of 2026? | $0.169 | 4 | 7.3% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.167 | 0 | 1.2% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
@@ -49,7 +50,6 @@
 | Will Anthropic's valuation hit (HIGH) $1.6T by December 31? | $0.119 | 0 | 2.8% |
 | Jon Ossoff 2028 presidential odds leader on December 31? | $0.109 | 0 | 1.8% |
 | JD Vance Republican nomination odds leader on March 31? | $0.108 | 0 | 1.7% |
-| Netanyahu out by end of 2026? | $0.103 | 4 | 8.8% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
@@ -62,6 +62,8 @@
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.047 | 0 | 2.6% |
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
+| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.030 | 0 | 0.7% |
+| Will Annie Andrews be TIME Person of the Year 2026? | $0.027 | 0 | 1.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |

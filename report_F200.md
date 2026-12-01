@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-428.8 hours, 2026-11-12 16:57:15 → 2026-11-30 13:45:13 UTC, budget $200
+441.5 hours, 2026-11-12 16:57:15 → 2026-12-01 02:28:24 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+18.09 |
+| Rewards earned | $+18.19 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-2.57 |
-| **Net result** | **$+15.52** (+7.8%) |
-| At this rate, per day | $+0.87 |
+| **Net result** | **$+15.62** (+7.8%) |
+| At this rate, per day | $+0.85 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -36,12 +36,12 @@
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.259 | 0 | 0.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
+| Netanyahu out by end of 2026? | $0.215 | 4 | 3.6% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.172 | 0 | 3.0% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.162 | 0 | 2.2% |
 | Next Claude Opus (5.6+) released by November 30, 2026? | $0.160 | 0 | 2.6% |
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
-| Netanyahu out by end of 2026? | $0.149 | 4 | 2.8% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.7% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.134 | 0 | 1.2% |
@@ -78,6 +78,7 @@
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
+| Will Annie Andrews be TIME Person of the Year 2026? | $0.027 | 0 | 1.0% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.024 | 0 | 0.2% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
