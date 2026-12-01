@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-445.6 hours, 2026-11-12 16:57:15 → 2026-12-01 06:30:19 UTC, budget $100
+446.1 hours, 2026-11-12 16:57:15 → 2026-12-01 07:00:33 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+11.17 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-3.32 |
-| **Net result** | **$+7.85** (+7.8%) |
-| At this rate, per day | $+0.42 |
-| Still holding (at midpoint) | $37.75 |
+| Rewards earned | $+11.30 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-2.82 |
+| **Net result** | **$+8.48** (+8.5%) |
+| At this rate, per day | $+0.46 |
+| Still holding (at midpoint) | $38.25 |
 
 ## Markets quoted
 
@@ -19,7 +19,7 @@
 | Will the Iranian regime fall before 2028? | $1.111 | 2 | 5.8% |
 | Another GTA VI trailer released by November 30? | $0.822 | 0 | 4.0% |
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
-| Netanyahu out by end of 2026? | $0.534 | 5 | 4.7% |
+| Netanyahu out by end of 2026? | $0.642 | 5 | 5.2% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Next Israeli government formed by December 31, 2026? | $0.345 | 0 | 3.3% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.309 | 2 | 4.8% |
@@ -39,6 +39,7 @@
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.070 | 0 | 3.6% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
+| AI lab announces Riemann Hypothesis solution next? | $0.065 | 0 | 2.1% |
 | Will Riyadh airport be closed by December 15, 2026? | $0.065 | 0 | 15.7% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.064 | 0 | 0.5% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
@@ -49,7 +50,6 @@
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.053 | 0 | 2.5% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.050 | 0 | 2.1% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.050 | 0 | 3.2% |
-| AI lab announces Riemann Hypothesis solution next? | $0.048 | 0 | 3.1% |
 | Will it be confirmed that a software or configuration error caused the | $0.044 | 0 | 2.3% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.044 | 0 | 0.3% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.043 | 0 | 0.4% |
@@ -78,7 +78,7 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
 
-65 times it pulled its orders for safety (fast move or other makers leaving).
+67 times it pulled its orders for safety (fast move or other makers leaving).
 
 11 paper fills (price moved through our order).
 

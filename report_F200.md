@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-445.6 hours, 2026-11-12 16:57:15 → 2026-12-01 06:30:17 UTC, budget $200
+446.1 hours, 2026-11-12 16:57:15 → 2026-12-01 07:00:34 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+18.85 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-4.82 |
-| **Net result** | **$+14.02** (+7.0%) |
-| At this rate, per day | $+0.76 |
-| Still holding (at midpoint) | $37.75 |
+| Rewards earned | $+19.01 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-4.32 |
+| **Net result** | **$+14.69** (+7.3%) |
+| At this rate, per day | $+0.79 |
+| Still holding (at midpoint) | $38.25 |
 
 ## Markets quoted
 
@@ -19,7 +19,7 @@
 | Will Russia invade another country by December 31, 2027? | $1.798 | 2 | 4.0% |
 | Iran leadership change by June 30, 2027? | $1.532 | 2 | 3.7% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
-| Netanyahu out by end of 2026? | $0.536 | 5 | 4.7% |
+| Netanyahu out by end of 2026? | $0.642 | 5 | 5.2% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.474 | 2 | 3.8% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.458 | 0 | 0.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.454 | 0 | 0.7% |
@@ -51,6 +51,7 @@
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
 | GTA VI Online released by June 30, 2027? | $0.097 | 0 | 0.5% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
+| AI lab announces Riemann Hypothesis solution next? | $0.088 | 0 | 2.9% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.088 | 0 | 1.5% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.087 | 0 | 2.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
@@ -63,8 +64,8 @@
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.071 | 0 | 5.6% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.068 | 0 | 5.8% |
+| Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.066 | 0 | 1.3% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
-| Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.064 | 0 | 1.3% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
@@ -73,24 +74,23 @@
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.050 | 0 | 3.4% |
 | Russia x Ukraine ceasefire agreement by December 31, 2027? | $0.050 | 0 | 3.7% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
-| AI lab announces Riemann Hypothesis solution next? | $0.048 | 0 | 3.1% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.046 | 0 | 1.4% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.043 | 0 | 2.5% |
 | Will the Xi and Takaichi handshake last 6–10 seconds during the summit | $0.041 | 0 | 1.8% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
+| AI labs announce 1 Millennium solution in 2026? | $0.035 | 0 | 0.5% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.024 | 0 | 0.2% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
-| AI labs announce 1 Millennium solution in 2026? | $0.019 | 0 | 0.5% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.009 | 0 | 0.3% |
 
-69 times it pulled its orders for safety (fast move or other makers leaving).
+71 times it pulled its orders for safety (fast move or other makers leaving).
 
 15 paper fills (price moved through our order).
 
