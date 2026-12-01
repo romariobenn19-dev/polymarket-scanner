@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-443.5 hours, 2026-11-12 16:57:15 → 2026-12-01 04:29:26 UTC, budget $100
+444.0 hours, 2026-11-12 16:57:15 → 2026-12-01 04:59:38 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+10.97 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-1.07 |
-| **Net result** | **$+9.90** (+9.9%) |
-| At this rate, per day | $+0.54 |
-| Still holding (at midpoint) | $0.00 |
+| Rewards earned | $+11.01 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-0.82 |
+| **Net result** | **$+10.19** (+10.2%) |
+| At this rate, per day | $+0.55 |
+| Still holding (at midpoint) | $40.25 |
 
 ## Markets quoted
 
@@ -19,12 +19,12 @@
 | Will the Iranian regime fall before 2028? | $1.111 | 2 | 5.8% |
 | Another GTA VI trailer released by November 30? | $0.822 | 0 | 4.0% |
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
-| Netanyahu out by end of 2026? | $0.483 | 4 | 5.0% |
+| Netanyahu out by end of 2026? | $0.519 | 5 | 4.9% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Next Israeli government formed by December 31, 2026? | $0.345 | 0 | 3.3% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.309 | 2 | 4.8% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
-| Will AI solve the Riemann Hypothesis in 2026? | $0.258 | 0 | 0.5% |
+| Will AI solve the Riemann Hypothesis in 2026? | $0.260 | 0 | 0.5% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
@@ -75,9 +75,10 @@
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.013 | 0 | 0.3% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
+| Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.002 | 0 | 1.5% |
 
-61 times it pulled its orders for safety (fast move or other makers leaving).
+62 times it pulled its orders for safety (fast move or other makers leaving).
 
-10 paper fills (price moved through our order).
+11 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._
