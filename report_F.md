@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-447.8 hours, 2026-11-12 15:14:49 → 2026-12-01 07:00:39 UTC, budget $50
+448.2 hours, 2026-11-12 15:14:49 → 2026-12-01 07:28:18 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+1.67 |
+| Rewards earned | $+1.68 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.22** (+0.4%) |
+| **Net result** | **$+0.23** (+0.5%) |
 | At this rate, per day | $+0.01 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -25,11 +25,11 @@
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.065 | 0 | 0.5% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
 | 17 or fewer votes for Chris Van Hollen for Senate Democratic Leader? | $0.054 | 0 | 10.0% |
+| Will no listed leader be out before 2027? | $0.053 | 0 | 3.7% |
 | Will Darius Acuff Jr. win the 2026-27 NBA Rookie of the Year? | $0.047 | 0 | 13.7% |
 | Will Anthropic raise between $65B and $75B in its IPO? | $0.047 | 0 | 2.6% |
 | Will Z.ai be the third-best Chinese AI company at the end of November  | $0.047 | 0 | 4.2% |
 | Will HoneyMad finish GTA VI by November 28? | $0.043 | 0 | 2.6% |
-| Will no listed leader be out before 2027? | $0.041 | 0 | 4.2% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will Alibaba have the best Chinese AI model at the end of November 202 | $0.041 | 0 | 9.8% |
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |

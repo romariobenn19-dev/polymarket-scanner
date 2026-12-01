@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-446.1 hours, 2026-11-12 16:57:15 → 2026-12-01 07:00:33 UTC, budget $100
+446.5 hours, 2026-11-12 16:57:15 → 2026-12-01 07:28:15 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+11.30 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-2.82 |
-| **Net result** | **$+8.48** (+8.5%) |
-| At this rate, per day | $+0.46 |
-| Still holding (at midpoint) | $38.25 |
+| Rewards earned | $+11.36 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-5.17 |
+| **Net result** | **$+6.19** (+6.2%) |
+| At this rate, per day | $+0.33 |
+| Still holding (at midpoint) | $64.00 |
 
 ## Markets quoted
 
@@ -18,8 +18,8 @@
 | Will Russia invade another country by December 31, 2027? | $1.246 | 0 | 4.0% |
 | Will the Iranian regime fall before 2028? | $1.111 | 2 | 5.8% |
 | Another GTA VI trailer released by November 30? | $0.822 | 0 | 4.0% |
+| Netanyahu out by end of 2026? | $0.693 | 5 | 5.2% |
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
-| Netanyahu out by end of 2026? | $0.642 | 5 | 5.2% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Next Israeli government formed by December 31, 2026? | $0.345 | 0 | 3.3% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.309 | 2 | 4.8% |
@@ -36,10 +36,10 @@
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.082 | 0 | 3.7% |
 | Jack Lowden announced as next James Bond? | $0.077 | 0 | 2.6% |
 | JD Vance Republican nomination odds leader on March 31? | $0.075 | 0 | 3.3% |
+| AI lab announces Riemann Hypothesis solution next? | $0.074 | 1 | 1.7% |
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.070 | 0 | 3.6% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
-| AI lab announces Riemann Hypothesis solution next? | $0.065 | 0 | 2.1% |
 | Will Riyadh airport be closed by December 15, 2026? | $0.065 | 0 | 15.7% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.064 | 0 | 0.5% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
@@ -78,8 +78,8 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
 
-67 times it pulled its orders for safety (fast move or other makers leaving).
+68 times it pulled its orders for safety (fast move or other makers leaving).
 
-11 paper fills (price moved through our order).
+12 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._
