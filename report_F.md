@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-444.2 hours, 2026-11-12 15:14:49 → 2026-12-01 03:28:59 UTC, budget $50
+444.7 hours, 2026-11-12 15:14:49 → 2026-12-01 03:59:14 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+1.65 |
+| Rewards earned | $+1.66 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.20** (+0.4%) |
+| **Net result** | **$+0.22** (+0.4%) |
 | At this rate, per day | $+0.01 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -31,10 +31,10 @@
 | Will HoneyMad finish GTA VI by November 28? | $0.043 | 0 | 2.6% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will Alibaba have the best Chinese AI model at the end of November 202 | $0.041 | 0 | 9.8% |
+| Will no listed leader be out before 2027? | $0.040 | 0 | 4.2% |
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
-| Will no listed leader be out before 2027? | $0.024 | 0 | 4.9% |
 | Netanyahu out by June 30, 2027? | $0.019 | 0 | 5.5% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.016 | 0 | 2.2% |
