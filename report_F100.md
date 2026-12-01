@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-445.0 hours, 2026-11-12 16:57:15 → 2026-12-01 06:00:03 UTC, budget $100
+445.6 hours, 2026-11-12 16:57:15 → 2026-12-01 06:30:19 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+11.12 |
+| Rewards earned | $+11.17 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.32 |
-| **Net result** | **$+7.80** (+7.8%) |
+| **Net result** | **$+7.85** (+7.8%) |
 | At this rate, per day | $+0.42 |
 | Still holding (at midpoint) | $37.75 |
 
@@ -49,6 +49,7 @@
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.053 | 0 | 2.5% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.050 | 0 | 2.1% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.050 | 0 | 3.2% |
+| AI lab announces Riemann Hypothesis solution next? | $0.048 | 0 | 3.1% |
 | Will it be confirmed that a software or configuration error caused the | $0.044 | 0 | 2.3% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.044 | 0 | 0.3% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.043 | 0 | 0.4% |
@@ -76,7 +77,6 @@
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.013 | 0 | 0.3% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
-| AI lab announces Riemann Hypothesis solution next? | $0.002 | 0 | 3.2% |
 
 65 times it pulled its orders for safety (fast move or other makers leaving).
 

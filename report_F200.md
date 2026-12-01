@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-445.0 hours, 2026-11-12 16:57:15 → 2026-12-01 06:00:01 UTC, budget $200
+445.6 hours, 2026-11-12 16:57:15 → 2026-12-01 06:30:17 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+18.78 |
+| Rewards earned | $+18.85 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.82 |
-| **Net result** | **$+13.96** (+7.0%) |
-| At this rate, per day | $+0.75 |
+| **Net result** | **$+14.02** (+7.0%) |
+| At this rate, per day | $+0.76 |
 | Still holding (at midpoint) | $37.75 |
 
 ## Markets quoted
@@ -73,6 +73,7 @@
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.050 | 0 | 3.4% |
 | Russia x Ukraine ceasefire agreement by December 31, 2027? | $0.050 | 0 | 3.7% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
+| AI lab announces Riemann Hypothesis solution next? | $0.048 | 0 | 3.1% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.046 | 0 | 1.4% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.043 | 0 | 2.5% |
 | Will the Xi and Takaichi handshake last 6–10 seconds during the summit | $0.041 | 0 | 1.8% |
@@ -83,12 +84,11 @@
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.024 | 0 | 0.2% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
+| AI labs announce 1 Millennium solution in 2026? | $0.019 | 0 | 0.5% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.009 | 0 | 0.3% |
-| AI lab announces Riemann Hypothesis solution next? | $0.002 | 0 | 3.2% |
-| AI labs announce 1 Millennium solution in 2026? | $0.001 | 0 | 0.8% |
 
 69 times it pulled its orders for safety (fast move or other makers leaving).
 
