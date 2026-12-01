@@ -1,10 +1,10 @@
 # Rewards bot: paper results
 
-446.3 hours, 2026-11-12 15:14:49 → 2026-12-01 05:29:54 UTC, budget $50
+446.8 hours, 2026-11-12 15:14:49 → 2026-12-01 06:00:08 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+1.66 |
+| Rewards earned | $+1.67 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
 | **Net result** | **$+0.22** (+0.4%) |
 | At this rate, per day | $+0.01 |
@@ -41,7 +41,7 @@
 | Will Google be the best AI lab on January 15, 2027? | $0.014 | 0 | 8.3% |
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
-| Will Drake be the second most streamed artist for 2026? | $0.003 | 0 | 1.2% |
+| Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
 
 28 times it pulled its orders for safety (fast move or other makers leaving).
 
