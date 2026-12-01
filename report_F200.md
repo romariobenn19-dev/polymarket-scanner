@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-442.0 hours, 2026-11-12 16:57:15 → 2026-12-01 02:58:17 UTC, budget $200
+442.5 hours, 2026-11-12 16:57:15 → 2026-12-01 03:28:53 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+18.28 |
+| Rewards earned | $+18.37 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-2.57 |
-| **Net result** | **$+15.71** (+7.9%) |
-| At this rate, per day | $+0.85 |
+| **Net result** | **$+15.80** (+7.9%) |
+| At this rate, per day | $+0.86 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -27,12 +27,12 @@
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.410 | 0 | 3.1% |
 | GTA VI Online released by March 31, 2027? | $0.384 | 0 | 0.8% |
 | Next Israeli government formed by December 31, 2026? | $0.345 | 0 | 3.3% |
+| Netanyahu out by end of 2026? | $0.340 | 4 | 4.4% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.325 | 0 | 1.4% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
-| Netanyahu out by end of 2026? | $0.279 | 4 | 4.1% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.259 | 0 | 0.5% |
@@ -78,6 +78,7 @@
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
+| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.029 | 0 | 0.7% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.024 | 0 | 0.2% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
@@ -86,7 +87,7 @@
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.009 | 0 | 0.3% |
 
-64 times it pulled its orders for safety (fast move or other makers leaving).
+65 times it pulled its orders for safety (fast move or other makers leaving).
 
 14 paper fills (price moved through our order).
 

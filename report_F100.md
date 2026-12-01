@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-442.0 hours, 2026-11-12 16:57:15 → 2026-12-01 02:58:15 UTC, budget $100
+442.5 hours, 2026-11-12 16:57:15 → 2026-12-01 03:28:58 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+10.77 |
+| Rewards earned | $+10.83 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.07 |
-| **Net result** | **$+9.70** (+9.7%) |
+| **Net result** | **$+9.76** (+9.8%) |
 | At this rate, per day | $+0.53 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -21,8 +21,8 @@
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Next Israeli government formed by December 31, 2026? | $0.345 | 0 | 3.3% |
+| Netanyahu out by end of 2026? | $0.340 | 4 | 4.4% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.309 | 2 | 4.8% |
-| Netanyahu out by end of 2026? | $0.279 | 4 | 4.1% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.258 | 0 | 0.5% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
@@ -76,7 +76,7 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
 
-60 times it pulled its orders for safety (fast move or other makers leaving).
+61 times it pulled its orders for safety (fast move or other makers leaving).
 
 10 paper fills (price moved through our order).
 
