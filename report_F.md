@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-469.1 hours, 2026-11-12 15:14:49 → 2026-12-02 04:21:19 UTC, budget $50
+469.6 hours, 2026-11-12 15:14:49 → 2026-12-02 04:51:36 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+1.68 |
+| Rewards earned | $+1.71 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.24** (+0.5%) |
+| **Net result** | **$+0.27** (+0.5%) |
 | At this rate, per day | $+0.01 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -35,6 +35,7 @@
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
+| Will the ECB make no change to the deposit facility rate at the March  | $0.031 | 0 | 1.5% |
 | Netanyahu out by June 30, 2027? | $0.019 | 0 | 5.5% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.016 | 0 | 2.2% |
@@ -42,7 +43,6 @@
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
-| Will the ECB make no change to the deposit facility rate at the March  | $0.001 | 0 | 1.5% |
 
 28 times it pulled its orders for safety (fast move or other makers leaving).
 

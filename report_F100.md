@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-467.4 hours, 2026-11-12 16:57:15 → 2026-12-02 04:21:15 UTC, budget $100
+467.9 hours, 2026-11-12 16:57:15 → 2026-12-02 04:51:29 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+11.40 |
+| Rewards earned | $+11.47 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.89 |
-| **Net result** | **$+7.51** (+7.5%) |
+| **Net result** | **$+7.58** (+7.6%) |
 | At this rate, per day | $+0.39 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -58,6 +58,7 @@
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will Alibaba have the best Chinese AI model at the end of November 202 | $0.041 | 0 | 9.8% |
 | Will Morgan Wallen be the Billboard #1 top artist in 2026? | $0.041 | 0 | 2.1% |
+| Hodge Conjecture solved by end of 2027? | $0.041 | 0 | 1.9% |
 | Callum Turner announced as next James Bond? | $0.040 | 0 | 4.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.038 | 0 | 1.3% |
 | Will Chovy win Worlds 2026 Finals MVP? | $0.038 | 0 | 5.5% |
@@ -65,6 +66,7 @@
 | Will Rockstar release GTA VI on PC after March 2027? | $0.036 | 0 | 1.6% |
 | Will Nate Sheppard be the 2026 D1 Rushing Yards Leader? | $0.035 | 0 | 5.9% |
 | Will the Central Bank of Chile make no change to the monetary policy r | $0.033 | 0 | 2.9% |
+| Will the ECB make no change to the deposit facility rate at the March  | $0.031 | 0 | 1.5% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.029 | 0 | 1.3% |
 | Will Rockstar release GTA VI on PC in January 2027 (ET)? | $0.029 | 0 | 5.5% |

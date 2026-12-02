@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-467.4 hours, 2026-11-12 16:57:15 → 2026-12-02 04:21:16 UTC, budget $200
+467.9 hours, 2026-11-12 16:57:15 → 2026-12-02 04:51:23 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+19.19 |
+| Rewards earned | $+19.26 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.39 |
-| **Net result** | **$+13.80** (+6.9%) |
+| **Net result** | **$+13.87** (+6.9%) |
 | At this rate, per day | $+0.71 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -37,6 +37,7 @@
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.173 | 0 | 1.2% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.172 | 0 | 3.0% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.162 | 0 | 2.2% |
@@ -45,7 +46,6 @@
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.7% |
 | JD Vance Republican nomination odds leader on March 31? | $0.136 | 0 | 3.1% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.134 | 0 | 1.2% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.134 | 0 | 3.7% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.120 | 0 | 0.7% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
@@ -81,6 +81,7 @@
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
 | AI labs announce 1 Millennium solution in 2026? | $0.035 | 0 | 0.5% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
+| Will the ECB make no change to the deposit facility rate at the March  | $0.031 | 0 | 1.5% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.024 | 0 | 0.2% |
