@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-188.5 hours, 2026-11-24 09:52:24 → 2026-12-02 06:22:11 UTC, budget $500
+189.0 hours, 2026-11-24 09:52:24 → 2026-12-02 06:52:25 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+19.90 |
+| Rewards earned | $+20.02 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.71 |
-| **Net result** | **$+16.18** (+3.2%) |
-| At this rate, per day | $+2.06 |
+| **Net result** | **$+16.30** (+3.3%) |
+| At this rate, per day | $+2.07 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -19,15 +19,15 @@
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.952 | 0 | 0.6% |
-| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.795 | 0 | 0.6% |
+| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.811 | 0 | 0.6% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.517 | 2 | 3.1% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.425 | 0 | 1.4% |
+| Will AI solve the Riemann Hypothesis in 2026? | $0.408 | 0 | 0.5% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.399 | 0 | 1.8% |
-| Will AI solve the Riemann Hypothesis in 2026? | $0.389 | 0 | 0.5% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
 | Next Israeli government formed by December 31, 2026? | $0.375 | 0 | 2.2% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
@@ -36,7 +36,7 @@
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.281 | 0 | 3.6% |
 | JD Vance Republican nomination odds leader on March 31? | $0.281 | 0 | 1.7% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.243 | 0 | 0.6% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.265 | 0 | 0.6% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.234 | 0 | 0.2% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.202 | 0 | 3.4% |
@@ -51,6 +51,7 @@
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.120 | 0 | 1.6% |
 | Will Anthropic's valuation hit (HIGH) $1.6T by December 31? | $0.119 | 0 | 2.8% |
+| Will the ECB make no change to the deposit facility rate at the March  | $0.116 | 0 | 2.0% |
 | Jon Ossoff 2028 presidential odds leader on December 31? | $0.109 | 0 | 1.8% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
@@ -60,7 +61,6 @@
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.056 | 0 | 2.0% |
 | Iran full airspace closure by February 28, 2027? | $0.055 | 0 | 1.1% |
-| Will the ECB make no change to the deposit facility rate at the March  | $0.055 | 0 | 1.4% |
 | Will Annie Andrews be TIME Person of the Year 2026? | $0.053 | 0 | 1.0% |
 | Will Magdalena Andersson be the next Prime Minister of Sweden? | $0.051 | 0 | 1.2% |
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | $0.051 | 0 | 0.6% |
@@ -73,7 +73,7 @@
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
 
-75 times it pulled its orders for safety (fast move or other makers leaving).
+77 times it pulled its orders for safety (fast move or other makers leaving).
 
 20 paper fills (price moved through our order).
 
