@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-468.4 hours, 2026-11-12 16:57:15 → 2026-12-02 05:21:34 UTC, budget $200
+468.9 hours, 2026-11-12 16:57:15 → 2026-12-02 05:51:48 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+19.32 |
+| Rewards earned | $+19.41 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.39 |
-| **Net result** | **$+13.92** (+7.0%) |
-| At this rate, per day | $+0.71 |
+| **Net result** | **$+14.02** (+7.0%) |
+| At this rate, per day | $+0.72 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -28,16 +28,16 @@
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.410 | 0 | 3.1% |
 | GTA VI Online released by March 31, 2027? | $0.384 | 0 | 0.8% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.371 | 0 | 1.4% |
+| Will AI solve the Riemann Hypothesis in 2026? | $0.371 | 0 | 0.6% |
 | Next Israeli government formed by December 31, 2026? | $0.345 | 0 | 3.3% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
-| Will AI solve the Riemann Hypothesis in 2026? | $0.322 | 0 | 0.5% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.201 | 0 | 1.2% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.250 | 0 | 1.3% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.172 | 0 | 3.0% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.162 | 0 | 2.2% |

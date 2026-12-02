@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-187.5 hours, 2026-11-24 09:52:24 → 2026-12-02 05:21:47 UTC, budget $500
+188.0 hours, 2026-11-24 09:52:24 → 2026-12-02 05:51:57 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+19.63 |
+| Rewards earned | $+19.77 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.71 |
-| **Net result** | **$+15.91** (+3.2%) |
-| At this rate, per day | $+2.04 |
+| **Net result** | **$+16.06** (+3.2%) |
+| At this rate, per day | $+2.05 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -27,17 +27,17 @@
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.517 | 2 | 3.1% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.425 | 0 | 1.4% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.375 | 0 | 1.8% |
 | Next Israeli government formed by December 31, 2026? | $0.375 | 0 | 2.2% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.325 | 0 | 1.8% |
+| Will AI solve the Riemann Hypothesis in 2026? | $0.346 | 0 | 0.5% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.305 | 0 | 3.9% |
-| Will AI solve the Riemann Hypothesis in 2026? | $0.296 | 0 | 0.5% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.281 | 0 | 3.6% |
+| JD Vance Republican nomination odds leader on March 31? | $0.253 | 0 | 1.7% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.242 | 0 | 0.6% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.234 | 0 | 0.2% |
-| JD Vance Republican nomination odds leader on March 31? | $0.226 | 0 | 1.7% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.202 | 0 | 3.4% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
@@ -69,11 +69,11 @@
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
+| Will Spider-Man: Brand New Day be the top grossing movie of 2026? | $0.020 | 0 | 0.4% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
-| Will Spider-Man: Brand New Day be the top grossing movie of 2026? | $0.001 | 0 | 0.6% |
 
-72 times it pulled its orders for safety (fast move or other makers leaving).
+73 times it pulled its orders for safety (fast move or other makers leaving).
 
 20 paper fills (price moved through our order).
 
