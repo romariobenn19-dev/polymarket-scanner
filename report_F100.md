@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-468.9 hours, 2026-11-12 16:57:15 → 2026-12-02 05:51:57 UTC, budget $100
+469.4 hours, 2026-11-12 16:57:15 → 2026-12-02 06:22:10 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+11.62 |
+| Rewards earned | $+11.68 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.89 |
-| **Net result** | **$+7.72** (+7.7%) |
+| **Net result** | **$+7.78** (+7.8%) |
 | At this rate, per day | $+0.40 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -20,8 +20,8 @@
 | Another GTA VI trailer released by November 30? | $0.822 | 0 | 4.0% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
+| Will AI solve the Riemann Hypothesis in 2026? | $0.396 | 0 | 0.6% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
-| Will AI solve the Riemann Hypothesis in 2026? | $0.353 | 0 | 0.6% |
 | Next Israeli government formed by December 31, 2026? | $0.345 | 0 | 3.3% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.309 | 2 | 4.8% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
@@ -29,7 +29,7 @@
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
-| Hodge Conjecture solved by end of 2027? | $0.112 | 0 | 1.8% |
+| Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.097 | 0 | 2.7% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
@@ -49,7 +49,7 @@
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.055 | 0 | 1.1% |
-| Will the ECB make no change to the deposit facility rate at the March  | $0.053 | 0 | 1.4% |
+| Will the ECB make no change to the deposit facility rate at the March  | $0.054 | 0 | 1.4% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.053 | 0 | 2.5% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.050 | 0 | 2.1% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.050 | 0 | 3.2% |
