@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-446.5 hours, 2026-11-12 16:57:15 → 2026-12-01 07:28:13 UTC, budget $200
+465.9 hours, 2026-11-12 16:57:15 → 2026-12-02 02:50:25 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+19.09 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-6.67 |
-| **Net result** | **$+12.42** (+6.2%) |
-| At this rate, per day | $+0.67 |
-| Still holding (at midpoint) | $64.00 |
+| Rewards earned | $+19.11 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-5.39 |
+| **Net result** | **$+13.72** (+6.9%) |
+| At this rate, per day | $+0.71 |
+| Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
 
@@ -19,7 +19,7 @@
 | Will Russia invade another country by December 31, 2027? | $1.798 | 2 | 4.0% |
 | Iran leadership change by June 30, 2027? | $1.532 | 2 | 3.7% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
-| Netanyahu out by end of 2026? | $0.693 | 5 | 5.2% |
+| Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.474 | 2 | 3.8% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.458 | 0 | 0.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.454 | 0 | 0.7% |
@@ -27,9 +27,9 @@
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.411 | 0 | 2.5% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.410 | 0 | 3.1% |
 | GTA VI Online released by March 31, 2027? | $0.384 | 0 | 0.8% |
+| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.349 | 0 | 1.4% |
 | Next Israeli government formed by December 31, 2026? | $0.345 | 0 | 3.3% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
-| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.325 | 0 | 1.4% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.320 | 0 | 0.5% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
@@ -48,7 +48,7 @@
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.134 | 0 | 3.7% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.120 | 0 | 0.7% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
-| AI lab announces Riemann Hypothesis solution next? | $0.106 | 1 | 2.4% |
+| AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
 | GTA VI Online released by June 30, 2027? | $0.097 | 0 | 0.5% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
@@ -90,8 +90,8 @@
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.009 | 0 | 0.3% |
 
-72 times it pulled its orders for safety (fast move or other makers leaving).
+75 times it pulled its orders for safety (fast move or other makers leaving).
 
-16 paper fills (price moved through our order).
+18 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._

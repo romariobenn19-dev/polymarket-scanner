@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-446.5 hours, 2026-11-12 16:57:15 → 2026-12-01 07:28:15 UTC, budget $100
+465.9 hours, 2026-11-12 16:57:15 → 2026-12-02 02:50:33 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+11.36 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-5.17 |
-| **Net result** | **$+6.19** (+6.2%) |
-| At this rate, per day | $+0.33 |
-| Still holding (at midpoint) | $64.00 |
+| Rewards earned | $+11.38 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-3.89 |
+| **Net result** | **$+7.49** (+7.5%) |
+| At this rate, per day | $+0.39 |
+| Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
 
@@ -18,7 +18,7 @@
 | Will Russia invade another country by December 31, 2027? | $1.246 | 0 | 4.0% |
 | Will the Iranian regime fall before 2028? | $1.111 | 2 | 5.8% |
 | Another GTA VI trailer released by November 30? | $0.822 | 0 | 4.0% |
-| Netanyahu out by end of 2026? | $0.693 | 5 | 5.2% |
+| Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Next Israeli government formed by December 31, 2026? | $0.345 | 0 | 3.3% |
@@ -36,7 +36,7 @@
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.082 | 0 | 3.7% |
 | Jack Lowden announced as next James Bond? | $0.077 | 0 | 2.6% |
 | JD Vance Republican nomination odds leader on March 31? | $0.075 | 0 | 3.3% |
-| AI lab announces Riemann Hypothesis solution next? | $0.074 | 1 | 1.7% |
+| AI lab announces Riemann Hypothesis solution next? | $0.074 | 2 | 1.7% |
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.070 | 0 | 3.6% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
@@ -60,6 +60,7 @@
 | Callum Turner announced as next James Bond? | $0.040 | 0 | 4.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.038 | 0 | 1.3% |
 | Will Chovy win Worlds 2026 Finals MVP? | $0.038 | 0 | 5.5% |
+| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.037 | 0 | 0.6% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.036 | 0 | 1.6% |
 | Will Nate Sheppard be the 2026 D1 Rushing Yards Leader? | $0.035 | 0 | 5.9% |
@@ -74,12 +75,11 @@
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.023 | 0 | 1.6% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
-| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.013 | 0 | 0.3% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
 
-68 times it pulled its orders for safety (fast move or other makers leaving).
+71 times it pulled its orders for safety (fast move or other makers leaving).
 
-12 paper fills (price moved through our order).
+14 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._
