@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-471.6 hours, 2026-11-12 15:14:49 → 2026-12-02 06:52:30 UTC, budget $50
+472.1 hours, 2026-11-12 15:14:49 → 2026-12-02 07:22:45 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+1.85 |
+| Rewards earned | $+1.86 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.40** (+0.8%) |
+| **Net result** | **$+0.42** (+0.8%) |
 | At this rate, per day | $+0.02 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -14,7 +14,7 @@
 
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
-| Will AI solve the Riemann Hypothesis in 2026? | $0.318 | 0 | 0.6% |
+| Will AI solve the Riemann Hypothesis in 2026? | $0.336 | 0 | 0.5% |
 | Will it be confirmed that a software or configuration error caused the | $0.303 | 2 | 6.5% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.113 | 0 | 2.9% |
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Re | $0.097 | 2 | 4.1% |
