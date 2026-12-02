@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-466.9 hours, 2026-11-12 16:57:15 → 2026-12-02 03:51:01 UTC, budget $200
+467.4 hours, 2026-11-12 16:57:15 → 2026-12-02 04:21:16 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+19.16 |
+| Rewards earned | $+19.19 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.39 |
-| **Net result** | **$+13.77** (+6.9%) |
+| **Net result** | **$+13.80** (+6.9%) |
 | At this rate, per day | $+0.71 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -44,11 +44,11 @@
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.7% |
+| JD Vance Republican nomination odds leader on March 31? | $0.136 | 0 | 3.1% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.134 | 0 | 1.2% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.134 | 0 | 3.7% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.120 | 0 | 0.7% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
-| JD Vance Republican nomination odds leader on March 31? | $0.106 | 0 | 3.2% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
 | GTA VI Online released by June 30, 2027? | $0.097 | 0 | 0.5% |

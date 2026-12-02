@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-186.0 hours, 2026-11-24 09:52:24 → 2026-12-02 03:51:00 UTC, budget $500
+186.5 hours, 2026-11-24 09:52:24 → 2026-12-02 04:21:16 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+19.37 |
+| Rewards earned | $+19.41 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.71 |
-| **Net result** | **$+15.65** (+3.1%) |
+| **Net result** | **$+15.70** (+3.1%) |
 | At this rate, per day | $+2.02 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -19,7 +19,7 @@
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.952 | 0 | 0.6% |
-| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.782 | 0 | 0.6% |
+| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.795 | 0 | 0.6% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
@@ -41,12 +41,12 @@
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.202 | 0 | 3.4% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.185 | 0 | 0.7% |
+| JD Vance Republican nomination odds leader on March 31? | $0.168 | 0 | 1.7% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.167 | 0 | 1.2% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.6% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
-| JD Vance Republican nomination odds leader on March 31? | $0.138 | 0 | 1.7% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.120 | 0 | 1.6% |

@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-468.6 hours, 2026-11-12 15:14:49 → 2026-12-02 03:51:09 UTC, budget $50
+469.1 hours, 2026-11-12 15:14:49 → 2026-12-02 04:21:19 UTC, budget $50
 
 | | |
 |---|---|
 | Rewards earned | $+1.68 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.23** (+0.5%) |
+| **Net result** | **$+0.24** (+0.5%) |
 | At this rate, per day | $+0.01 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -42,6 +42,7 @@
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
+| Will the ECB make no change to the deposit facility rate at the March  | $0.001 | 0 | 1.5% |
 
 28 times it pulled its orders for safety (fast move or other makers leaving).
 
