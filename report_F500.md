@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-189.5 hours, 2026-11-24 09:52:24 → 2026-12-02 07:22:41 UTC, budget $500
+190.0 hours, 2026-11-24 09:52:24 → 2026-12-02 07:50:25 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+20.25 |
+| Rewards earned | $+20.34 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.71 |
-| **Net result** | **$+16.54** (+3.3%) |
-| At this rate, per day | $+2.09 |
+| **Net result** | **$+16.63** (+3.3%) |
+| At this rate, per day | $+2.10 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -19,7 +19,7 @@
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.952 | 0 | 0.6% |
-| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.842 | 0 | 0.6% |
+| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.860 | 0 | 0.6% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
@@ -27,18 +27,18 @@
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.517 | 2 | 3.1% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.426 | 0 | 0.5% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.425 | 0 | 1.4% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.400 | 0 | 1.8% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.420 | 0 | 1.8% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
 | Next Israeli government formed by December 31, 2026? | $0.375 | 0 | 2.2% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
+| JD Vance Republican nomination odds leader on March 31? | $0.308 | 0 | 1.7% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.305 | 0 | 3.9% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.283 | 0 | 0.6% |
-| JD Vance Republican nomination odds leader on March 31? | $0.282 | 0 | 1.7% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.281 | 0 | 3.6% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.280 | 0 | 3.6% |
-| Another NVIDIA board member announced resignation or removal by Decemb | $0.236 | 0 | 0.2% |
+| Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.202 | 0 | 3.4% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |

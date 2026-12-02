@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-470.4 hours, 2026-11-12 16:57:15 → 2026-12-02 07:22:36 UTC, budget $200
+470.9 hours, 2026-11-12 16:57:15 → 2026-12-02 07:50:21 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+19.58 |
+| Rewards earned | $+19.63 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.39 |
-| **Net result** | **$+14.19** (+7.1%) |
-| At this rate, per day | $+0.72 |
+| **Net result** | **$+14.23** (+7.1%) |
+| At this rate, per day | $+0.73 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -34,7 +34,7 @@
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.275 | 0 | 1.3% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.295 | 0 | 1.3% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
@@ -84,13 +84,13 @@
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
+| Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.024 | 0 | 0.2% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.009 | 0 | 0.3% |
-| Another NVIDIA board member announced resignation or removal by Decemb | $0.001 | 0 | 0.4% |
 
 76 times it pulled its orders for safety (fast move or other makers leaving).
 
