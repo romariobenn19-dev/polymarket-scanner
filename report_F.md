@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-469.6 hours, 2026-11-12 15:14:49 → 2026-12-02 04:51:36 UTC, budget $50
+470.1 hours, 2026-11-12 15:14:49 → 2026-12-02 05:21:51 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+1.71 |
+| Rewards earned | $+1.73 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.27** (+0.5%) |
+| **Net result** | **$+0.29** (+0.6%) |
 | At this rate, per day | $+0.01 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -15,7 +15,7 @@
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
 | Will it be confirmed that a software or configuration error caused the | $0.303 | 2 | 6.5% |
-| Will AI solve the Riemann Hypothesis in 2026? | $0.206 | 0 | 0.6% |
+| Will AI solve the Riemann Hypothesis in 2026? | $0.207 | 0 | 0.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.113 | 0 | 2.9% |
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Re | $0.097 | 2 | 4.1% |
 | Will Gemini Krypton debut in the top 3 of the Text Arena leaderboard b | $0.070 | 0 | 8.0% |
@@ -25,6 +25,7 @@
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.065 | 0 | 0.5% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
 | 17 or fewer votes for Chris Van Hollen for Senate Democratic Leader? | $0.054 | 0 | 10.0% |
+| Will the ECB make no change to the deposit facility rate at the March  | $0.053 | 0 | 1.4% |
 | Will no listed leader be out before 2027? | $0.053 | 0 | 3.7% |
 | Will Darius Acuff Jr. win the 2026-27 NBA Rookie of the Year? | $0.047 | 0 | 13.7% |
 | Will Anthropic raise between $65B and $75B in its IPO? | $0.047 | 0 | 2.6% |
@@ -35,7 +36,6 @@
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
-| Will the ECB make no change to the deposit facility rate at the March  | $0.031 | 0 | 1.5% |
 | Netanyahu out by June 30, 2027? | $0.019 | 0 | 5.5% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.016 | 0 | 2.2% |

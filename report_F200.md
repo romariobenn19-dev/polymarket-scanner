@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-467.9 hours, 2026-11-12 16:57:15 → 2026-12-02 04:51:23 UTC, budget $200
+468.4 hours, 2026-11-12 16:57:15 → 2026-12-02 05:21:34 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+19.26 |
+| Rewards earned | $+19.32 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.39 |
-| **Net result** | **$+13.87** (+6.9%) |
+| **Net result** | **$+13.92** (+7.0%) |
 | At this rate, per day | $+0.71 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -31,13 +31,13 @@
 | Next Israeli government formed by December 31, 2026? | $0.345 | 0 | 3.3% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
-| Will AI solve the Riemann Hypothesis in 2026? | $0.320 | 0 | 0.5% |
+| Will AI solve the Riemann Hypothesis in 2026? | $0.322 | 0 | 0.5% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.173 | 0 | 1.2% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.201 | 0 | 1.2% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.172 | 0 | 3.0% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.162 | 0 | 2.2% |
@@ -70,6 +70,7 @@
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
+| Will the ECB make no change to the deposit facility rate at the March  | $0.053 | 0 | 1.4% |
 | Will Annie Andrews be TIME Person of the Year 2026? | $0.053 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.050 | 0 | 3.4% |
 | Russia x Ukraine ceasefire agreement by December 31, 2027? | $0.050 | 0 | 3.7% |
@@ -81,7 +82,6 @@
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
 | AI labs announce 1 Millennium solution in 2026? | $0.035 | 0 | 0.5% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
-| Will the ECB make no change to the deposit facility rate at the March  | $0.031 | 0 | 1.5% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.024 | 0 | 0.2% |
