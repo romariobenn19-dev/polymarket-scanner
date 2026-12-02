@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-185.5 hours, 2026-11-24 09:52:24 → 2026-12-02 03:20:23 UTC, budget $500
+186.0 hours, 2026-11-24 09:52:24 → 2026-12-02 03:51:00 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+19.32 |
+| Rewards earned | $+19.37 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.71 |
-| **Net result** | **$+15.60** (+3.1%) |
+| **Net result** | **$+15.65** (+3.1%) |
 | At this rate, per day | $+2.02 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -19,8 +19,8 @@
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.952 | 0 | 0.6% |
+| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.782 | 0 | 0.6% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
-| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.762 | 0 | 0.6% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
@@ -46,12 +46,12 @@
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.6% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
+| JD Vance Republican nomination odds leader on March 31? | $0.138 | 0 | 1.7% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.120 | 0 | 1.6% |
 | Will Anthropic's valuation hit (HIGH) $1.6T by December 31? | $0.119 | 0 | 2.8% |
 | Jon Ossoff 2028 presidential odds leader on December 31? | $0.109 | 0 | 1.8% |
-| JD Vance Republican nomination odds leader on March 31? | $0.108 | 0 | 1.7% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
@@ -71,7 +71,7 @@
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
 
-71 times it pulled its orders for safety (fast move or other makers leaving).
+72 times it pulled its orders for safety (fast move or other makers leaving).
 
 20 paper fills (price moved through our order).
 
