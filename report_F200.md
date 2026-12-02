@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-465.9 hours, 2026-11-12 16:57:15 → 2026-12-02 02:50:25 UTC, budget $200
+466.4 hours, 2026-11-12 16:57:15 → 2026-12-02 03:20:23 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+19.11 |
+| Rewards earned | $+19.13 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.39 |
-| **Net result** | **$+13.72** (+6.9%) |
+| **Net result** | **$+13.74** (+6.9%) |
 | At this rate, per day | $+0.71 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -27,7 +27,7 @@
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.411 | 0 | 2.5% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.410 | 0 | 3.1% |
 | GTA VI Online released by March 31, 2027? | $0.384 | 0 | 0.8% |
-| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.349 | 0 | 1.4% |
+| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.371 | 0 | 1.4% |
 | Next Israeli government formed by December 31, 2026? | $0.345 | 0 | 3.3% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |

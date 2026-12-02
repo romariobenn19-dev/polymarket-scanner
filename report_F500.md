@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-185.0 hours, 2026-11-24 09:52:24 → 2026-12-02 02:50:29 UTC, budget $500
+185.5 hours, 2026-11-24 09:52:24 → 2026-12-02 03:20:23 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+19.27 |
+| Rewards earned | $+19.32 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.71 |
-| **Net result** | **$+15.56** (+3.1%) |
+| **Net result** | **$+15.60** (+3.1%) |
 | At this rate, per day | $+2.02 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -20,7 +20,7 @@
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.952 | 0 | 0.6% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
-| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.740 | 0 | 0.6% |
+| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.762 | 0 | 0.6% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
@@ -59,13 +59,13 @@
 | Netanyahu out by June 30, 2027? | $0.058 | 0 | 1.9% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.056 | 0 | 2.0% |
+| Iran full airspace closure by February 28, 2027? | $0.055 | 0 | 1.1% |
 | Will Annie Andrews be TIME Person of the Year 2026? | $0.053 | 0 | 1.0% |
 | Will Magdalena Andersson be the next Prime Minister of Sweden? | $0.051 | 0 | 1.2% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.047 | 0 | 1.4% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.047 | 0 | 2.6% |
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
-| Iran full airspace closure by February 28, 2027? | $0.029 | 0 | 1.2% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |

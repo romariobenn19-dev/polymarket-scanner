@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-465.9 hours, 2026-11-12 16:57:15 → 2026-12-02 02:50:33 UTC, budget $100
+466.4 hours, 2026-11-12 16:57:15 → 2026-12-02 03:20:24 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+11.38 |
+| Rewards earned | $+11.40 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.89 |
-| **Net result** | **$+7.49** (+7.5%) |
+| **Net result** | **$+7.51** (+7.5%) |
 | At this rate, per day | $+0.39 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -44,6 +44,7 @@
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.064 | 0 | 0.5% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.061 | 0 | 4.7% |
+| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.059 | 0 | 0.7% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.055 | 0 | 1.1% |
@@ -60,7 +61,6 @@
 | Callum Turner announced as next James Bond? | $0.040 | 0 | 4.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.038 | 0 | 1.3% |
 | Will Chovy win Worlds 2026 Finals MVP? | $0.038 | 0 | 5.5% |
-| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.037 | 0 | 0.6% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.036 | 0 | 1.6% |
 | Will Nate Sheppard be the 2026 D1 Rushing Yards Leader? | $0.035 | 0 | 5.9% |
