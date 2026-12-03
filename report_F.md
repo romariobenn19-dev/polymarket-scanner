@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-497.5 hours, 2026-11-12 15:14:49 → 2026-12-03 08:43:00 UTC, budget $50
+498.0 hours, 2026-11-12 15:14:49 → 2026-12-03 09:13:15 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+1.92 |
+| Rewards earned | $+1.96 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.48** (+1.0%) |
+| **Net result** | **$+0.52** (+1.0%) |
 | At this rate, per day | $+0.02 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -19,6 +19,7 @@
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.113 | 0 | 2.9% |
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Re | $0.097 | 2 | 4.1% |
 | Russian missile or drone impact in an EU country by December 31, 2026? | $0.089 | 0 | 5.4% |
+| AI lab announces Riemann Hypothesis solution next? | $0.075 | 0 | 2.7% |
 | Will Gemini Krypton debut in the top 3 of the Text Arena leaderboard b | $0.070 | 0 | 8.0% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
 | Will Riyadh airport be closed by December 15, 2026? | $0.066 | 0 | 15.8% |
@@ -34,7 +35,6 @@
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will Alibaba have the best Chinese AI model at the end of November 202 | $0.041 | 0 | 9.8% |
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
-| AI lab announces Riemann Hypothesis solution next? | $0.037 | 0 | 2.6% |
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
 | Netanyahu out by June 30, 2027? | $0.019 | 0 | 5.5% |
