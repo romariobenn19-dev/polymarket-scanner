@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-497.8 hours, 2026-11-12 16:57:15 → 2026-12-03 10:43:58 UTC, budget $200
+498.3 hours, 2026-11-12 16:57:15 → 2026-12-03 11:14:17 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+20.79 |
+| Rewards earned | $+20.88 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+14.90** (+7.4%) |
+| **Net result** | **$+14.99** (+7.5%) |
 | At this rate, per day | $+0.72 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -19,7 +19,7 @@
 | Will Russia invade another country by December 31, 2027? | $1.798 | 2 | 4.0% |
 | Iran leadership change by June 30, 2027? | $1.532 | 2 | 3.7% |
 | Next Israeli government formed by December 31, 2026? | $0.985 | 2 | 5.8% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.768 | 2 | 3.9% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.805 | 2 | 3.8% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.458 | 0 | 0.8% |
@@ -51,6 +51,7 @@
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.120 | 0 | 0.7% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
+| Will China blockade Taiwan by December 31, 2027? | $0.102 | 0 | 4.8% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
 | GTA VI Online released by June 30, 2027? | $0.097 | 0 | 0.5% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
@@ -73,7 +74,6 @@
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.053 | 0 | 1.4% |
 | Will Annie Andrews be TIME Person of the Year 2026? | $0.053 | 0 | 1.0% |
-| Will China blockade Taiwan by December 31, 2027? | $0.051 | 0 | 4.6% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.050 | 0 | 3.4% |
 | Russia x Ukraine ceasefire agreement by December 31, 2027? | $0.050 | 0 | 3.7% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
@@ -94,7 +94,7 @@
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.009 | 0 | 0.3% |
 
-82 times it pulled its orders for safety (fast move or other makers leaving).
+83 times it pulled its orders for safety (fast move or other makers leaving).
 
 22 paper fills (price moved through our order).
 

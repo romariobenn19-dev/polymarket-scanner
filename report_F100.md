@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-497.8 hours, 2026-11-12 16:57:15 → 2026-12-03 10:43:57 UTC, budget $100
+498.3 hours, 2026-11-12 16:57:15 → 2026-12-03 11:14:18 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+12.84 |
+| Rewards earned | $+12.91 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.39 |
-| **Net result** | **$+8.45** (+8.5%) |
+| **Net result** | **$+8.52** (+8.5%) |
 | At this rate, per day | $+0.41 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -21,7 +21,7 @@
 | Another GTA VI trailer released by November 30? | $0.822 | 0 | 4.0% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.576 | 2 | 4.2% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.588 | 2 | 4.0% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.433 | 0 | 0.5% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.279 | 0 | 3.6% |
@@ -33,6 +33,7 @@
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.097 | 0 | 2.7% |
+| Will China blockade Taiwan by December 31, 2027? | $0.090 | 0 | 4.2% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.082 | 0 | 3.7% |
@@ -61,7 +62,6 @@
 | Will Alibaba have the best Chinese AI model at the end of November 202 | $0.041 | 0 | 9.8% |
 | Will Morgan Wallen be the Billboard #1 top artist in 2026? | $0.041 | 0 | 2.1% |
 | Callum Turner announced as next James Bond? | $0.040 | 0 | 4.9% |
-| Will China blockade Taiwan by December 31, 2027? | $0.039 | 0 | 3.6% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.038 | 0 | 1.3% |
 | Will Chovy win Worlds 2026 Finals MVP? | $0.038 | 0 | 5.5% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
@@ -81,7 +81,7 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
 
-76 times it pulled its orders for safety (fast move or other makers leaving).
+77 times it pulled its orders for safety (fast move or other makers leaving).
 
 16 paper fills (price moved through our order).
 
