@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-501.0 hours, 2026-11-12 15:14:49 → 2026-12-03 12:14:54 UTC, budget $50
+501.5 hours, 2026-11-12 15:14:49 → 2026-12-03 12:42:13 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+2.09 |
+| Rewards earned | $+2.13 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.65** (+1.3%) |
+| **Net result** | **$+0.69** (+1.4%) |
 | At this rate, per day | $+0.03 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -24,6 +24,7 @@
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
 | Will Riyadh airport be closed by December 15, 2026? | $0.066 | 0 | 15.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.065 | 0 | 0.5% |
+| Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.057 | 0 | 3.7% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
 | 17 or fewer votes for Chris Van Hollen for Senate Democratic Leader? | $0.054 | 0 | 10.0% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.053 | 0 | 1.4% |
@@ -39,7 +40,6 @@
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
 | Netanyahu out by June 30, 2027? | $0.019 | 0 | 5.5% |
-| Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.017 | 0 | 9.2% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.016 | 0 | 2.2% |
 | Will Google be the best AI lab on January 15, 2027? | $0.014 | 0 | 8.3% |
@@ -47,7 +47,7 @@
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
 
-29 times it pulled its orders for safety (fast move or other makers leaving).
+30 times it pulled its orders for safety (fast move or other makers leaving).
 
 4 paper fills (price moved through our order).
 

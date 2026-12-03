@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-499.3 hours, 2026-11-12 16:57:15 → 2026-12-03 12:14:47 UTC, budget $100
+499.7 hours, 2026-11-12 16:57:15 → 2026-12-03 12:42:09 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+13.04 |
+| Rewards earned | $+13.11 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.39 |
-| **Net result** | **$+8.64** (+8.6%) |
+| **Net result** | **$+8.72** (+8.7%) |
 | At this rate, per day | $+0.42 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -20,8 +20,8 @@
 | Next Israeli government formed by December 31, 2026? | $0.945 | 2 | 5.6% |
 | Another GTA VI trailer released by November 30? | $0.822 | 0 | 4.0% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.673 | 2 | 3.8% |
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.641 | 2 | 3.8% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.433 | 0 | 0.5% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.279 | 0 | 3.6% |
@@ -48,6 +48,7 @@
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.061 | 0 | 4.7% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.059 | 0 | 0.7% |
+| Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.056 | 0 | 3.7% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.055 | 0 | 1.1% |
@@ -77,12 +78,11 @@
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.027 | 0 | 1.9% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.023 | 0 | 1.6% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
-| Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.015 | 0 | 9.1% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
 
-79 times it pulled its orders for safety (fast move or other makers leaving).
+80 times it pulled its orders for safety (fast move or other makers leaving).
 
 16 paper fills (price moved through our order).
 

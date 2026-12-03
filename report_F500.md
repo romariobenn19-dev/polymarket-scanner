@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-218.4 hours, 2026-11-24 09:52:24 → 2026-12-03 12:14:47 UTC, budget $500
+218.8 hours, 2026-11-24 09:52:24 → 2026-12-03 12:42:11 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+22.28 |
+| Rewards earned | $+22.39 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.21 |
-| **Net result** | **$+18.07** (+3.6%) |
+| **Net result** | **$+18.18** (+3.6%) |
 | At this rate, per day | $+1.99 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -20,8 +20,8 @@
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $1.018 | 0 | 0.6% |
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.956 | 2 | 3.3% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.952 | 0 | 0.6% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.924 | 2 | 3.3% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
@@ -44,7 +44,7 @@
 | Will China blockade Taiwan by December 31, 2027? | $0.199 | 0 | 5.7% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.185 | 0 | 0.7% |
-| US announces end of Iranian blockade by January 31, 2027? | $0.170 | 0 | 1.2% |
+| US announces end of Iranian blockade by January 31, 2027? | $0.180 | 0 | 1.1% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.161 | 2 | 3.7% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
@@ -52,17 +52,18 @@
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
+| Will Nebius default before 2028? | $0.122 | 0 | 1.2% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.120 | 0 | 1.6% |
 | Will Anthropic's valuation hit (HIGH) $1.6T by December 31? | $0.119 | 0 | 2.8% |
 | Will Thinking Machines default before 2028? | $0.116 | 0 | 1.4% |
 | Jon Ossoff 2028 presidential odds leader on December 31? | $0.109 | 0 | 1.8% |
 | Will TIME's Person of the Year for 2026 be a woman? | $0.107 | 0 | 2.6% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
-| Will Nebius default before 2028? | $0.095 | 0 | 1.1% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
 | Netanyahu out by June 30, 2027? | $0.058 | 0 | 1.9% |
+| Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.057 | 0 | 3.7% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.056 | 0 | 2.0% |
 | Iran full airspace closure by February 28, 2027? | $0.055 | 0 | 1.1% |
@@ -77,11 +78,10 @@
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
-| Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.015 | 0 | 9.0% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
 
-86 times it pulled its orders for safety (fast move or other makers leaving).
+87 times it pulled its orders for safety (fast move or other makers leaving).
 
 24 paper fills (price moved through our order).
 

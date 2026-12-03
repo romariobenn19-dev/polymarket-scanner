@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-499.3 hours, 2026-11-12 16:57:15 → 2026-12-03 12:14:43 UTC, budget $200
+499.7 hours, 2026-11-12 16:57:15 → 2026-12-03 12:42:09 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+21.00 |
+| Rewards earned | $+21.08 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-7.14 |
-| **Net result** | **$+13.86** (+6.9%) |
+| **Net result** | **$+13.93** (+7.0%) |
 | At this rate, per day | $+0.67 |
 | Still holding (at midpoint) | $6.25 |
 
@@ -19,7 +19,7 @@
 | Will Russia invade another country by December 31, 2027? | $1.798 | 2 | 4.0% |
 | Iran leadership change by June 30, 2027? | $1.532 | 2 | 3.7% |
 | Next Israeli government formed by December 31, 2026? | $0.985 | 2 | 5.8% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.878 | 2 | 3.8% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.910 | 2 | 3.8% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.458 | 0 | 0.8% |
@@ -72,6 +72,7 @@
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
+| Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.055 | 0 | 3.6% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.053 | 0 | 1.4% |
 | Will Annie Andrews be TIME Person of the Year 2026? | $0.053 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.050 | 0 | 3.4% |
@@ -92,10 +93,9 @@
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
-| Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.014 | 0 | 8.8% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.009 | 0 | 0.3% |
 
-84 times it pulled its orders for safety (fast move or other makers leaving).
+85 times it pulled its orders for safety (fast move or other makers leaving).
 
 23 paper fills (price moved through our order).
 
