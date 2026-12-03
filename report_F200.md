@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-494.8 hours, 2026-11-12 16:57:15 → 2026-12-03 07:42:24 UTC, budget $200
+495.2 hours, 2026-11-12 16:57:15 → 2026-12-03 08:12:08 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+19.73 |
+| Rewards earned | $+19.84 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.39 |
-| **Net result** | **$+14.33** (+7.2%) |
+| **Net result** | **$+14.45** (+7.2%) |
 | At this rate, per day | $+0.70 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -20,7 +20,7 @@
 | Iran leadership change by June 30, 2027? | $1.532 | 2 | 3.7% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.520 | 2 | 3.8% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.567 | 2 | 3.9% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.458 | 0 | 0.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.454 | 0 | 0.7% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
@@ -48,6 +48,7 @@
 | JD Vance Republican nomination odds leader on March 31? | $0.136 | 0 | 3.1% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.134 | 0 | 3.7% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.120 | 0 | 0.7% |
+| Jon Ossoff Democratic nomination odds leader on December 31? | $0.119 | 2 | 4.9% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
@@ -72,7 +73,6 @@
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.053 | 0 | 1.4% |
 | Will Annie Andrews be TIME Person of the Year 2026? | $0.053 | 0 | 1.0% |
-| Jon Ossoff Democratic nomination odds leader on December 31? | $0.053 | 2 | 4.6% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.050 | 0 | 3.4% |
 | Russia x Ukraine ceasefire agreement by December 31, 2027? | $0.050 | 0 | 3.7% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
