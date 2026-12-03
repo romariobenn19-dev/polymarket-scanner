@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-498.8 hours, 2026-11-12 16:57:15 → 2026-12-03 11:44:29 UTC, budget $100
+499.3 hours, 2026-11-12 16:57:15 → 2026-12-03 12:14:47 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+12.96 |
+| Rewards earned | $+13.04 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.39 |
-| **Net result** | **$+8.57** (+8.6%) |
-| At this rate, per day | $+0.41 |
+| **Net result** | **$+8.64** (+8.6%) |
+| At this rate, per day | $+0.42 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -21,7 +21,7 @@
 | Another GTA VI trailer released by November 30? | $0.822 | 0 | 4.0% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.605 | 2 | 3.9% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.641 | 2 | 3.8% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.433 | 0 | 0.5% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.279 | 0 | 3.6% |
@@ -29,9 +29,9 @@
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
+| Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
-| Will China blockade Taiwan by December 31, 2027? | $0.127 | 0 | 4.2% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.097 | 0 | 2.7% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
@@ -77,11 +77,12 @@
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.027 | 0 | 1.9% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.023 | 0 | 1.6% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
+| Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.015 | 0 | 9.1% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
 
-78 times it pulled its orders for safety (fast move or other makers leaving).
+79 times it pulled its orders for safety (fast move or other makers leaving).
 
 16 paper fills (price moved through our order).
 
