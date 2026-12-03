@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-496.3 hours, 2026-11-12 16:57:15 → 2026-12-03 09:13:07 UTC, budget $200
+496.8 hours, 2026-11-12 16:57:15 → 2026-12-03 09:43:26 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+20.00 |
+| Rewards earned | $+20.15 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.39 |
-| **Net result** | **$+14.60** (+7.3%) |
+| **Net result** | **$+14.76** (+7.4%) |
 | At this rate, per day | $+0.71 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -20,7 +20,8 @@
 | Iran leadership change by June 30, 2027? | $1.532 | 2 | 3.7% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.656 | 2 | 3.9% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.692 | 2 | 3.9% |
+| Next Israeli government formed by December 31, 2026? | $0.469 | 0 | 3.2% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.458 | 0 | 0.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.454 | 0 | 0.7% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
@@ -29,7 +30,6 @@
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.411 | 0 | 2.5% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.410 | 0 | 3.1% |
 | GTA VI Online released by March 31, 2027? | $0.384 | 0 | 0.8% |
-| Next Israeli government formed by December 31, 2026? | $0.352 | 0 | 3.3% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
@@ -93,7 +93,7 @@
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.009 | 0 | 0.3% |
 
-78 times it pulled its orders for safety (fast move or other makers leaving).
+79 times it pulled its orders for safety (fast move or other makers leaving).
 
 20 paper fills (price moved through our order).
 

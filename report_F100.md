@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-496.3 hours, 2026-11-12 16:57:15 → 2026-12-03 09:13:13 UTC, budget $100
+496.8 hours, 2026-11-12 16:57:15 → 2026-12-03 09:43:26 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+12.13 |
+| Rewards earned | $+12.21 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.89 |
-| **Net result** | **$+8.23** (+8.2%) |
+| **Net result** | **$+8.31** (+8.3%) |
 | At this rate, per day | $+0.40 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -20,10 +20,10 @@
 | Another GTA VI trailer released by November 30? | $0.822 | 0 | 4.0% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.493 | 2 | 4.6% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.529 | 2 | 4.5% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.433 | 0 | 0.5% |
+| Next Israeli government formed by December 31, 2026? | $0.393 | 0 | 2.5% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
-| Next Israeli government formed by December 31, 2026? | $0.348 | 0 | 3.3% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.279 | 0 | 3.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
@@ -80,7 +80,7 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
 
-72 times it pulled its orders for safety (fast move or other makers leaving).
+73 times it pulled its orders for safety (fast move or other makers leaving).
 
 14 paper fills (price moved through our order).
 
