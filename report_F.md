@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-497.0 hours, 2026-11-12 15:14:49 → 2026-12-03 08:12:12 UTC, budget $50
+497.5 hours, 2026-11-12 15:14:49 → 2026-12-03 08:43:00 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+1.89 |
+| Rewards earned | $+1.92 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.44** (+0.9%) |
+| **Net result** | **$+0.48** (+1.0%) |
 | At this rate, per day | $+0.02 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -34,6 +34,7 @@
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will Alibaba have the best Chinese AI model at the end of November 202 | $0.041 | 0 | 9.8% |
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
+| AI lab announces Riemann Hypothesis solution next? | $0.037 | 0 | 2.6% |
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
 | Netanyahu out by June 30, 2027? | $0.019 | 0 | 5.5% |

@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-495.2 hours, 2026-11-12 16:57:15 → 2026-12-03 08:12:08 UTC, budget $200
+495.8 hours, 2026-11-12 16:57:15 → 2026-12-03 08:42:54 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+19.84 |
+| Rewards earned | $+19.93 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.39 |
-| **Net result** | **$+14.45** (+7.2%) |
+| **Net result** | **$+14.53** (+7.3%) |
 | At this rate, per day | $+0.70 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -20,7 +20,7 @@
 | Iran leadership change by June 30, 2027? | $1.532 | 2 | 3.7% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.567 | 2 | 3.9% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.614 | 2 | 3.9% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.458 | 0 | 0.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.454 | 0 | 0.7% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
@@ -42,13 +42,13 @@
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.162 | 0 | 2.2% |
 | Next Claude Opus (5.6+) released by November 30, 2026? | $0.160 | 0 | 2.6% |
+| Jon Ossoff Democratic nomination odds leader on December 31? | $0.159 | 2 | 4.2% |
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.7% |
 | JD Vance Republican nomination odds leader on March 31? | $0.136 | 0 | 3.1% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.134 | 0 | 3.7% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.120 | 0 | 0.7% |
-| Jon Ossoff Democratic nomination odds leader on December 31? | $0.119 | 2 | 4.9% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |

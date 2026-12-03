@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-495.2 hours, 2026-11-12 16:57:15 → 2026-12-03 08:12:10 UTC, budget $100
+495.8 hours, 2026-11-12 16:57:15 → 2026-12-03 08:42:58 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+12.03 |
+| Rewards earned | $+12.08 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.89 |
-| **Net result** | **$+8.14** (+8.1%) |
-| At this rate, per day | $+0.39 |
+| **Net result** | **$+8.19** (+8.2%) |
+| At this rate, per day | $+0.40 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -20,8 +20,8 @@
 | Another GTA VI trailer released by November 30? | $0.822 | 0 | 4.0% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.451 | 2 | 4.7% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.433 | 0 | 0.5% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.403 | 2 | 4.7% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Next Israeli government formed by December 31, 2026? | $0.345 | 0 | 3.3% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.279 | 0 | 3.6% |
