@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-470.9 hours, 2026-11-12 16:57:15 → 2026-12-02 07:50:19 UTC, budget $100
+494.8 hours, 2026-11-12 16:57:15 → 2026-12-03 07:42:24 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+11.94 |
+| Rewards earned | $+11.99 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.89 |
-| **Net result** | **$+8.05** (+8.0%) |
-| At this rate, per day | $+0.41 |
+| **Net result** | **$+8.09** (+8.1%) |
+| At this rate, per day | $+0.39 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -22,8 +22,8 @@
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.433 | 0 | 0.5% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.356 | 2 | 4.7% |
 | Next Israeli government formed by December 31, 2026? | $0.345 | 0 | 3.3% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.309 | 2 | 4.8% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.279 | 0 | 3.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |

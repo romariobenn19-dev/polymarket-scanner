@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-190.0 hours, 2026-11-24 09:52:24 → 2026-12-02 07:50:25 UTC, budget $500
+213.8 hours, 2026-11-24 09:52:24 → 2026-12-03 07:42:27 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+20.34 |
+| Rewards earned | $+20.48 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.71 |
-| **Net result** | **$+16.63** (+3.3%) |
-| At this rate, per day | $+2.10 |
+| **Net result** | **$+16.76** (+3.4%) |
+| At this rate, per day | $+1.88 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -23,8 +23,8 @@
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.565 | 2 | 3.1% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.517 | 2 | 3.1% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.426 | 0 | 0.5% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.425 | 0 | 1.4% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.420 | 0 | 1.8% |
@@ -67,14 +67,17 @@
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.047 | 0 | 1.4% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.047 | 0 | 2.6% |
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
+| Jon Ossoff Democratic nomination odds leader on December 31? | $0.033 | 2 | 3.7% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
+| Will Thinking Machines default before 2028? | $0.029 | 0 | 1.4% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
+| Will TIME's Person of the Year for 2026 be a woman? | $0.028 | 0 | 2.7% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
 
-77 times it pulled its orders for safety (fast move or other makers leaving).
+78 times it pulled its orders for safety (fast move or other makers leaving).
 
-20 paper fills (price moved through our order).
+22 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._

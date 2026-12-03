@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-470.9 hours, 2026-11-12 16:57:15 → 2026-12-02 07:50:21 UTC, budget $200
+494.8 hours, 2026-11-12 16:57:15 → 2026-12-03 07:42:24 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+19.63 |
+| Rewards earned | $+19.73 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.39 |
-| **Net result** | **$+14.23** (+7.1%) |
-| At this rate, per day | $+0.73 |
+| **Net result** | **$+14.33** (+7.2%) |
+| At this rate, per day | $+0.70 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -20,7 +20,7 @@
 | Iran leadership change by June 30, 2027? | $1.532 | 2 | 3.7% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.474 | 2 | 3.8% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.520 | 2 | 3.8% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.458 | 0 | 0.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.454 | 0 | 0.7% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
@@ -72,6 +72,7 @@
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.053 | 0 | 1.4% |
 | Will Annie Andrews be TIME Person of the Year 2026? | $0.053 | 0 | 1.0% |
+| Jon Ossoff Democratic nomination odds leader on December 31? | $0.053 | 2 | 4.6% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.050 | 0 | 3.4% |
 | Russia x Ukraine ceasefire agreement by December 31, 2027? | $0.050 | 0 | 3.7% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
@@ -92,8 +93,8 @@
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.009 | 0 | 0.3% |
 
-76 times it pulled its orders for safety (fast move or other makers leaving).
+77 times it pulled its orders for safety (fast move or other makers leaving).
 
-18 paper fills (price moved through our order).
+20 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._
