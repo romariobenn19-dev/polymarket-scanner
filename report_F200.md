@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-497.3 hours, 2026-11-12 16:57:15 → 2026-12-03 10:13:41 UTC, budget $200
+497.8 hours, 2026-11-12 16:57:15 → 2026-12-03 10:43:58 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+20.60 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-6.14 |
-| **Net result** | **$+14.45** (+7.2%) |
-| At this rate, per day | $+0.70 |
-| Still holding (at midpoint) | $7.25 |
+| Rewards earned | $+20.79 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
+| **Net result** | **$+14.90** (+7.4%) |
+| At this rate, per day | $+0.72 |
+| Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
 
@@ -18,8 +18,8 @@
 | Cuban regime falls by June 30, 2027? | $2.167 | 0 | 10.5% |
 | Will Russia invade another country by December 31, 2027? | $1.798 | 2 | 4.0% |
 | Iran leadership change by June 30, 2027? | $1.532 | 2 | 3.7% |
-| Next Israeli government formed by December 31, 2026? | $0.872 | 1 | 5.3% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.734 | 2 | 3.9% |
+| Next Israeli government formed by December 31, 2026? | $0.985 | 2 | 5.8% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.768 | 2 | 3.9% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.458 | 0 | 0.8% |
@@ -73,6 +73,7 @@
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.053 | 0 | 1.4% |
 | Will Annie Andrews be TIME Person of the Year 2026? | $0.053 | 0 | 1.0% |
+| Will China blockade Taiwan by December 31, 2027? | $0.051 | 0 | 4.6% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.050 | 0 | 3.4% |
 | Russia x Ukraine ceasefire agreement by December 31, 2027? | $0.050 | 0 | 3.7% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
@@ -92,10 +93,9 @@
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.009 | 0 | 0.3% |
-| Will China blockade Taiwan by December 31, 2027? | $0.002 | 0 | 4.5% |
 
-81 times it pulled its orders for safety (fast move or other makers leaving).
+82 times it pulled its orders for safety (fast move or other makers leaving).
 
-21 paper fills (price moved through our order).
+22 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._

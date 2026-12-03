@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-216.4 hours, 2026-11-24 09:52:24 → 2026-12-03 10:13:44 UTC, budget $500
+216.9 hours, 2026-11-24 09:52:24 → 2026-12-03 10:44:02 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+21.58 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-4.46 |
-| **Net result** | **$+17.12** (+3.4%) |
-| At this rate, per day | $+1.90 |
-| Still holding (at midpoint) | $7.25 |
+| Rewards earned | $+21.85 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-4.21 |
+| **Net result** | **$+17.64** (+3.5%) |
+| At this rate, per day | $+1.95 |
+| Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
 
@@ -18,10 +18,10 @@
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
+| Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
+| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.954 | 0 | 0.6% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.952 | 0 | 0.6% |
-| Will Lindsay Clancy be the #1 searched person on Google this year? | $0.925 | 0 | 0.6% |
-| Next Israeli government formed by December 31, 2026? | $0.859 | 1 | 3.7% |
-| Marco Rubio out as Secretary of State by March 31, 2027? | $0.778 | 2 | 3.3% |
+| Marco Rubio out as Secretary of State by March 31, 2027? | $0.812 | 2 | 3.3% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
@@ -60,6 +60,7 @@
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
+| Will Nebius default before 2028? | $0.069 | 0 | 1.1% |
 | Netanyahu out by June 30, 2027? | $0.058 | 0 | 1.9% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.056 | 0 | 2.0% |
@@ -67,20 +68,19 @@
 | Will Annie Andrews be TIME Person of the Year 2026? | $0.053 | 0 | 1.0% |
 | Will Magdalena Andersson be the next Prime Minister of Sweden? | $0.051 | 0 | 1.2% |
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | $0.051 | 0 | 0.6% |
+| Will China blockade Taiwan by December 31, 2027? | $0.051 | 0 | 4.6% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.047 | 0 | 1.4% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.047 | 0 | 2.6% |
-| Will Nebius default before 2028? | $0.043 | 0 | 1.0% |
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
+| Anthropic announces it has achieved AGI before 2028? | $0.026 | 0 | 2.4% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
-| Will China blockade Taiwan by December 31, 2027? | $0.002 | 0 | 4.5% |
-| Anthropic announces it has achieved AGI before 2028? | $0.001 | 0 | 2.8% |
 
-82 times it pulled its orders for safety (fast move or other makers leaving).
+83 times it pulled its orders for safety (fast move or other makers leaving).
 
-23 paper fills (price moved through our order).
+24 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._

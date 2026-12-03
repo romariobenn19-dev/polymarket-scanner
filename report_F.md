@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-499.0 hours, 2026-11-12 15:14:49 → 2026-12-03 10:13:48 UTC, budget $50
+499.5 hours, 2026-11-12 15:14:49 → 2026-12-03 10:44:03 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+2.04 |
+| Rewards earned | $+2.06 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.59** (+1.2%) |
+| **Net result** | **$+0.61** (+1.2%) |
 | At this rate, per day | $+0.03 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -37,6 +37,7 @@
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
+| Will the next Qwen Max model (3.9+) debut at a score of at least 1500  | $0.025 | 0 | 8.2% |
 | Netanyahu out by June 30, 2027? | $0.019 | 0 | 5.5% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.016 | 0 | 2.2% |
@@ -44,7 +45,6 @@
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
-| Will the next Qwen Max model (3.9+) debut at a score of at least 1500  | $0.001 | 0 | 8.9% |
 
 29 times it pulled its orders for safety (fast move or other makers leaving).
 
