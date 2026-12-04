@@ -1,6 +1,6 @@
 # Rewards bot: paper results
 
-536.1 hours, 2026-11-12 15:14:49 → 2026-12-04 23:19:33 UTC, budget $50
+536.6 hours, 2026-11-12 15:14:49 → 2026-12-04 23:49:48 UTC, budget $50
 
 | | |
 |---|---|
@@ -48,6 +48,7 @@
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
+| Netanyahu out by December 13, 2026? | $0.002 | 0 | 1.4% |
 
 30 times it pulled its orders for safety (fast move or other makers leaving).
 

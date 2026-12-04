@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-253.4 hours, 2026-11-24 09:52:24 → 2026-12-04 23:19:23 UTC, budget $500
+254.0 hours, 2026-11-24 09:52:24 → 2026-12-04 23:49:44 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+25.15 |
+| Rewards earned | $+25.32 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.21 |
-| **Net result** | **$+20.93** (+4.2%) |
-| At this rate, per day | $+1.98 |
+| **Net result** | **$+21.11** (+4.2%) |
+| At this rate, per day | $+1.99 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -18,7 +18,7 @@
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $1.134 | 0 | 0.7% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $1.136 | 0 | 0.7% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $1.018 | 0 | 0.6% |
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.956 | 2 | 3.3% |
@@ -28,7 +28,7 @@
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
-| JD Vance Republican nomination odds leader on March 31? | $0.481 | 0 | 1.9% |
+| JD Vance Republican nomination odds leader on March 31? | $0.509 | 0 | 1.9% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.426 | 0 | 0.5% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.425 | 0 | 1.4% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
@@ -41,9 +41,9 @@
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.281 | 0 | 3.6% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.280 | 0 | 3.6% |
+| US x Iran effective ceasefire continues through December 22, 2026? | $0.278 | 0 | 4.9% |
+| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.267 | 0 | 0.8% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
-| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.226 | 0 | 0.8% |
-| US x Iran effective ceasefire continues through December 22, 2026? | $0.216 | 0 | 4.2% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
 | Will China blockade Taiwan by December 31, 2027? | $0.199 | 0 | 5.7% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
@@ -68,6 +68,7 @@
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
+| Will the South African Reserve Bank make no change to the repo rate at | $0.065 | 0 | 4.6% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.062 | 0 | 3.3% |
 | Will USD be between 3.0M and 3.5M Iranian rials on December 31? | $0.059 | 0 | 4.9% |
 | Will Donald Trump post 60-79 Truth Social posts from December 4 to Dec | $0.059 | 0 | 5.5% |
@@ -89,14 +90,15 @@
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.034 | 0 | 3.2% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
-| Will the South African Reserve Bank make no change to the repo rate at | $0.032 | 0 | 4.4% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
+| US x Iran effective ceasefire continues through December 31, 2026? | $0.005 | 0 | 39.0% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
+| Netanyahu out by December 13, 2026? | $0.002 | 0 | 1.4% |
 
-96 times it pulled its orders for safety (fast move or other makers leaving).
+97 times it pulled its orders for safety (fast move or other makers leaving).
 
 24 paper fills (price moved through our order).
 
