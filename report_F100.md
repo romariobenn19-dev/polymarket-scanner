@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-524.5 hours, 2026-11-12 16:57:15 → 2026-12-04 13:24:27 UTC, budget $100
+532.4 hours, 2026-11-12 16:57:15 → 2026-12-04 21:18:19 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+14.09 |
+| Rewards earned | $+14.22 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.39 |
-| **Net result** | **$+9.70** (+9.7%) |
+| **Net result** | **$+9.82** (+9.8%) |
 | At this rate, per day | $+0.44 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -22,7 +22,7 @@
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.673 | 2 | 3.8% |
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.498 | 0 | 6.7% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.580 | 0 | 6.8% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.433 | 0 | 0.5% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Next Israeli government formed by December 15, 2026? | $0.351 | 0 | 3.4% |
@@ -61,6 +61,7 @@
 | Will it be confirmed that a software or configuration error caused the | $0.044 | 0 | 2.3% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.044 | 0 | 0.3% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.043 | 0 | 0.4% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $0.043 | 0 | 2.0% |
 | Netanyahu out by June 30, 2027? | $0.043 | 0 | 6.1% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will Alibaba have the best Chinese AI model at the end of November 202 | $0.041 | 0 | 9.8% |
@@ -85,7 +86,7 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
 
-81 times it pulled its orders for safety (fast move or other makers leaving).
+82 times it pulled its orders for safety (fast move or other makers leaving).
 
 16 paper fills (price moved through our order).
 

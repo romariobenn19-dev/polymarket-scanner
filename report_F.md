@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-526.2 hours, 2026-11-12 15:14:49 → 2026-12-04 13:24:28 UTC, budget $50
+534.1 hours, 2026-11-12 15:14:49 → 2026-12-04 21:18:26 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+2.16 |
+| Rewards earned | $+2.20 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.72** (+1.4%) |
+| **Net result** | **$+0.76** (+1.5%) |
 | At this rate, per day | $+0.03 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -34,6 +34,7 @@
 | Will Z.ai be the third-best Chinese AI company at the end of November  | $0.047 | 0 | 4.2% |
 | Will HoneyMad finish GTA VI by November 28? | $0.043 | 0 | 2.6% |
 | Will the next Qwen Max model (3.9+) debut at a score of at least 1500  | $0.043 | 0 | 7.3% |
+| Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.042 | 0 | 10.4% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will Alibaba have the best Chinese AI model at the end of November 202 | $0.041 | 0 | 9.8% |
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
