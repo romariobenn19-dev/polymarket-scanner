@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-534.1 hours, 2026-11-12 15:14:49 → 2026-12-04 21:18:26 UTC, budget $50
+534.6 hours, 2026-11-12 15:14:49 → 2026-12-04 21:48:08 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+2.20 |
+| Rewards earned | $+2.22 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.76** (+1.5%) |
+| **Net result** | **$+0.78** (+1.6%) |
 | At this rate, per day | $+0.03 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -24,6 +24,7 @@
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
 | Will Riyadh airport be closed by December 15, 2026? | $0.066 | 0 | 15.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.065 | 0 | 0.5% |
+| Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.061 | 0 | 7.7% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.057 | 0 | 3.7% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
 | 17 or fewer votes for Chris Van Hollen for Senate Democratic Leader? | $0.054 | 0 | 10.0% |
@@ -34,7 +35,6 @@
 | Will Z.ai be the third-best Chinese AI company at the end of November  | $0.047 | 0 | 4.2% |
 | Will HoneyMad finish GTA VI by November 28? | $0.043 | 0 | 2.6% |
 | Will the next Qwen Max model (3.9+) debut at a score of at least 1500  | $0.043 | 0 | 7.3% |
-| Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.042 | 0 | 10.4% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will Alibaba have the best Chinese AI model at the end of November 202 | $0.041 | 0 | 9.8% |
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |

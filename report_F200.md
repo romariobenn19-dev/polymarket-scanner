@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-532.4 hours, 2026-11-12 16:57:15 → 2026-12-04 21:18:15 UTC, budget $200
+532.8 hours, 2026-11-12 16:57:15 → 2026-12-04 21:48:03 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+22.49 |
+| Rewards earned | $+22.56 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+16.60** (+8.3%) |
+| **Net result** | **$+16.67** (+8.3%) |
 | At this rate, per day | $+0.75 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -22,8 +22,8 @@
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.910 | 2 | 3.8% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.591 | 0 | 1.7% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.481 | 0 | 0.7% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.646 | 0 | 1.8% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.492 | 0 | 0.7% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.458 | 0 | 0.8% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.433 | 0 | 1.4% |
@@ -102,7 +102,7 @@
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 
-90 times it pulled its orders for safety (fast move or other makers leaving).
+91 times it pulled its orders for safety (fast move or other makers leaving).
 
 24 paper fills (price moved through our order).
 

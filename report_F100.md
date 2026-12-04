@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-532.4 hours, 2026-11-12 16:57:15 → 2026-12-04 21:18:19 UTC, budget $100
+532.8 hours, 2026-11-12 16:57:15 → 2026-12-04 21:48:06 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+14.22 |
+| Rewards earned | $+14.31 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.39 |
-| **Net result** | **$+9.82** (+9.8%) |
-| At this rate, per day | $+0.44 |
+| **Net result** | **$+9.92** (+9.9%) |
+| At this rate, per day | $+0.45 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -22,7 +22,7 @@
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.673 | 2 | 3.8% |
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.580 | 0 | 6.8% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.636 | 0 | 6.3% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.433 | 0 | 0.5% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Next Israeli government formed by December 15, 2026? | $0.351 | 0 | 3.4% |
@@ -40,6 +40,7 @@
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.088 | 0 | 4.7% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.087 | 0 | 1.7% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $0.083 | 0 | 2.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.082 | 0 | 3.7% |
 | Jack Lowden announced as next James Bond? | $0.077 | 0 | 2.6% |
 | JD Vance Republican nomination odds leader on March 31? | $0.075 | 0 | 3.3% |
@@ -61,7 +62,6 @@
 | Will it be confirmed that a software or configuration error caused the | $0.044 | 0 | 2.3% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.044 | 0 | 0.3% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.043 | 0 | 0.4% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $0.043 | 0 | 2.0% |
 | Netanyahu out by June 30, 2027? | $0.043 | 0 | 6.1% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will Alibaba have the best Chinese AI model at the end of November 202 | $0.041 | 0 | 9.8% |
