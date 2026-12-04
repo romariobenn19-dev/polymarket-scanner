@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-521.0 hours, 2026-11-12 16:57:15 → 2026-12-04 09:55:22 UTC, budget $200
+521.5 hours, 2026-11-12 16:57:15 → 2026-12-04 10:25:40 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+21.40 |
+| Rewards earned | $+21.54 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+15.51** (+7.8%) |
-| At this rate, per day | $+0.71 |
+| **Net result** | **$+15.64** (+7.8%) |
+| At this rate, per day | $+0.72 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -32,9 +32,9 @@
 | GTA VI Online released by March 31, 2027? | $0.384 | 0 | 0.8% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.311 | 0 | 1.2% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.295 | 0 | 1.3% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
@@ -50,6 +50,7 @@
 | Will China blockade Taiwan by December 31, 2027? | $0.139 | 2 | 4.2% |
 | JD Vance Republican nomination odds leader on March 31? | $0.136 | 0 | 3.1% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.134 | 0 | 3.7% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.130 | 0 | 0.7% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.120 | 0 | 0.7% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
@@ -97,7 +98,6 @@
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.009 | 0 | 0.3% |
 
 88 times it pulled its orders for safety (fast move or other makers leaving).
 
