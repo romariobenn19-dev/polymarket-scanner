@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-522.0 hours, 2026-11-12 16:57:15 → 2026-12-04 10:55:55 UTC, budget $200
+522.5 hours, 2026-11-12 16:57:15 → 2026-12-04 11:26:12 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+21.64 |
+| Rewards earned | $+21.84 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+15.75** (+7.9%) |
-| At this rate, per day | $+0.72 |
+| **Net result** | **$+15.94** (+8.0%) |
+| At this rate, per day | $+0.73 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -40,6 +40,7 @@
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.216 | 0 | 0.9% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.181 | 2 | 3.9% |
+| Next Israeli government formed by December 15, 2026? | $0.180 | 0 | 3.3% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.172 | 0 | 3.0% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.162 | 0 | 2.2% |
@@ -94,12 +95,11 @@
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.024 | 0 | 0.2% |
+| Russia x Ukraine Peace Combo by December 31, 2027? | $0.021 | 0 | 2.4% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
-| Next Israeli government formed by December 15, 2026? | $0.008 | 0 | 3.7% |
-| Russia x Ukraine Peace Combo by December 31, 2027? | $0.001 | 0 | 3.1% |
 
 89 times it pulled its orders for safety (fast move or other makers leaving).
 

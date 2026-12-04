@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-241.1 hours, 2026-11-24 09:52:24 → 2026-12-04 10:55:57 UTC, budget $500
+241.6 hours, 2026-11-24 09:52:24 → 2026-12-04 11:26:12 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+23.29 |
+| Rewards earned | $+23.57 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.21 |
-| **Net result** | **$+19.07** (+3.8%) |
-| At this rate, per day | $+1.90 |
+| **Net result** | **$+19.35** (+3.9%) |
+| At this rate, per day | $+1.92 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -23,9 +23,9 @@
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.956 | 2 | 3.3% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.952 | 0 | 0.6% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.631 | 0 | 1.7% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.565 | 0 | 1.6% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.426 | 0 | 0.5% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.425 | 0 | 1.4% |
@@ -46,6 +46,7 @@
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.185 | 0 | 0.7% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.180 | 0 | 1.1% |
+| Next Israeli government formed by December 15, 2026? | $0.180 | 0 | 3.3% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.161 | 2 | 3.7% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
@@ -83,11 +84,10 @@
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
+| Will Donald Trump post 60-79 Truth Social posts from December 4 to Dec | $0.023 | 0 | 3.4% |
+| Russia x Ukraine Peace Combo by December 31, 2027? | $0.021 | 0 | 2.4% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
-| Next Israeli government formed by December 15, 2026? | $0.007 | 0 | 3.7% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
-| Will Donald Trump post 60-79 Truth Social posts from December 4 to Dec | $0.001 | 0 | 5.0% |
-| Russia x Ukraine Peace Combo by December 31, 2027? | $0.001 | 0 | 3.1% |
 
 90 times it pulled its orders for safety (fast move or other makers leaving).
 

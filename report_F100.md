@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-522.0 hours, 2026-11-12 16:57:15 → 2026-12-04 10:55:56 UTC, budget $100
+522.5 hours, 2026-11-12 16:57:15 → 2026-12-04 11:26:15 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+13.39 |
+| Rewards earned | $+13.58 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.39 |
-| **Net result** | **$+8.99** (+9.0%) |
-| At this rate, per day | $+0.41 |
+| **Net result** | **$+9.19** (+9.2%) |
+| At this rate, per day | $+0.42 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -30,6 +30,7 @@
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.199 | 0 | 7.3% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
+| Next Israeli government formed by December 15, 2026? | $0.180 | 0 | 3.3% |
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
@@ -42,6 +43,7 @@
 | JD Vance Republican nomination odds leader on March 31? | $0.075 | 0 | 3.3% |
 | AI lab announces Riemann Hypothesis solution next? | $0.074 | 2 | 1.7% |
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
+| Marco Rubio Republican nomination odds runner-up on December 31? | $0.074 | 0 | 1.9% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.070 | 0 | 3.6% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
@@ -55,7 +57,6 @@
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.055 | 0 | 1.1% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.053 | 0 | 2.5% |
-| Marco Rubio Republican nomination odds runner-up on December 31? | $0.051 | 0 | 2.1% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.050 | 0 | 3.2% |
 | Will it be confirmed that a software or configuration error caused the | $0.044 | 0 | 2.3% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.044 | 0 | 0.3% |
@@ -83,7 +84,6 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
-| Next Israeli government formed by December 15, 2026? | $0.007 | 0 | 3.7% |
 
 81 times it pulled its orders for safety (fast move or other makers leaving).
 
