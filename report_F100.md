@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-533.4 hours, 2026-11-12 16:57:15 → 2026-12-04 22:18:54 UTC, budget $100
+533.9 hours, 2026-11-12 16:57:15 → 2026-12-04 22:49:09 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+14.38 |
+| Rewards earned | $+14.41 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.39 |
-| **Net result** | **$+9.99** (+10.0%) |
+| **Net result** | **$+10.02** (+10.0%) |
 | At this rate, per day | $+0.45 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -31,8 +31,8 @@
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $0.181 | 0 | 2.3% |
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $0.150 | 0 | 2.4% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
@@ -49,8 +49,8 @@
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.070 | 0 | 3.6% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.066 | 0 | 0.5% |
 | Will Riyadh airport be closed by December 15, 2026? | $0.065 | 0 | 15.7% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.064 | 0 | 0.5% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.059 | 0 | 0.7% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.056 | 0 | 3.7% |
@@ -86,7 +86,7 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
 
-82 times it pulled its orders for safety (fast move or other makers leaving).
+83 times it pulled its orders for safety (fast move or other makers leaving).
 
 16 paper fills (price moved through our order).
 
