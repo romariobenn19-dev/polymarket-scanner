@@ -1,6 +1,6 @@
 # Sum-to-one gaps (watch only, no trades)
 
-180 scans over 319.9 hours. A gap = buying 5 shares of every outcome costs under $0.99.
+181 scans over 321.9 hours. A gap = buying 5 shares of every outcome costs under $0.99.
 
 **Different markets with a gap: 20. Of those, settling within 14 days and not open to new outcomes: 3.**
 
@@ -23,7 +23,7 @@
 | Pete Buttigieg 2028 election exact outcome? | 4 | $0.966 | 3.4% | 716 | 2% | no | 12 |
 | Bank of Israel Decision in January? | 5 | $0.973 | 2.7% | 44 | 26% | no | 1 |
 | Japan Core-Core CPI YoY in 2026 | 6 | $0.973 | 2.7% | 129 | 8% | no | 12 |
+| Alexandria Ocasio-Cortez 2028 election exact outcome? | 4 | $0.974 | 2.6% | 705 | 1% | no | 4 |
 | South Korea Annual Inflation 2026 | 7 | $0.977 | 2.3% | 32 | 31% | no | 1 |
 | Swiss National Bank Decision in June? | 5 | $0.977 | 2.3% | 216 | 4% | no | 1 |
-| Which Millennium Prize Problem will AI solve next? | 6 | $0.977 | 2.3% | 395 | 2% | no | 4 |
 
