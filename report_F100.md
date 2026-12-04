@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-532.8 hours, 2026-11-12 16:57:15 → 2026-12-04 21:48:06 UTC, budget $100
+533.4 hours, 2026-11-12 16:57:15 → 2026-12-04 22:18:54 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+14.31 |
+| Rewards earned | $+14.38 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.39 |
-| **Net result** | **$+9.92** (+9.9%) |
+| **Net result** | **$+9.99** (+10.0%) |
 | At this rate, per day | $+0.45 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -32,6 +32,7 @@
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $0.150 | 0 | 2.4% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
@@ -40,7 +41,6 @@
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.088 | 0 | 4.7% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.087 | 0 | 1.7% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $0.083 | 0 | 2.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.082 | 0 | 3.7% |
 | Jack Lowden announced as next James Bond? | $0.077 | 0 | 2.6% |
 | JD Vance Republican nomination odds leader on March 31? | $0.075 | 0 | 3.3% |

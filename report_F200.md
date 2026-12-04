@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-532.8 hours, 2026-11-12 16:57:15 → 2026-12-04 21:48:03 UTC, budget $200
+533.4 hours, 2026-11-12 16:57:15 → 2026-12-04 22:18:56 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+22.56 |
+| Rewards earned | $+22.66 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+16.67** (+8.3%) |
+| **Net result** | **$+16.77** (+8.4%) |
 | At this rate, per day | $+0.75 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -23,8 +23,8 @@
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.646 | 0 | 1.8% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $0.525 | 0 | 0.9% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.492 | 0 | 0.7% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $0.458 | 0 | 0.8% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.433 | 0 | 1.4% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.416 | 0 | 2.6% |
@@ -92,6 +92,7 @@
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
 | AI labs announce 1 Millennium solution in 2026? | $0.035 | 0 | 0.5% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
+| Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.031 | 0 | 3.2% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |
