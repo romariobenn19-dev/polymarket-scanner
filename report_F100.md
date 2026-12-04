@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-520.5 hours, 2026-11-12 16:57:15 → 2026-12-04 09:25:11 UTC, budget $100
+521.0 hours, 2026-11-12 16:57:15 → 2026-12-04 09:55:28 UTC, budget $100
 
 | | |
 |---|---|
 | Rewards earned | $+13.18 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.39 |
 | **Net result** | **$+8.79** (+8.8%) |
-| At this rate, per day | $+0.41 |
+| At this rate, per day | $+0.40 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -82,6 +82,7 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.004 | 0 | 9.0% |
 
 80 times it pulled its orders for safety (fast move or other makers leaving).
 

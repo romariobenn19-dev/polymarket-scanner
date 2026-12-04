@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-239.5 hours, 2026-11-24 09:52:24 → 2026-12-04 09:25:11 UTC, budget $500
+240.0 hours, 2026-11-24 09:52:24 → 2026-12-04 09:55:24 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+22.77 |
+| Rewards earned | $+22.89 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.21 |
-| **Net result** | **$+18.55** (+3.7%) |
-| At this rate, per day | $+1.86 |
+| **Net result** | **$+18.67** (+3.7%) |
+| At this rate, per day | $+1.87 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -25,13 +25,13 @@
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.534 | 0 | 1.7% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.507 | 0 | 1.7% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.426 | 0 | 0.5% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.425 | 0 | 1.4% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
-| Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.313 | 0 | 3.4% |
+| Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.355 | 0 | 3.4% |
 | JD Vance Republican nomination odds leader on March 31? | $0.308 | 0 | 1.7% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.305 | 0 | 3.9% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
@@ -59,8 +59,8 @@
 | Jon Ossoff 2028 presidential odds leader on December 31? | $0.109 | 0 | 1.8% |
 | Will TIME's Person of the Year for 2026 be a woman? | $0.107 | 0 | 2.6% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
+| US x Iran effective ceasefire continues through December 22, 2026? | $0.100 | 0 | 3.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
-| US x Iran effective ceasefire continues through December 22, 2026? | $0.082 | 0 | 4.3% |
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
@@ -69,6 +69,7 @@
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.056 | 0 | 2.0% |
 | Iran full airspace closure by February 28, 2027? | $0.055 | 0 | 1.1% |
+| Will Applied Digital default before 2028? | $0.054 | 0 | 1.3% |
 | Will Annie Andrews be TIME Person of the Year 2026? | $0.053 | 0 | 1.0% |
 | Will Magdalena Andersson be the next Prime Minister of Sweden? | $0.051 | 0 | 1.2% |
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | $0.051 | 0 | 0.6% |
@@ -79,12 +80,13 @@
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
-| Will Applied Digital default before 2028? | $0.027 | 0 | 1.3% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.003 | 0 | 9.0% |
+| Will USD be between 3.0M and 3.5M Iranian rials on December 31? | $0.001 | 0 | 5.7% |
 
-87 times it pulled its orders for safety (fast move or other makers leaving).
+89 times it pulled its orders for safety (fast move or other makers leaving).
 
 24 paper fills (price moved through our order).
 
