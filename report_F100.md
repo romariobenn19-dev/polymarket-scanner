@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-499.7 hours, 2026-11-12 16:57:15 → 2026-12-03 12:42:09 UTC, budget $100
+519.5 hours, 2026-11-12 16:57:15 → 2026-12-04 08:24:36 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+13.11 |
+| Rewards earned | $+13.14 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.39 |
-| **Net result** | **$+8.72** (+8.7%) |
-| At this rate, per day | $+0.42 |
+| **Net result** | **$+8.75** (+8.7%) |
+| At this rate, per day | $+0.40 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -68,6 +68,7 @@
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.036 | 0 | 1.6% |
 | Will Nate Sheppard be the 2026 D1 Rushing Yards Leader? | $0.035 | 0 | 5.9% |
+| Will Fluidstack default before 2028? | $0.033 | 0 | 1.6% |
 | Will the Central Bank of Chile make no change to the monetary policy r | $0.033 | 0 | 2.9% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.029 | 0 | 1.3% |

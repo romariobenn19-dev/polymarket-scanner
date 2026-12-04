@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-499.7 hours, 2026-11-12 16:57:15 → 2026-12-03 12:42:09 UTC, budget $200
+519.5 hours, 2026-11-12 16:57:15 → 2026-12-04 08:24:35 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+21.08 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-7.14 |
-| **Net result** | **$+13.93** (+7.0%) |
-| At this rate, per day | $+0.67 |
-| Still holding (at midpoint) | $6.25 |
+| Rewards earned | $+21.14 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
+| **Net result** | **$+15.25** (+7.6%) |
+| At this rate, per day | $+0.70 |
+| Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
 
@@ -46,7 +46,7 @@
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.7% |
-| Will China blockade Taiwan by December 31, 2027? | $0.139 | 1 | 4.2% |
+| Will China blockade Taiwan by December 31, 2027? | $0.139 | 2 | 4.2% |
 | JD Vance Republican nomination odds leader on March 31? | $0.136 | 0 | 3.1% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.134 | 0 | 3.7% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.120 | 0 | 0.7% |
@@ -84,7 +84,9 @@
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
 | AI labs announce 1 Millennium solution in 2026? | $0.035 | 0 | 0.5% |
+| Will Fluidstack default before 2028? | $0.033 | 0 | 1.6% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
+| US x Iran effective ceasefire continues through January 31, 2027? | $0.031 | 0 | 5.0% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
@@ -95,8 +97,8 @@
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.009 | 0 | 0.3% |
 
-85 times it pulled its orders for safety (fast move or other makers leaving).
+86 times it pulled its orders for safety (fast move or other makers leaving).
 
-23 paper fills (price moved through our order).
+24 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._
