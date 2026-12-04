@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-519.5 hours, 2026-11-12 16:57:15 → 2026-12-04 08:24:35 UTC, budget $200
+520.0 hours, 2026-11-12 16:57:15 → 2026-12-04 08:54:29 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+21.14 |
+| Rewards earned | $+21.20 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+15.25** (+7.6%) |
-| At this rate, per day | $+0.70 |
+| **Net result** | **$+15.31** (+7.7%) |
+| At this rate, per day | $+0.71 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -66,10 +66,12 @@
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.074 | 2 | 6.1% |
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.071 | 0 | 5.6% |
+| Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.068 | 0 | 5.8% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
+| US x Iran effective ceasefire continues through January 31, 2027? | $0.057 | 0 | 4.6% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.055 | 0 | 3.6% |
@@ -84,9 +86,7 @@
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
 | AI labs announce 1 Millennium solution in 2026? | $0.035 | 0 | 0.5% |
-| Will Fluidstack default before 2028? | $0.033 | 0 | 1.6% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
-| US x Iran effective ceasefire continues through January 31, 2027? | $0.031 | 0 | 5.0% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |

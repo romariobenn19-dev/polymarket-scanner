@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-519.5 hours, 2026-11-12 16:57:15 → 2026-12-04 08:24:36 UTC, budget $100
+520.0 hours, 2026-11-12 16:57:15 → 2026-12-04 08:54:29 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+13.14 |
+| Rewards earned | $+13.18 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.39 |
-| **Net result** | **$+8.75** (+8.7%) |
-| At this rate, per day | $+0.40 |
+| **Net result** | **$+8.79** (+8.8%) |
+| At this rate, per day | $+0.41 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -41,6 +41,7 @@
 | JD Vance Republican nomination odds leader on March 31? | $0.075 | 0 | 3.3% |
 | AI lab announces Riemann Hypothesis solution next? | $0.074 | 2 | 1.7% |
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
+| Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.070 | 0 | 3.6% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
 | Will Riyadh airport be closed by December 15, 2026? | $0.065 | 0 | 15.7% |
@@ -68,7 +69,6 @@
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.036 | 0 | 1.6% |
 | Will Nate Sheppard be the 2026 D1 Rushing Yards Leader? | $0.035 | 0 | 5.9% |
-| Will Fluidstack default before 2028? | $0.033 | 0 | 1.6% |
 | Will the Central Bank of Chile make no change to the monetary policy r | $0.033 | 0 | 2.9% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.029 | 0 | 1.3% |

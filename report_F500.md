@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-238.5 hours, 2026-11-24 09:52:24 → 2026-12-04 08:24:41 UTC, budget $500
+239.0 hours, 2026-11-24 09:52:24 → 2026-12-04 08:54:30 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+22.49 |
+| Rewards earned | $+22.58 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.21 |
-| **Net result** | **$+18.28** (+3.7%) |
+| **Net result** | **$+18.37** (+3.7%) |
 | At this rate, per day | $+1.84 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -26,7 +26,7 @@
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.452 | 0 | 1.7% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.483 | 0 | 1.7% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.426 | 0 | 0.5% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.425 | 0 | 1.4% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
@@ -62,6 +62,8 @@
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
+| Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
+| US x Iran effective ceasefire continues through December 22, 2026? | $0.059 | 0 | 4.6% |
 | Netanyahu out by June 30, 2027? | $0.058 | 0 | 1.9% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.057 | 0 | 3.7% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
@@ -75,8 +77,6 @@
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.047 | 0 | 2.6% |
 | Russia x Ukraine ceasefire agreement by February 28, 2027? | $0.039 | 0 | 0.8% |
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
-| Will Fluidstack default before 2028? | $0.033 | 0 | 1.6% |
-| US x Iran effective ceasefire continues through December 22, 2026? | $0.033 | 0 | 5.1% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
