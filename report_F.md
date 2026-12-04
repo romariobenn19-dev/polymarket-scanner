@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-525.7 hours, 2026-11-12 15:14:49 → 2026-12-04 12:57:03 UTC, budget $50
+526.2 hours, 2026-11-12 15:14:49 → 2026-12-04 13:24:28 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+2.14 |
+| Rewards earned | $+2.16 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.69** (+1.4%) |
+| **Net result** | **$+0.72** (+1.4%) |
 | At this rate, per day | $+0.03 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -39,6 +39,7 @@
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
+| Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
 | Netanyahu out by June 30, 2027? | $0.019 | 0 | 5.5% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.016 | 0 | 2.2% |
@@ -46,7 +47,6 @@
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
-| Will Benjamin Netanyahu be the next leader out before 2027? | $0.003 | 0 | 6.5% |
 
 30 times it pulled its orders for safety (fast move or other makers leaving).
 

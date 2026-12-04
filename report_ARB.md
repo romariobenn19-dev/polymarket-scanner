@@ -1,6 +1,6 @@
 # Sum-to-one gaps (watch only, no trades)
 
-185 scans over 323.9 hours. A gap = buying 5 shares of every outcome costs under $0.99.
+186 scans over 324.4 hours. A gap = buying 5 shares of every outcome costs under $0.99.
 
 **Different markets with a gap: 20. Of those, settling within 14 days and not open to new outcomes: 3.**
 

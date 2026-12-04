@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-524.0 hours, 2026-11-12 16:57:15 → 2026-12-04 12:56:57 UTC, budget $100
+524.5 hours, 2026-11-12 16:57:15 → 2026-12-04 13:24:27 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+13.97 |
+| Rewards earned | $+14.09 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.39 |
-| **Net result** | **$+9.58** (+9.6%) |
+| **Net result** | **$+9.70** (+9.7%) |
 | At this rate, per day | $+0.44 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -22,8 +22,8 @@
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.673 | 2 | 3.8% |
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.498 | 0 | 6.7% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.433 | 0 | 0.5% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.403 | 0 | 6.8% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Next Israeli government formed by December 15, 2026? | $0.351 | 0 | 3.4% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.279 | 0 | 3.6% |
@@ -37,6 +37,7 @@
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.097 | 0 | 2.7% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
+| Will Benjamin Netanyahu be the next leader out before 2027? | $0.088 | 0 | 4.7% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.087 | 0 | 1.7% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.082 | 0 | 3.7% |
@@ -48,7 +49,6 @@
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.070 | 0 | 3.6% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
 | Will Riyadh airport be closed by December 15, 2026? | $0.065 | 0 | 15.7% |
-| Will Benjamin Netanyahu be the next leader out before 2027? | $0.064 | 0 | 4.7% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.064 | 0 | 0.5% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.059 | 0 | 0.7% |
