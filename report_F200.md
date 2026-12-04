@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-520.0 hours, 2026-11-12 16:57:15 → 2026-12-04 08:54:29 UTC, budget $200
+520.5 hours, 2026-11-12 16:57:15 → 2026-12-04 09:25:11 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+21.20 |
+| Rewards earned | $+21.34 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+15.31** (+7.7%) |
+| **Net result** | **$+15.45** (+7.7%) |
 | At this rate, per day | $+0.71 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -51,6 +51,7 @@
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.134 | 0 | 3.7% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.120 | 0 | 0.7% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
+| Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.111 | 0 | 4.0% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
 | GTA VI Online released by June 30, 2027? | $0.097 | 0 | 0.5% |
@@ -91,6 +92,7 @@
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.024 | 0 | 0.2% |
+| US x Iran effective ceasefire continues through December 22, 2026? | $0.023 | 0 | 3.5% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
