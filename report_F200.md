@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-523.0 hours, 2026-11-12 16:57:15 → 2026-12-04 11:56:27 UTC, budget $200
+523.5 hours, 2026-11-12 16:57:15 → 2026-12-04 12:26:40 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+22.03 |
+| Rewards earned | $+22.15 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+16.14** (+8.1%) |
-| At this rate, per day | $+0.74 |
+| **Net result** | **$+16.26** (+8.1%) |
+| At this rate, per day | $+0.75 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -31,15 +31,15 @@
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.410 | 0 | 3.1% |
 | GTA VI Online released by March 31, 2027? | $0.384 | 0 | 0.8% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.350 | 0 | 1.2% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.326 | 0 | 1.2% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.321 | 0 | 1.2% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.222 | 0 | 0.9% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.181 | 2 | 3.9% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.172 | 0 | 3.0% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
