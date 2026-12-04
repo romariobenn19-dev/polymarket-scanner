@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-522.5 hours, 2026-11-12 16:57:15 → 2026-12-04 11:26:12 UTC, budget $200
+523.0 hours, 2026-11-12 16:57:15 → 2026-12-04 11:56:27 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+21.84 |
+| Rewards earned | $+22.03 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+15.94** (+8.0%) |
-| At this rate, per day | $+0.73 |
+| **Net result** | **$+16.14** (+8.1%) |
+| At this rate, per day | $+0.74 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -30,17 +30,17 @@
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.411 | 0 | 2.5% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.410 | 0 | 3.1% |
 | GTA VI Online released by March 31, 2027? | $0.384 | 0 | 0.8% |
+| Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.325 | 0 | 1.2% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.326 | 0 | 1.2% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.216 | 0 | 0.9% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.222 | 0 | 0.9% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.181 | 2 | 3.9% |
-| Next Israeli government formed by December 15, 2026? | $0.180 | 0 | 3.3% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.172 | 0 | 3.0% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.162 | 0 | 2.2% |
@@ -88,6 +88,7 @@
 | Will the Xi and Takaichi handshake last 6–10 seconds during the summit | $0.041 | 0 | 1.8% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.041 | 0 | 3.2% |
+| Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
 | AI labs announce 1 Millennium solution in 2026? | $0.035 | 0 | 0.5% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
@@ -95,7 +96,6 @@
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.024 | 0 | 0.2% |
-| Russia x Ukraine Peace Combo by December 31, 2027? | $0.021 | 0 | 2.4% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |

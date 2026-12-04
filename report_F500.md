@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-241.6 hours, 2026-11-24 09:52:24 → 2026-12-04 11:26:12 UTC, budget $500
+242.1 hours, 2026-11-24 09:52:24 → 2026-12-04 11:56:29 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+23.57 |
+| Rewards earned | $+23.84 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.21 |
-| **Net result** | **$+19.35** (+3.9%) |
-| At this rate, per day | $+1.92 |
+| **Net result** | **$+19.62** (+3.9%) |
+| At this rate, per day | $+1.95 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -23,7 +23,7 @@
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.956 | 2 | 3.3% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.952 | 0 | 0.6% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.631 | 0 | 1.7% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.669 | 0 | 1.7% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
@@ -32,6 +32,7 @@
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.355 | 0 | 3.4% |
+| Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | JD Vance Republican nomination odds leader on March 31? | $0.308 | 0 | 1.7% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.305 | 0 | 3.9% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
@@ -40,13 +41,12 @@
 | Will Predict.fun launch a token by December 31, 2026? | $0.281 | 0 | 3.6% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.280 | 0 | 3.6% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.211 | 0 | 7.3% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.218 | 0 | 7.4% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
 | Will China blockade Taiwan by December 31, 2027? | $0.199 | 0 | 5.7% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.185 | 0 | 0.7% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.180 | 0 | 1.1% |
-| Next Israeli government formed by December 15, 2026? | $0.180 | 0 | 3.3% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.161 | 2 | 3.7% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
@@ -68,6 +68,7 @@
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will USD be between 3.0M and 3.5M Iranian rials on December 31? | $0.059 | 0 | 4.9% |
+| Will Donald Trump post 60-79 Truth Social posts from December 4 to Dec | $0.059 | 0 | 5.5% |
 | Netanyahu out by June 30, 2027? | $0.058 | 0 | 1.9% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.057 | 0 | 3.7% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
@@ -80,16 +81,16 @@
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.047 | 0 | 1.4% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.047 | 0 | 2.6% |
 | Russia x Ukraine ceasefire agreement by February 28, 2027? | $0.039 | 0 | 0.8% |
+| Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
-| Will Donald Trump post 60-79 Truth Social posts from December 4 to Dec | $0.023 | 0 | 3.4% |
-| Russia x Ukraine Peace Combo by December 31, 2027? | $0.021 | 0 | 2.4% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
+| US x Iran effective ceasefire continues through January 31, 2027? | $0.002 | 0 | 4.9% |
 
-90 times it pulled its orders for safety (fast move or other makers leaving).
+91 times it pulled its orders for safety (fast move or other makers leaving).
 
 24 paper fills (price moved through our order).
 

@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-522.5 hours, 2026-11-12 16:57:15 → 2026-12-04 11:26:15 UTC, budget $100
+523.0 hours, 2026-11-12 16:57:15 → 2026-12-04 11:56:20 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+13.58 |
+| Rewards earned | $+13.77 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.39 |
-| **Net result** | **$+9.19** (+9.2%) |
-| At this rate, per day | $+0.42 |
+| **Net result** | **$+9.38** (+9.4%) |
+| At this rate, per day | $+0.43 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -24,26 +24,26 @@
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.433 | 0 | 0.5% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
+| Next Israeli government formed by December 15, 2026? | $0.351 | 0 | 3.4% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.279 | 0 | 3.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.199 | 0 | 7.3% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.205 | 0 | 7.4% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
-| Next Israeli government formed by December 15, 2026? | $0.180 | 0 | 3.3% |
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.097 | 0 | 2.7% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
+| Marco Rubio Republican nomination odds runner-up on December 31? | $0.087 | 0 | 1.7% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.082 | 0 | 3.7% |
 | Jack Lowden announced as next James Bond? | $0.077 | 0 | 2.6% |
 | JD Vance Republican nomination odds leader on March 31? | $0.075 | 0 | 3.3% |
 | AI lab announces Riemann Hypothesis solution next? | $0.074 | 2 | 1.7% |
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
-| Marco Rubio Republican nomination odds runner-up on December 31? | $0.074 | 0 | 1.9% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.070 | 0 | 3.6% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
