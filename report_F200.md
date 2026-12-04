@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-523.5 hours, 2026-11-12 16:57:15 → 2026-12-04 12:26:40 UTC, budget $200
+524.0 hours, 2026-11-12 16:57:15 → 2026-12-04 12:56:59 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+22.15 |
+| Rewards earned | $+22.27 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+16.26** (+8.1%) |
+| **Net result** | **$+16.38** (+8.2%) |
 | At this rate, per day | $+0.75 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -26,15 +26,15 @@
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.454 | 0 | 0.7% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.433 | 0 | 1.4% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.421 | 0 | 1.4% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.416 | 0 | 2.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.411 | 0 | 2.5% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.410 | 0 | 3.1% |
 | GTA VI Online released by March 31, 2027? | $0.384 | 0 | 0.8% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.368 | 0 | 1.2% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.350 | 0 | 1.2% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.321 | 0 | 1.2% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
@@ -100,6 +100,7 @@
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
+| Will Benjamin Netanyahu be the next leader out before 2027? | $0.003 | 0 | 6.4% |
 
 89 times it pulled its orders for safety (fast move or other makers leaving).
 

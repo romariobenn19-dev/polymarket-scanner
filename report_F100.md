@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-523.5 hours, 2026-11-12 16:57:15 → 2026-12-04 12:26:41 UTC, budget $100
+524.0 hours, 2026-11-12 16:57:15 → 2026-12-04 12:56:57 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+13.87 |
+| Rewards earned | $+13.97 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.39 |
-| **Net result** | **$+9.48** (+9.5%) |
-| At this rate, per day | $+0.43 |
+| **Net result** | **$+9.58** (+9.6%) |
+| At this rate, per day | $+0.44 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -23,9 +23,9 @@
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.673 | 2 | 3.8% |
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.433 | 0 | 0.5% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.403 | 0 | 6.8% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Next Israeli government formed by December 15, 2026? | $0.351 | 0 | 3.4% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.304 | 0 | 6.9% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.279 | 0 | 3.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
@@ -48,9 +48,9 @@
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.070 | 0 | 3.6% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
 | Will Riyadh airport be closed by December 15, 2026? | $0.065 | 0 | 15.7% |
+| Will Benjamin Netanyahu be the next leader out before 2027? | $0.064 | 0 | 4.7% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.064 | 0 | 0.5% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
-| Will Benjamin Netanyahu be the next leader out before 2027? | $0.061 | 0 | 4.7% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.059 | 0 | 0.7% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.056 | 0 | 3.7% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
