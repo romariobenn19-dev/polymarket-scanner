@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-543.7 hours, 2026-11-12 16:57:15 → 2026-12-05 08:42:04 UTC, budget $200
+544.3 hours, 2026-11-12 16:57:15 → 2026-12-05 09:12:41 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+23.34 |
+| Rewards earned | $+23.51 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+17.45** (+8.7%) |
-| At this rate, per day | $+0.77 |
+| **Net result** | **$+17.61** (+8.8%) |
+| At this rate, per day | $+0.78 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -24,7 +24,7 @@
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.646 | 0 | 1.8% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.557 | 0 | 1.0% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.544 | 0 | 0.8% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.545 | 0 | 0.8% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.433 | 0 | 1.4% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.416 | 0 | 2.6% |
@@ -35,6 +35,7 @@
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
+| Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.318 | 0 | 4.9% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
@@ -48,7 +49,6 @@
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.162 | 0 | 2.2% |
 | Next Claude Opus (5.6+) released by November 30, 2026? | $0.160 | 0 | 2.6% |
-| Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.153 | 0 | 3.7% |
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.150 | 0 | 6.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
