@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-536.4 hours, 2026-11-12 16:57:15 → 2026-12-05 01:20:29 UTC, budget $200
+536.9 hours, 2026-11-12 16:57:15 → 2026-12-05 01:50:41 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+23.04 |
+| Rewards earned | $+23.17 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+17.15** (+8.6%) |
+| **Net result** | **$+17.27** (+8.6%) |
 | At this rate, per day | $+0.77 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -46,7 +46,9 @@
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.162 | 0 | 2.2% |
 | Next Claude Opus (5.6+) released by November 30, 2026? | $0.160 | 0 | 2.6% |
+| Netanyahu out by December 13, 2026? | $0.158 | 0 | 1.2% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.153 | 0 | 3.7% |
+| Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.153 | 0 | 3.7% |
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.150 | 0 | 6.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
@@ -58,8 +60,6 @@
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
 | GTA VI Online released by June 30, 2027? | $0.097 | 0 | 0.5% |
-| Netanyahu out by December 13, 2026? | $0.094 | 0 | 1.0% |
-| Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.090 | 0 | 3.1% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.088 | 0 | 1.5% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.087 | 0 | 2.0% |
