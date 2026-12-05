@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-556.0 hours, 2026-11-12 16:57:15 → 2026-12-05 20:58:03 UTC, budget $100
+556.5 hours, 2026-11-12 16:57:15 → 2026-12-05 21:27:46 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+15.24 |
+| Rewards earned | $+15.36 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.39 |
-| **Net result** | **$+10.85** (+10.8%) |
+| **Net result** | **$+10.96** (+11.0%) |
 | At this rate, per day | $+0.47 |
-| Still holding (at midpoint) | $0.00 |
+| Still holding (at midpoint) | $11.40 |
 
 ## Markets quoted
 
@@ -37,6 +37,7 @@
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.142 | 0 | 4.5% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
+| Next Astra Model (6.3+) released by December 31, 2026? | $0.135 | 1 | 9.0% |
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.107 | 0 | 4.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
@@ -85,14 +86,13 @@
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.027 | 0 | 1.9% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.023 | 0 | 1.6% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
-| Next Astra Model (6.3+) released by December 31, 2026? | $0.019 | 0 | 2.8% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
 
-96 times it pulled its orders for safety (fast move or other makers leaving).
+97 times it pulled its orders for safety (fast move or other makers leaving).
 
-16 paper fills (price moved through our order).
+17 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._

@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-275.1 hours, 2026-11-24 09:52:24 → 2026-12-05 20:57:55 UTC, budget $500
+275.6 hours, 2026-11-24 09:52:24 → 2026-12-05 21:27:57 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+27.71 |
+| Rewards earned | $+27.86 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.77 |
-| **Net result** | **$+22.94** (+4.6%) |
-| At this rate, per day | $+2.00 |
-| Still holding (at midpoint) | $0.00 |
+| **Net result** | **$+23.09** (+4.6%) |
+| At this rate, per day | $+2.01 |
+| Still holding (at midpoint) | $11.40 |
 
 ## Markets quoted
 
@@ -25,7 +25,7 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.894 | 0 | 1.7% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.768 | 0 | 3.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
-| Marco Rubio Republican nomination odds runner-up on December 31? | $0.620 | 0 | 2.5% |
+| Marco Rubio Republican nomination odds runner-up on December 31? | $0.635 | 0 | 2.5% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.614 | 0 | 6.1% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | JD Vance Republican nomination odds leader on March 31? | $0.550 | 0 | 1.9% |
@@ -60,6 +60,7 @@
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
+| Next Astra Model (6.3+) released by December 31, 2026? | $0.128 | 1 | 8.6% |
 | Will Nebius default before 2028? | $0.122 | 0 | 1.2% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.120 | 0 | 1.6% |
 | Will Anthropic's valuation hit (HIGH) $1.6T by December 31? | $0.119 | 0 | 2.8% |
@@ -90,6 +91,7 @@
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | $0.051 | 0 | 0.6% |
 | Anthropic announces it has achieved AGI before 2028? | $0.048 | 0 | 2.3% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.047 | 0 | 1.4% |
+| Israel x Iran ceasefire continues through December 18? | $0.042 | 0 | 1.3% |
 | Russia x Ukraine ceasefire agreement by February 28, 2027? | $0.039 | 0 | 0.8% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
@@ -99,14 +101,12 @@
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
-| Israel x Iran ceasefire continues through December 18? | $0.021 | 0 | 1.2% |
-| Next Astra Model (6.3+) released by December 31, 2026? | $0.019 | 0 | 2.8% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
 
-113 times it pulled its orders for safety (fast move or other makers leaving).
+114 times it pulled its orders for safety (fast move or other makers leaving).
 
-26 paper fills (price moved through our order).
+27 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._

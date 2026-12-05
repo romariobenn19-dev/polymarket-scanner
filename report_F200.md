@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-556.0 hours, 2026-11-12 16:57:15 → 2026-12-05 20:57:53 UTC, budget $200
+556.5 hours, 2026-11-12 16:57:15 → 2026-12-05 21:27:48 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+24.21 |
+| Rewards earned | $+24.24 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+18.31** (+9.2%) |
+| **Net result** | **$+18.35** (+9.2%) |
 | At this rate, per day | $+0.79 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -42,7 +42,7 @@
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
-| Marco Rubio Republican nomination odds runner-up on December 31? | $0.210 | 0 | 3.0% |
+| Marco Rubio Republican nomination odds runner-up on December 31? | $0.224 | 0 | 2.8% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.204 | 0 | 4.0% |
 | JD Vance Republican nomination odds leader on March 31? | $0.188 | 0 | 2.9% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.181 | 2 | 3.9% |
@@ -91,6 +91,7 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.043 | 0 | 2.5% |
 | Will the Xi and Takaichi handshake last 6–10 seconds during the summit | $0.041 | 0 | 1.8% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
+| Next Astra Model (6.3+) released by December 31, 2026? | $0.039 | 0 | 2.9% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
 | AI labs announce 1 Millennium solution in 2026? | $0.035 | 0 | 0.5% |
@@ -101,13 +102,12 @@
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
-| Next Astra Model (6.3+) released by December 31, 2026? | $0.019 | 0 | 2.8% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.2% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 
-104 times it pulled its orders for safety (fast move or other makers leaving).
+105 times it pulled its orders for safety (fast move or other makers leaving).
 
 24 paper fills (price moved through our order).
 
