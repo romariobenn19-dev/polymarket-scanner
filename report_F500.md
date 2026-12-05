@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-265.9 hours, 2026-11-24 09:52:24 → 2026-12-05 11:43:54 UTC, budget $500
+266.4 hours, 2026-11-24 09:52:24 → 2026-12-05 12:14:06 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+27.27 |
+| Rewards earned | $+27.40 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.77 |
-| **Net result** | **$+22.50** (+4.5%) |
-| At this rate, per day | $+2.03 |
+| **Net result** | **$+22.63** (+4.5%) |
+| At this rate, per day | $+2.04 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -17,7 +17,7 @@
 | Will the Iranian regime fall before 2028? | $2.809 | 2 | 3.4% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $1.189 | 0 | 0.8% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $1.249 | 0 | 0.8% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $1.018 | 0 | 0.6% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.968 | 2 | 3.2% |
@@ -30,12 +30,12 @@
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | JD Vance Republican nomination odds leader on March 31? | $0.550 | 0 | 1.9% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.447 | 0 | 0.7% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.426 | 0 | 0.5% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.425 | 0 | 1.4% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.417 | 0 | 0.7% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
+| Netanyahu out by December 13, 2026? | $0.377 | 0 | 1.2% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
-| Netanyahu out by December 13, 2026? | $0.358 | 0 | 1.3% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.313 | 0 | 0.8% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.305 | 0 | 3.9% |
@@ -96,12 +96,12 @@
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.025 | 0 | 1.2% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.001 | 0 | 1.2% |
 
-110 times it pulled its orders for safety (fast move or other makers leaving).
+111 times it pulled its orders for safety (fast move or other makers leaving).
 
 26 paper fills (price moved through our order).
 
