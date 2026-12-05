@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-534.9 hours, 2026-11-12 16:57:15 → 2026-12-04 23:49:37 UTC, budget $200
+535.4 hours, 2026-11-12 16:57:15 → 2026-12-05 00:19:57 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+22.89 |
+| Rewards earned | $+22.94 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+17.00** (+8.5%) |
+| **Net result** | **$+17.05** (+8.5%) |
 | At this rate, per day | $+0.76 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -91,6 +91,7 @@
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
+| Netanyahu out by December 13, 2026? | $0.036 | 0 | 1.1% |
 | AI labs announce 1 Millennium solution in 2026? | $0.035 | 0 | 0.5% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
@@ -98,14 +99,13 @@
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.024 | 0 | 0.2% |
+| US x Iran effective ceasefire continues through December 31, 2026? | $0.020 | 0 | 8.3% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
-| US x Iran effective ceasefire continues through December 31, 2026? | $0.006 | 0 | 34.1% |
-| Netanyahu out by December 13, 2026? | $0.002 | 0 | 1.4% |
 
-93 times it pulled its orders for safety (fast move or other makers leaving).
+94 times it pulled its orders for safety (fast move or other makers leaving).
 
 24 paper fills (price moved through our order).
 

@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-536.6 hours, 2026-11-12 15:14:49 → 2026-12-04 23:49:48 UTC, budget $50
+537.1 hours, 2026-11-12 15:14:49 → 2026-12-05 00:20:03 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+2.22 |
+| Rewards earned | $+2.26 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.78** (+1.6%) |
-| At this rate, per day | $+0.03 |
+| **Net result** | **$+0.81** (+1.6%) |
+| At this rate, per day | $+0.04 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -38,6 +38,7 @@
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will Alibaba have the best Chinese AI model at the end of November 202 | $0.041 | 0 | 9.8% |
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
+| Netanyahu out by December 13, 2026? | $0.034 | 0 | 1.0% |
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
@@ -48,7 +49,6 @@
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
-| Netanyahu out by December 13, 2026? | $0.002 | 0 | 1.4% |
 
 30 times it pulled its orders for safety (fast move or other makers leaving).
 
