@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-545.3 hours, 2026-11-12 16:57:15 → 2026-12-05 10:13:12 UTC, budget $100
+545.8 hours, 2026-11-12 16:57:15 → 2026-12-05 10:43:20 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+14.90 |
+| Rewards earned | $+14.94 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.39 |
-| **Net result** | **$+10.51** (+10.5%) |
+| **Net result** | **$+10.55** (+10.6%) |
 | At this rate, per day | $+0.46 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -28,11 +28,11 @@
 | Next Israeli government formed by December 15, 2026? | $0.351 | 0 | 3.4% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.279 | 0 | 3.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
+| Netanyahu out by December 13, 2026? | $0.238 | 0 | 1.3% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
-| Netanyahu out by December 13, 2026? | $0.194 | 0 | 1.2% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.183 | 0 | 1.0% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.184 | 0 | 1.0% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.181 | 0 | 2.3% |
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.142 | 0 | 4.5% |

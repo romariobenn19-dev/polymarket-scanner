@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-264.3 hours, 2026-11-24 09:52:24 → 2026-12-05 10:13:14 UTC, budget $500
+264.8 hours, 2026-11-24 09:52:24 → 2026-12-05 10:43:22 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+26.95 |
+| Rewards earned | $+27.09 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.77 |
-| **Net result** | **$+22.18** (+4.4%) |
-| At this rate, per day | $+2.01 |
+| **Net result** | **$+22.32** (+4.5%) |
+| At this rate, per day | $+2.02 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -34,18 +34,18 @@
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.425 | 0 | 1.4% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.357 | 0 | 0.6% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.358 | 0 | 0.6% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.313 | 0 | 0.8% |
+| Netanyahu out by December 13, 2026? | $0.312 | 0 | 1.5% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.305 | 0 | 3.9% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.281 | 0 | 3.6% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.280 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.278 | 0 | 4.9% |
-| Netanyahu out by December 13, 2026? | $0.269 | 0 | 1.4% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
-| Will the South African Reserve Bank make no change to the repo rate at | $0.206 | 0 | 4.2% |
+| Will the South African Reserve Bank make no change to the repo rate at | $0.239 | 0 | 4.3% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.203 | 0 | 4.0% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
 | Will China blockade Taiwan by December 31, 2027? | $0.199 | 0 | 5.7% |
@@ -54,13 +54,13 @@
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.161 | 2 | 3.7% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
+| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.155 | 0 | 2.7% |
+| Howard Lutnick out as Secretary of Commerce by December 31? | $0.154 | 0 | 0.7% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.6% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
-| Howard Lutnick out as Secretary of Commerce by December 31? | $0.131 | 0 | 0.7% |
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
 | Will Nebius default before 2028? | $0.122 | 0 | 1.2% |
-| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.122 | 0 | 2.6% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.120 | 0 | 1.6% |
 | Will Anthropic's valuation hit (HIGH) $1.6T by December 31? | $0.119 | 0 | 2.8% |
 | Will Thinking Machines default before 2028? | $0.116 | 0 | 1.4% |

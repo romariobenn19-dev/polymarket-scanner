@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-545.3 hours, 2026-11-12 16:57:15 → 2026-12-05 10:13:14 UTC, budget $200
+545.8 hours, 2026-11-12 16:57:15 → 2026-12-05 10:43:24 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+23.81 |
+| Rewards earned | $+23.87 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+17.91** (+9.0%) |
+| **Net result** | **$+17.98** (+9.0%) |
 | At this rate, per day | $+0.79 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -36,9 +36,9 @@
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
+| Netanyahu out by December 13, 2026? | $0.312 | 0 | 1.5% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
-| Netanyahu out by December 13, 2026? | $0.269 | 0 | 1.4% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
@@ -68,6 +68,7 @@
 | Tesla and SpaceX merger officially announced by December 31? | $0.081 | 0 | 1.3% |
 | Will it be confirmed that a software or configuration error caused the | $0.076 | 0 | 2.9% |
 | Israel x Iran ceasefire continues through December 31? | $0.075 | 0 | 1.6% |
+| Howard Lutnick out as Secretary of Commerce by December 31? | $0.075 | 0 | 0.4% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.074 | 0 | 1.2% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.074 | 2 | 6.1% |
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
@@ -83,7 +84,6 @@
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.055 | 0 | 3.6% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.053 | 0 | 1.4% |
 | Will Annie Andrews be TIME Person of the Year 2026? | $0.053 | 0 | 1.0% |
-| Howard Lutnick out as Secretary of Commerce by December 31? | $0.053 | 0 | 0.3% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.050 | 0 | 3.4% |
 | Russia x Ukraine ceasefire agreement by December 31, 2027? | $0.050 | 0 | 3.7% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
