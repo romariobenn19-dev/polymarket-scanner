@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-556.5 hours, 2026-11-12 16:57:15 → 2026-12-05 21:27:46 UTC, budget $100
+557.0 hours, 2026-11-12 16:57:15 → 2026-12-05 21:58:29 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+15.36 |
+| Rewards earned | $+15.38 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.39 |
-| **Net result** | **$+10.96** (+11.0%) |
+| **Net result** | **$+10.99** (+11.0%) |
 | At this rate, per day | $+0.47 |
 | Still holding (at midpoint) | $11.40 |
 
@@ -82,6 +82,7 @@
 | Will Rockstar release GTA VI on PC in January 2027 (ET)? | $0.029 | 0 | 5.5% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will Fernando Mendoza win the 2026 NFL Offensive Rookie of the Year aw | $0.028 | 0 | 4.7% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.028 | 0 | 2.6% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.028 | 0 | 1.4% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.027 | 0 | 1.9% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.023 | 0 | 1.6% |

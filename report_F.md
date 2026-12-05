@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-558.2 hours, 2026-11-12 15:14:49 → 2026-12-05 21:27:52 UTC, budget $50
+558.7 hours, 2026-11-12 15:14:49 → 2026-12-05 21:58:41 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+2.65 |
+| Rewards earned | $+2.70 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+1.21** (+2.4%) |
+| **Net result** | **$+1.26** (+2.5%) |
 | At this rate, per day | $+0.05 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -21,6 +21,7 @@
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.113 | 0 | 2.9% |
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Re | $0.097 | 2 | 4.1% |
 | Russian missile or drone impact in an EU country by December 31, 2026? | $0.089 | 0 | 5.4% |
+| Next Astra Model (6.3+) released by December 31, 2026? | $0.086 | 0 | 3.6% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.080 | 0 | 6.2% |
 | Will Gemini Krypton debut in the top 3 of the Text Arena leaderboard b | $0.070 | 0 | 8.0% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
@@ -39,7 +40,6 @@
 | Will the next Qwen Max model (3.9+) debut at a score of at least 1500  | $0.043 | 0 | 7.3% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will Alibaba have the best Chinese AI model at the end of November 202 | $0.041 | 0 | 9.8% |
-| Next Astra Model (6.3+) released by December 31, 2026? | $0.040 | 0 | 2.9% |
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |

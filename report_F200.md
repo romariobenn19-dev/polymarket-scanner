@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-556.5 hours, 2026-11-12 16:57:15 → 2026-12-05 21:27:48 UTC, budget $200
+557.0 hours, 2026-11-12 16:57:15 → 2026-12-05 21:58:29 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+24.24 |
+| Rewards earned | $+24.37 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+18.35** (+9.2%) |
-| At this rate, per day | $+0.79 |
+| **Net result** | **$+18.48** (+9.2%) |
+| At this rate, per day | $+0.80 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -63,8 +63,10 @@
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.088 | 0 | 1.5% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.087 | 0 | 2.0% |
+| Next Astra Model (6.3+) released by December 31, 2026? | $0.086 | 0 | 3.6% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.084 | 0 | 1.9% |
+| Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.084 | 0 | 2.0% |
 | Tesla and SpaceX merger officially announced by December 31? | $0.081 | 0 | 1.3% |
 | Will it be confirmed that a software or configuration error caused the | $0.076 | 0 | 2.9% |
 | Israel x Iran ceasefire continues through December 31? | $0.075 | 0 | 1.6% |
@@ -91,7 +93,6 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.043 | 0 | 2.5% |
 | Will the Xi and Takaichi handshake last 6–10 seconds during the summit | $0.041 | 0 | 1.8% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
-| Next Astra Model (6.3+) released by December 31, 2026? | $0.039 | 0 | 2.9% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
 | AI labs announce 1 Millennium solution in 2026? | $0.035 | 0 | 0.5% |
