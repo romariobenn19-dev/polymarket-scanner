@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-276.6 hours, 2026-11-24 09:52:24 → 2026-12-05 22:28:02 UTC, budget $500
+277.1 hours, 2026-11-24 09:52:24 → 2026-12-05 22:59:05 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+28.26 |
+| Rewards earned | $+28.33 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.87 |
-| **Net result** | **$+23.39** (+4.7%) |
+| **Net result** | **$+23.46** (+4.7%) |
 | At this rate, per day | $+2.03 |
 | Still holding (at midpoint) | $11.30 |
 
@@ -14,7 +14,7 @@
 
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
-| Will the Iranian regime fall before 2028? | $2.809 | 2 | 3.4% |
+| Will the Iranian regime fall before 2028? | $2.834 | 2 | 3.4% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $1.286 | 0 | 0.8% |
@@ -46,14 +46,14 @@
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.278 | 0 | 4.9% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.239 | 0 | 4.3% |
+| Howard Lutnick out as Secretary of Commerce by December 31? | $0.215 | 0 | 0.7% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.214 | 0 | 2.8% |
-| Howard Lutnick out as Secretary of Commerce by December 31? | $0.206 | 0 | 0.7% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.203 | 0 | 4.0% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
 | Will China blockade Taiwan by December 31, 2027? | $0.199 | 0 | 5.7% |
+| Next Astra Model (6.3+) released by December 31, 2026? | $0.199 | 1 | 7.4% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.180 | 0 | 1.1% |
-| Next Astra Model (6.3+) released by December 31, 2026? | $0.167 | 1 | 7.9% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.161 | 2 | 3.7% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
@@ -61,7 +61,7 @@
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
-| Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.123 | 0 | 1.6% |
+| Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.124 | 0 | 1.6% |
 | Will Nebius default before 2028? | $0.122 | 0 | 1.2% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.120 | 0 | 1.6% |
 | Will Anthropic's valuation hit (HIGH) $1.6T by December 31? | $0.119 | 0 | 2.8% |
@@ -70,7 +70,7 @@
 | Will TIME's Person of the Year for 2026 be a woman? | $0.107 | 0 | 2.6% |
 | Will Applied Digital default before 2028? | $0.106 | 0 | 1.3% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.097 | 0 | 4.7% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.098 | 0 | 4.7% |
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.093 | 0 | 1.8% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.078 | 0 | 3.3% |

@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-557.5 hours, 2026-11-12 16:57:15 → 2026-12-05 22:28:02 UTC, budget $200
+558.0 hours, 2026-11-12 16:57:15 → 2026-12-05 22:58:53 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+24.46 |
+| Rewards earned | $+24.50 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+18.57** (+9.3%) |
+| **Net result** | **$+18.61** (+9.3%) |
 | At this rate, per day | $+0.80 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -46,6 +46,7 @@
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.204 | 0 | 4.0% |
 | JD Vance Republican nomination odds leader on March 31? | $0.188 | 0 | 2.9% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.181 | 2 | 3.9% |
+| Next Astra Model (6.3+) released by December 31, 2026? | $0.175 | 0 | 3.9% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.162 | 0 | 2.2% |
 | Next Claude Opus (5.6+) released by November 30, 2026? | $0.160 | 0 | 2.6% |
@@ -55,7 +56,6 @@
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.7% |
 | Will China blockade Taiwan by December 31, 2027? | $0.139 | 2 | 4.2% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.134 | 0 | 3.7% |
-| Next Astra Model (6.3+) released by December 31, 2026? | $0.132 | 0 | 3.9% |
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.125 | 0 | 1.6% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.120 | 0 | 0.7% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
