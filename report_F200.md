@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-557.0 hours, 2026-11-12 16:57:15 → 2026-12-05 21:58:29 UTC, budget $200
+557.5 hours, 2026-11-12 16:57:15 → 2026-12-05 22:28:02 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+24.37 |
+| Rewards earned | $+24.46 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+18.48** (+9.2%) |
+| **Net result** | **$+18.57** (+9.3%) |
 | At this rate, per day | $+0.80 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -55,6 +55,8 @@
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.7% |
 | Will China blockade Taiwan by December 31, 2027? | $0.139 | 2 | 4.2% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.134 | 0 | 3.7% |
+| Next Astra Model (6.3+) released by December 31, 2026? | $0.132 | 0 | 3.9% |
+| Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.125 | 0 | 1.6% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.120 | 0 | 0.7% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
@@ -63,10 +65,8 @@
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.088 | 0 | 1.5% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.087 | 0 | 2.0% |
-| Next Astra Model (6.3+) released by December 31, 2026? | $0.086 | 0 | 3.6% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.084 | 0 | 1.9% |
-| Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.084 | 0 | 2.0% |
 | Tesla and SpaceX merger officially announced by December 31? | $0.081 | 0 | 1.3% |
 | Will it be confirmed that a software or configuration error caused the | $0.076 | 0 | 2.9% |
 | Israel x Iran ceasefire continues through December 31? | $0.075 | 0 | 1.6% |

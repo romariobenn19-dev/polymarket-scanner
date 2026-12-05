@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-558.7 hours, 2026-11-12 15:14:49 → 2026-12-05 21:58:41 UTC, budget $50
+559.2 hours, 2026-11-12 15:14:49 → 2026-12-05 22:28:56 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+2.70 |
+| Rewards earned | $+2.75 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+1.26** (+2.5%) |
-| At this rate, per day | $+0.05 |
+| **Net result** | **$+1.30** (+2.6%) |
+| At this rate, per day | $+0.06 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -18,10 +18,10 @@
 | Netanyahu out by December 13, 2026? | $0.318 | 0 | 1.1% |
 | Will it be confirmed that a software or configuration error caused the | $0.303 | 2 | 6.5% |
 | AI lab announces Riemann Hypothesis solution next? | $0.149 | 0 | 2.7% |
+| Next Astra Model (6.3+) released by December 31, 2026? | $0.133 | 0 | 3.9% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.113 | 0 | 2.9% |
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Re | $0.097 | 2 | 4.1% |
 | Russian missile or drone impact in an EU country by December 31, 2026? | $0.089 | 0 | 5.4% |
-| Next Astra Model (6.3+) released by December 31, 2026? | $0.086 | 0 | 3.6% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.080 | 0 | 6.2% |
 | Will Gemini Krypton debut in the top 3 of the Text Arena leaderboard b | $0.070 | 0 | 8.0% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
