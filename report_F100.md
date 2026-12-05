@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-547.3 hours, 2026-11-12 16:57:15 → 2026-12-05 12:14:06 UTC, budget $100
+547.8 hours, 2026-11-12 16:57:15 → 2026-12-05 12:44:15 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+15.13 |
+| Rewards earned | $+15.19 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.39 |
-| **Net result** | **$+10.74** (+10.7%) |
+| **Net result** | **$+10.79** (+10.8%) |
 | At this rate, per day | $+0.47 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -26,10 +26,10 @@
 | Will AI solve the Riemann Hypothesis in 2026? | $0.433 | 0 | 0.5% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Next Israeli government formed by December 15, 2026? | $0.351 | 0 | 3.4% |
-| Netanyahu out by December 13, 2026? | $0.303 | 0 | 1.1% |
+| Netanyahu out by December 13, 2026? | $0.321 | 0 | 1.1% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $0.280 | 0 | 2.4% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.279 | 0 | 3.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $0.244 | 0 | 2.5% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.241 | 0 | 1.0% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
@@ -40,8 +40,8 @@
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.097 | 0 | 2.7% |
+| Will Benjamin Netanyahu be the next leader out before 2027? | $0.090 | 0 | 4.7% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
-| Will Benjamin Netanyahu be the next leader out before 2027? | $0.088 | 0 | 4.7% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.087 | 0 | 1.7% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.082 | 0 | 3.7% |
@@ -88,8 +88,9 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
+| Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.002 | 0 | 3.8% |
 
-94 times it pulled its orders for safety (fast move or other makers leaving).
+95 times it pulled its orders for safety (fast move or other makers leaving).
 
 16 paper fills (price moved through our order).
 
