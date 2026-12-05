@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-548.2 hours, 2026-11-12 16:57:15 → 2026-12-05 13:12:12 UTC, budget $200
+556.0 hours, 2026-11-12 16:57:15 → 2026-12-05 20:57:53 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+24.15 |
+| Rewards earned | $+24.21 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+18.25** (+9.1%) |
-| At this rate, per day | $+0.80 |
+| **Net result** | **$+18.31** (+9.2%) |
+| At this rate, per day | $+0.79 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -42,10 +42,10 @@
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
+| Marco Rubio Republican nomination odds runner-up on December 31? | $0.210 | 0 | 3.0% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.204 | 0 | 4.0% |
 | JD Vance Republican nomination odds leader on March 31? | $0.188 | 0 | 2.9% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.181 | 2 | 3.9% |
-| Marco Rubio Republican nomination odds runner-up on December 31? | $0.172 | 0 | 3.0% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.162 | 0 | 2.2% |
 | Next Claude Opus (5.6+) released by November 30, 2026? | $0.160 | 0 | 2.6% |
@@ -101,12 +101,13 @@
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
+| Next Astra Model (6.3+) released by December 31, 2026? | $0.019 | 0 | 2.8% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.2% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 
-103 times it pulled its orders for safety (fast move or other makers leaving).
+104 times it pulled its orders for safety (fast move or other makers leaving).
 
 24 paper fills (price moved through our order).
 

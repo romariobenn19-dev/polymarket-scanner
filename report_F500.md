@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-267.3 hours, 2026-11-24 09:52:24 → 2026-12-05 13:12:10 UTC, budget $500
+275.1 hours, 2026-11-24 09:52:24 → 2026-12-05 20:57:55 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+27.64 |
+| Rewards earned | $+27.71 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.77 |
-| **Net result** | **$+22.86** (+4.6%) |
-| At this rate, per day | $+2.05 |
+| **Net result** | **$+22.94** (+4.6%) |
+| At this rate, per day | $+2.00 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -25,8 +25,8 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.894 | 0 | 1.7% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.768 | 0 | 3.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
+| Marco Rubio Republican nomination odds runner-up on December 31? | $0.620 | 0 | 2.5% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.614 | 0 | 6.1% |
-| Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | JD Vance Republican nomination odds leader on March 31? | $0.550 | 0 | 1.9% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
@@ -99,11 +99,13 @@
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
+| Israel x Iran ceasefire continues through December 18? | $0.021 | 0 | 1.2% |
+| Next Astra Model (6.3+) released by December 31, 2026? | $0.019 | 0 | 2.8% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
 
-112 times it pulled its orders for safety (fast move or other makers leaving).
+113 times it pulled its orders for safety (fast move or other makers leaving).
 
 26 paper fills (price moved through our order).
 

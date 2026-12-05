@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-548.2 hours, 2026-11-12 16:57:15 → 2026-12-05 13:12:12 UTC, budget $100
+556.0 hours, 2026-11-12 16:57:15 → 2026-12-05 20:58:03 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+15.22 |
+| Rewards earned | $+15.24 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.39 |
-| **Net result** | **$+10.83** (+10.8%) |
+| **Net result** | **$+10.85** (+10.8%) |
 | At this rate, per day | $+0.47 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -85,12 +85,13 @@
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.027 | 0 | 1.9% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.023 | 0 | 1.6% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
+| Next Astra Model (6.3+) released by December 31, 2026? | $0.019 | 0 | 2.8% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
 
-95 times it pulled its orders for safety (fast move or other makers leaving).
+96 times it pulled its orders for safety (fast move or other makers leaving).
 
 16 paper fills (price moved through our order).
 

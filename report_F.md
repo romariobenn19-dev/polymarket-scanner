@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-550.0 hours, 2026-11-12 15:14:49 → 2026-12-05 13:12:14 UTC, budget $50
+557.7 hours, 2026-11-12 15:14:49 → 2026-12-05 20:58:05 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+2.61 |
+| Rewards earned | $+2.63 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+1.17** (+2.3%) |
+| **Net result** | **$+1.19** (+2.4%) |
 | At this rate, per day | $+0.05 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -43,6 +43,7 @@
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
+| Next Astra Model (6.3+) released by December 31, 2026? | $0.020 | 0 | 2.8% |
 | Netanyahu out by June 30, 2027? | $0.019 | 0 | 5.5% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.016 | 0 | 2.2% |
@@ -51,7 +52,7 @@
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
 
-32 times it pulled its orders for safety (fast move or other makers leaving).
+33 times it pulled its orders for safety (fast move or other makers leaving).
 
 4 paper fills (price moved through our order).
 
