@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-546.3 hours, 2026-11-12 16:57:15 → 2026-12-05 11:13:39 UTC, budget $100
+546.8 hours, 2026-11-12 16:57:15 → 2026-12-05 11:43:48 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+15.00 |
+| Rewards earned | $+15.05 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.39 |
-| **Net result** | **$+10.61** (+10.6%) |
+| **Net result** | **$+10.66** (+10.7%) |
 | At this rate, per day | $+0.47 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -26,14 +26,14 @@
 | Will AI solve the Riemann Hypothesis in 2026? | $0.433 | 0 | 0.5% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Next Israeli government formed by December 15, 2026? | $0.351 | 0 | 3.4% |
+| Netanyahu out by December 13, 2026? | $0.284 | 0 | 1.2% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.279 | 0 | 3.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
-| Netanyahu out by December 13, 2026? | $0.261 | 0 | 1.2% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.241 | 0 | 1.0% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.218 | 0 | 1.0% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $0.181 | 0 | 2.3% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $0.183 | 0 | 2.3% |
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.142 | 0 | 4.5% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |

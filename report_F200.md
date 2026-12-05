@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-546.3 hours, 2026-11-12 16:57:15 → 2026-12-05 11:13:32 UTC, budget $200
+546.8 hours, 2026-11-12 16:57:15 → 2026-12-05 11:43:48 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+23.92 |
+| Rewards earned | $+23.97 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+18.03** (+9.0%) |
+| **Net result** | **$+18.08** (+9.0%) |
 | At this rate, per day | $+0.79 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -23,8 +23,8 @@
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.646 | 0 | 1.8% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.571 | 0 | 0.8% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $0.557 | 0 | 1.0% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.594 | 0 | 0.8% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $0.558 | 0 | 1.0% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.553 | 0 | 7.1% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.433 | 0 | 1.4% |
@@ -33,8 +33,8 @@
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.410 | 0 | 3.1% |
 | GTA VI Online released by March 31, 2027? | $0.384 | 0 | 0.8% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.368 | 0 | 1.2% |
+| Netanyahu out by December 13, 2026? | $0.358 | 0 | 1.3% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
-| Netanyahu out by December 13, 2026? | $0.335 | 0 | 1.4% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
