@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-558.0 hours, 2026-11-12 16:57:15 → 2026-12-05 22:58:56 UTC, budget $100
+558.5 hours, 2026-11-12 16:57:15 → 2026-12-05 23:29:11 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+15.54 |
+| Rewards earned | $+15.55 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.49 |
-| **Net result** | **$+11.05** (+11.0%) |
+| **Net result** | **$+11.06** (+11.1%) |
 | At this rate, per day | $+0.48 |
 | Still holding (at midpoint) | $11.30 |
 
@@ -77,6 +77,7 @@
 | Will Rockstar release GTA VI on PC after March 2027? | $0.036 | 0 | 1.6% |
 | Will Nate Sheppard be the 2026 D1 Rushing Yards Leader? | $0.035 | 0 | 5.9% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.034 | 0 | 8.1% |
+| Next Claude Opus (5.6+) released by December 14, 2026? | $0.033 | 0 | 3.1% |
 | Will the Central Bank of Chile make no change to the monetary policy r | $0.033 | 0 | 2.9% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.029 | 0 | 1.3% |
@@ -86,7 +87,6 @@
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.028 | 0 | 1.4% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.027 | 0 | 1.9% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.023 | 0 | 1.6% |
-| Next Claude Opus (5.6+) released by December 14, 2026? | $0.022 | 0 | 4.1% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |

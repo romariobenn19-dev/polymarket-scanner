@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-277.1 hours, 2026-11-24 09:52:24 → 2026-12-05 22:59:05 UTC, budget $500
+277.6 hours, 2026-11-24 09:52:24 → 2026-12-05 23:29:14 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+28.33 |
+| Rewards earned | $+28.38 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.87 |
-| **Net result** | **$+23.46** (+4.7%) |
+| **Net result** | **$+23.51** (+4.7%) |
 | At this rate, per day | $+2.03 |
 | Still holding (at midpoint) | $11.30 |
 
@@ -14,7 +14,7 @@
 
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
-| Will the Iranian regime fall before 2028? | $2.834 | 2 | 3.4% |
+| Will the Iranian regime fall before 2028? | $2.876 | 2 | 3.4% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $1.286 | 0 | 0.8% |
@@ -46,7 +46,7 @@
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.278 | 0 | 4.9% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.239 | 0 | 4.3% |
-| Howard Lutnick out as Secretary of Commerce by December 31? | $0.215 | 0 | 0.7% |
+| Howard Lutnick out as Secretary of Commerce by December 31? | $0.224 | 0 | 0.7% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.214 | 0 | 2.8% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.203 | 0 | 4.0% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
@@ -71,7 +71,7 @@
 | Will Applied Digital default before 2028? | $0.106 | 0 | 1.3% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | Next Grok Model (4.8+) released by December 22, 2026? | $0.098 | 0 | 4.7% |
-| Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.093 | 0 | 1.8% |
+| Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.094 | 0 | 1.8% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.078 | 0 | 3.3% |
 | Will Donald Trump post 40-59 Truth Social posts from December 4 to Dec | $0.076 | 0 | 13.7% |
@@ -107,6 +107,7 @@
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
+| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.003 | 0 | 4.4% |
 
 114 times it pulled its orders for safety (fast move or other makers leaving).
 
