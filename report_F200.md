@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-535.4 hours, 2026-11-12 16:57:15 → 2026-12-05 00:19:57 UTC, budget $200
+535.9 hours, 2026-11-12 16:57:15 → 2026-12-05 00:50:09 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+22.94 |
+| Rewards earned | $+22.98 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+17.05** (+8.5%) |
-| At this rate, per day | $+0.76 |
+| **Net result** | **$+17.08** (+8.5%) |
+| At this rate, per day | $+0.77 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -73,9 +73,10 @@
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.068 | 0 | 5.8% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
+| Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.065 | 0 | 3.3% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
-| Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.062 | 0 | 3.3% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
+| Netanyahu out by December 13, 2026? | $0.058 | 0 | 0.9% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.057 | 0 | 4.6% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
@@ -91,21 +92,20 @@
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
-| Netanyahu out by December 13, 2026? | $0.036 | 0 | 1.1% |
 | AI labs announce 1 Millennium solution in 2026? | $0.035 | 0 | 0.5% |
+| US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 8.0% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.024 | 0 | 0.2% |
-| US x Iran effective ceasefire continues through December 31, 2026? | $0.020 | 0 | 8.3% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 
-94 times it pulled its orders for safety (fast move or other makers leaving).
+97 times it pulled its orders for safety (fast move or other makers leaving).
 
 24 paper fills (price moved through our order).
 

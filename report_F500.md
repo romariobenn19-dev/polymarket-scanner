@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-254.5 hours, 2026-11-24 09:52:24 → 2026-12-05 00:19:55 UTC, budget $500
+255.0 hours, 2026-11-24 09:52:24 → 2026-12-05 00:50:14 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+25.48 |
+| Rewards earned | $+25.60 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.21 |
-| **Net result** | **$+21.26** (+4.3%) |
+| **Net result** | **$+21.39** (+4.3%) |
 | At this rate, per day | $+2.01 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -17,17 +17,17 @@
 | Will the Iranian regime fall before 2028? | $2.809 | 2 | 3.4% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $1.167 | 0 | 0.8% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $1.187 | 0 | 0.8% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $1.018 | 0 | 0.6% |
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.956 | 2 | 3.3% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.758 | 0 | 1.6% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.760 | 0 | 1.6% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.614 | 0 | 6.1% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
-| JD Vance Republican nomination odds leader on March 31? | $0.532 | 0 | 1.9% |
+| JD Vance Republican nomination odds leader on March 31? | $0.550 | 0 | 1.9% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.426 | 0 | 0.5% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.425 | 0 | 1.4% |
@@ -36,8 +36,8 @@
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.355 | 0 | 3.4% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.319 | 0 | 0.6% |
+| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.313 | 0 | 0.8% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.305 | 0 | 3.9% |
-| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.293 | 0 | 0.8% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.281 | 0 | 3.6% |
@@ -59,19 +59,20 @@
 | Will Rockstar release GTA VI on PC after March 2027? | $0.120 | 0 | 1.6% |
 | Will Anthropic's valuation hit (HIGH) $1.6T by December 31? | $0.119 | 0 | 2.8% |
 | Will Thinking Machines default before 2028? | $0.116 | 0 | 1.4% |
+| Will the South African Reserve Bank make no change to the repo rate at | $0.110 | 0 | 4.0% |
 | Jon Ossoff 2028 presidential odds leader on December 31? | $0.109 | 0 | 1.8% |
 | Will TIME's Person of the Year for 2026 be a woman? | $0.107 | 0 | 2.6% |
 | Will Applied Digital default before 2028? | $0.106 | 0 | 1.3% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
-| Will the South African Reserve Bank make no change to the repo rate at | $0.091 | 0 | 4.3% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | Will Donald Trump post 40-59 Truth Social posts from December 4 to Dec | $0.076 | 0 | 13.7% |
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
-| Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.062 | 0 | 3.3% |
+| Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.065 | 0 | 3.3% |
 | Will USD be between 3.0M and 3.5M Iranian rials on December 31? | $0.059 | 0 | 4.9% |
 | Will Donald Trump post 60-79 Truth Social posts from December 4 to Dec | $0.059 | 0 | 5.5% |
+| Netanyahu out by December 13, 2026? | $0.058 | 0 | 0.9% |
 | Netanyahu out by June 30, 2027? | $0.058 | 0 | 1.9% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.057 | 0 | 3.7% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
@@ -85,20 +86,20 @@
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.047 | 0 | 1.4% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.047 | 0 | 2.6% |
 | Russia x Ukraine ceasefire agreement by February 28, 2027? | $0.039 | 0 | 0.8% |
+| US x Iran effective ceasefire continues through January 31, 2027? | $0.038 | 0 | 3.3% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.036 | 0 | 0.5% |
-| Netanyahu out by December 13, 2026? | $0.036 | 0 | 1.1% |
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
-| US x Iran effective ceasefire continues through January 31, 2027? | $0.034 | 0 | 3.2% |
+| US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 7.9% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
-| US x Iran effective ceasefire continues through December 31, 2026? | $0.019 | 0 | 8.0% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
+| Howard Lutnick publicly testifies before Congress by December 17? | $0.002 | 0 | 3.8% |
 
-98 times it pulled its orders for safety (fast move or other makers leaving).
+102 times it pulled its orders for safety (fast move or other makers leaving).
 
 24 paper fills (price moved through our order).
 

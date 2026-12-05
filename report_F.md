@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-537.1 hours, 2026-11-12 15:14:49 → 2026-12-05 00:20:03 UTC, budget $50
+537.6 hours, 2026-11-12 15:14:49 → 2026-12-05 00:50:20 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+2.26 |
+| Rewards earned | $+2.28 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.81** (+1.6%) |
+| **Net result** | **$+0.83** (+1.7%) |
 | At this rate, per day | $+0.04 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -26,6 +26,7 @@
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.065 | 0 | 0.5% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.061 | 0 | 7.7% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.057 | 0 | 3.7% |
+| Netanyahu out by December 13, 2026? | $0.057 | 0 | 0.9% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
 | 17 or fewer votes for Chris Van Hollen for Senate Democratic Leader? | $0.054 | 0 | 10.0% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.053 | 0 | 1.4% |
@@ -38,7 +39,6 @@
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will Alibaba have the best Chinese AI model at the end of November 202 | $0.041 | 0 | 9.8% |
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
-| Netanyahu out by December 13, 2026? | $0.034 | 0 | 1.0% |
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
