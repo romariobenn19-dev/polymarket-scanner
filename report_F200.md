@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-544.3 hours, 2026-11-12 16:57:15 → 2026-12-05 09:12:41 UTC, budget $200
+544.8 hours, 2026-11-12 16:57:15 → 2026-12-05 09:42:59 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+23.51 |
+| Rewards earned | $+23.74 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+17.61** (+8.8%) |
-| At this rate, per day | $+0.78 |
+| **Net result** | **$+17.85** (+8.9%) |
+| At this rate, per day | $+0.79 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -24,6 +24,7 @@
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.646 | 0 | 1.8% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.557 | 0 | 1.0% |
+| Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.553 | 0 | 7.1% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.545 | 0 | 0.8% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.433 | 0 | 1.4% |
@@ -35,7 +36,6 @@
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
-| Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.318 | 0 | 4.9% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
@@ -105,7 +105,7 @@
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 
-98 times it pulled its orders for safety (fast move or other makers leaving).
+99 times it pulled its orders for safety (fast move or other makers leaving).
 
 24 paper fills (price moved through our order).
 
