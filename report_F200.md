@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-558.5 hours, 2026-11-12 16:57:15 → 2026-12-05 23:29:14 UTC, budget $200
+559.0 hours, 2026-11-12 16:57:15 → 2026-12-05 23:59:21 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+24.57 |
+| Rewards earned | $+24.66 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+18.68** (+9.3%) |
-| At this rate, per day | $+0.80 |
+| **Net result** | **$+18.77** (+9.4%) |
+| At this rate, per day | $+0.81 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -62,6 +62,7 @@
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
 | GTA VI Online released by June 30, 2027? | $0.097 | 0 | 0.5% |
+| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.095 | 0 | 3.1% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.088 | 0 | 1.5% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.087 | 0 | 2.0% |
@@ -107,7 +108,6 @@
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
-| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.004 | 0 | 4.4% |
 
 105 times it pulled its orders for safety (fast move or other makers leaving).
 

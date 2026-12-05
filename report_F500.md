@@ -1,20 +1,20 @@
 # Rewards bot: paper results
 
-277.6 hours, 2026-11-24 09:52:24 → 2026-12-05 23:29:14 UTC, budget $500
+278.1 hours, 2026-11-24 09:52:24 → 2026-12-05 23:59:22 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+28.38 |
+| Rewards earned | $+28.54 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.87 |
-| **Net result** | **$+23.51** (+4.7%) |
-| At this rate, per day | $+2.03 |
+| **Net result** | **$+23.67** (+4.7%) |
+| At this rate, per day | $+2.04 |
 | Still holding (at midpoint) | $11.30 |
 
 ## Markets quoted
 
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
-| Will the Iranian regime fall before 2028? | $2.876 | 2 | 3.4% |
+| Will the Iranian regime fall before 2028? | $2.896 | 2 | 3.4% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $1.286 | 0 | 0.8% |
@@ -59,6 +59,7 @@
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.6% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
+| Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.135 | 0 | 1.7% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.124 | 0 | 1.6% |
@@ -71,7 +72,7 @@
 | Will Applied Digital default before 2028? | $0.106 | 0 | 1.3% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | Next Grok Model (4.8+) released by December 22, 2026? | $0.098 | 0 | 4.7% |
-| Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.094 | 0 | 1.8% |
+| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.095 | 0 | 3.2% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.078 | 0 | 3.3% |
 | Will Donald Trump post 40-59 Truth Social posts from December 4 to Dec | $0.076 | 0 | 13.7% |
@@ -107,7 +108,6 @@
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
-| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.003 | 0 | 4.4% |
 
 114 times it pulled its orders for safety (fast move or other makers leaving).
 
