@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-256.4 hours, 2026-11-24 09:52:24 → 2026-12-05 02:18:09 UTC, budget $500
+262.3 hours, 2026-11-24 09:52:24 → 2026-12-05 08:12:21 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+26.19 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-6.71 |
-| **Net result** | **$+19.47** (+3.9%) |
-| At this rate, per day | $+1.82 |
-| Still holding (at midpoint) | $4.50 |
+| Rewards earned | $+26.28 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-4.77 |
+| **Net result** | **$+21.51** (+4.3%) |
+| At this rate, per day | $+1.97 |
+| Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
 
@@ -53,6 +53,7 @@
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.161 | 2 | 3.7% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
+| Will the South African Reserve Bank make no change to the repo rate at | $0.143 | 0 | 4.1% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.6% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
@@ -61,7 +62,6 @@
 | Will Rockstar release GTA VI on PC after March 2027? | $0.120 | 0 | 1.6% |
 | Will Anthropic's valuation hit (HIGH) $1.6T by December 31? | $0.119 | 0 | 2.8% |
 | Will Thinking Machines default before 2028? | $0.116 | 0 | 1.4% |
-| Will the South African Reserve Bank make no change to the repo rate at | $0.110 | 0 | 4.0% |
 | Jon Ossoff 2028 presidential odds leader on December 31? | $0.109 | 0 | 1.8% |
 | Will TIME's Person of the Year for 2026 be a woman? | $0.107 | 0 | 2.6% |
 | Will Applied Digital default before 2028? | $0.106 | 0 | 1.3% |
@@ -70,12 +70,14 @@
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.078 | 0 | 3.3% |
 | Will Donald Trump post 40-59 Truth Social posts from December 4 to Dec | $0.076 | 0 | 13.7% |
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
+| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.073 | 0 | 2.7% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
+| Howard Lutnick out as Secretary of Commerce by December 31? | $0.072 | 0 | 0.7% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will USD be between 3.0M and 3.5M Iranian rials on December 31? | $0.059 | 0 | 4.9% |
 | Will Donald Trump post 60-79 Truth Social posts from December 4 to Dec | $0.059 | 0 | 5.5% |
 | Netanyahu out by June 30, 2027? | $0.058 | 0 | 1.9% |
-| Howard Lutnick publicly testifies before Congress by December 17? | $0.057 | 1 | 3.3% |
+| Howard Lutnick publicly testifies before Congress by December 17? | $0.057 | 2 | 3.3% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.057 | 0 | 3.7% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.056 | 0 | 2.0% |
@@ -86,10 +88,8 @@
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | $0.051 | 0 | 0.6% |
 | Anthropic announces it has achieved AGI before 2028? | $0.048 | 0 | 2.3% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.047 | 0 | 1.4% |
-| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.047 | 0 | 2.6% |
 | Russia x Ukraine ceasefire agreement by February 28, 2027? | $0.039 | 0 | 0.8% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
-| Howard Lutnick out as Secretary of Commerce by December 31? | $0.036 | 0 | 0.5% |
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 7.9% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
@@ -100,8 +100,8 @@
 | Israel x Iran ceasefire continues through December 31? | $0.013 | 0 | 0.6% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
 
-106 times it pulled its orders for safety (fast move or other makers leaving).
+107 times it pulled its orders for safety (fast move or other makers leaving).
 
-25 paper fills (price moved through our order).
+26 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._
