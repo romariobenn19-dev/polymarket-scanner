@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-543.2 hours, 2026-11-12 16:57:15 → 2026-12-05 08:12:14 UTC, budget $200
+543.7 hours, 2026-11-12 16:57:15 → 2026-12-05 08:42:04 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+23.31 |
+| Rewards earned | $+23.34 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+17.42** (+8.7%) |
+| **Net result** | **$+17.45** (+8.7%) |
 | At this rate, per day | $+0.77 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -24,7 +24,7 @@
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.646 | 0 | 1.8% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.557 | 0 | 1.0% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.518 | 0 | 0.7% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.544 | 0 | 0.8% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.433 | 0 | 1.4% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.416 | 0 | 2.6% |

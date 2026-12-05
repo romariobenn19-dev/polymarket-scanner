@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-262.3 hours, 2026-11-24 09:52:24 → 2026-12-05 08:12:21 UTC, budget $500
+262.8 hours, 2026-11-24 09:52:24 → 2026-12-05 08:42:13 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+26.28 |
+| Rewards earned | $+26.37 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.77 |
-| **Net result** | **$+21.51** (+4.3%) |
+| **Net result** | **$+21.60** (+4.3%) |
 | At this rate, per day | $+1.97 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -50,10 +50,10 @@
 | Will China blockade Taiwan by December 31, 2027? | $0.199 | 0 | 5.7% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.180 | 0 | 1.1% |
+| Will the South African Reserve Bank make no change to the repo rate at | $0.174 | 0 | 4.2% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.161 | 2 | 3.7% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
-| Will the South African Reserve Bank make no change to the repo rate at | $0.143 | 0 | 4.1% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.6% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
@@ -66,13 +66,13 @@
 | Will TIME's Person of the Year for 2026 be a woman? | $0.107 | 0 | 2.6% |
 | Will Applied Digital default before 2028? | $0.106 | 0 | 1.3% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
+| Howard Lutnick out as Secretary of Commerce by December 31? | $0.103 | 0 | 0.7% |
+| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.094 | 0 | 2.6% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.078 | 0 | 3.3% |
 | Will Donald Trump post 40-59 Truth Social posts from December 4 to Dec | $0.076 | 0 | 13.7% |
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
-| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.073 | 0 | 2.7% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
-| Howard Lutnick out as Secretary of Commerce by December 31? | $0.072 | 0 | 0.7% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will USD be between 3.0M and 3.5M Iranian rials on December 31? | $0.059 | 0 | 4.9% |
 | Will Donald Trump post 60-79 Truth Social posts from December 4 to Dec | $0.059 | 0 | 5.5% |
