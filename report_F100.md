@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-535.9 hours, 2026-11-12 16:57:15 → 2026-12-05 00:50:17 UTC, budget $100
+536.4 hours, 2026-11-12 16:57:15 → 2026-12-05 01:20:31 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+14.63 |
+| Rewards earned | $+14.69 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.39 |
-| **Net result** | **$+10.23** (+10.2%) |
+| **Net result** | **$+10.29** (+10.3%) |
 | At this rate, per day | $+0.46 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -38,6 +38,7 @@
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.097 | 0 | 2.7% |
+| Netanyahu out by December 13, 2026? | $0.095 | 0 | 1.0% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.088 | 0 | 4.7% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.087 | 0 | 1.7% |
@@ -53,7 +54,6 @@
 | Will Riyadh airport be closed by December 15, 2026? | $0.065 | 0 | 15.7% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.059 | 0 | 0.7% |
-| Netanyahu out by December 13, 2026? | $0.059 | 0 | 0.9% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.056 | 0 | 3.7% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
@@ -80,6 +80,7 @@
 | Will Rockstar release GTA VI on PC in January 2027 (ET)? | $0.029 | 0 | 5.5% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will Fernando Mendoza win the 2026 NFL Offensive Rookie of the Year aw | $0.028 | 0 | 4.7% |
+| Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.028 | 0 | 2.6% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.028 | 0 | 1.4% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.027 | 0 | 1.9% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.023 | 0 | 1.6% |
@@ -87,9 +88,8 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
-| Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.003 | 0 | 4.2% |
 
-90 times it pulled its orders for safety (fast move or other makers leaving).
+91 times it pulled its orders for safety (fast move or other makers leaving).
 
 16 paper fills (price moved through our order).
 

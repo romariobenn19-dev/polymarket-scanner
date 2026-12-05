@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-535.9 hours, 2026-11-12 16:57:15 → 2026-12-05 00:50:09 UTC, budget $200
+536.4 hours, 2026-11-12 16:57:15 → 2026-12-05 01:20:29 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+22.98 |
+| Rewards earned | $+23.04 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+17.08** (+8.5%) |
+| **Net result** | **$+17.15** (+8.6%) |
 | At this rate, per day | $+0.77 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -58,6 +58,8 @@
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
 | GTA VI Online released by June 30, 2027? | $0.097 | 0 | 0.5% |
+| Netanyahu out by December 13, 2026? | $0.094 | 0 | 1.0% |
+| Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.090 | 0 | 3.1% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.088 | 0 | 1.5% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.087 | 0 | 2.0% |
@@ -73,10 +75,8 @@
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.068 | 0 | 5.8% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
-| Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.065 | 0 | 3.3% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
-| Netanyahu out by December 13, 2026? | $0.058 | 0 | 0.9% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.057 | 0 | 4.6% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
@@ -105,7 +105,7 @@
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 
-97 times it pulled its orders for safety (fast move or other makers leaving).
+98 times it pulled its orders for safety (fast move or other makers leaving).
 
 24 paper fills (price moved through our order).
 
