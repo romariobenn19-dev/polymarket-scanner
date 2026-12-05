@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-256.0 hours, 2026-11-24 09:52:24 → 2026-12-05 01:50:46 UTC, budget $500
+256.4 hours, 2026-11-24 09:52:24 → 2026-12-05 02:18:09 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+26.01 |
+| Rewards earned | $+26.19 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-6.71 |
-| **Net result** | **$+19.29** (+3.9%) |
-| At this rate, per day | $+1.81 |
+| **Net result** | **$+19.47** (+3.9%) |
+| At this rate, per day | $+1.82 |
 | Still holding (at midpoint) | $4.50 |
 
 ## Markets quoted
@@ -22,7 +22,7 @@
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $1.018 | 0 | 0.6% |
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.956 | 2 | 3.3% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.843 | 0 | 1.6% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.894 | 0 | 1.7% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.614 | 0 | 6.1% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.582 | 0 | 2.5% |
@@ -44,6 +44,8 @@
 | Will the ECB make no change to the deposit facility rate at the March  | $0.280 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.278 | 0 | 4.9% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
+| Netanyahu out by December 13, 2026? | $0.229 | 0 | 1.5% |
+| Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.203 | 0 | 4.0% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
 | Will China blockade Taiwan by December 31, 2027? | $0.199 | 0 | 5.7% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
@@ -51,8 +53,6 @@
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.161 | 2 | 3.7% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
-| Netanyahu out by December 13, 2026? | $0.158 | 0 | 1.2% |
-| Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.152 | 0 | 3.7% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.6% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
@@ -97,10 +97,10 @@
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
+| Israel x Iran ceasefire continues through December 31? | $0.013 | 0 | 0.6% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
-| Israel x Iran ceasefire continues through December 31? | $0.002 | 0 | 1.3% |
 
-105 times it pulled its orders for safety (fast move or other makers leaving).
+106 times it pulled its orders for safety (fast move or other makers leaving).
 
 25 paper fills (price moved through our order).
 

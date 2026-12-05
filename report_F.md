@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-538.6 hours, 2026-11-12 15:14:49 → 2026-12-05 01:50:52 UTC, budget $50
+539.1 hours, 2026-11-12 15:14:49 → 2026-12-05 02:18:10 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+2.38 |
+| Rewards earned | $+2.43 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.93** (+1.9%) |
+| **Net result** | **$+0.98** (+2.0%) |
 | At this rate, per day | $+0.04 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -28,6 +28,7 @@
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.061 | 0 | 7.7% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.057 | 0 | 3.7% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
+| Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.055 | 0 | 5.1% |
 | 17 or fewer votes for Chris Van Hollen for Senate Democratic Leader? | $0.054 | 0 | 10.0% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.053 | 0 | 1.4% |
 | Will no listed leader be out before 2027? | $0.053 | 0 | 3.7% |
@@ -49,7 +50,6 @@
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
-| Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.004 | 0 | 4.3% |
 
 30 times it pulled its orders for safety (fast move or other makers leaving).
 

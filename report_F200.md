@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-536.9 hours, 2026-11-12 16:57:15 → 2026-12-05 01:50:41 UTC, budget $200
+537.3 hours, 2026-11-12 16:57:15 → 2026-12-05 02:18:08 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+23.17 |
+| Rewards earned | $+23.29 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+17.27** (+8.6%) |
-| At this rate, per day | $+0.77 |
+| **Net result** | **$+17.39** (+8.7%) |
+| At this rate, per day | $+0.78 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -40,15 +40,15 @@
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
+| Netanyahu out by December 13, 2026? | $0.229 | 0 | 1.5% |
+| Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.204 | 0 | 4.0% |
 | JD Vance Republican nomination odds leader on March 31? | $0.188 | 0 | 2.9% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.181 | 2 | 3.9% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.172 | 0 | 3.0% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.162 | 0 | 2.2% |
 | Next Claude Opus (5.6+) released by November 30, 2026? | $0.160 | 0 | 2.6% |
-| Netanyahu out by December 13, 2026? | $0.158 | 0 | 1.2% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.153 | 0 | 3.7% |
-| Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.153 | 0 | 3.7% |
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.150 | 0 | 6.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
