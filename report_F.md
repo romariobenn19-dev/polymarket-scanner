@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-546.5 hours, 2026-11-12 15:14:49 → 2026-12-05 09:43:03 UTC, budget $50
+547.0 hours, 2026-11-12 15:14:49 → 2026-12-05 10:13:18 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+2.43 |
+| Rewards earned | $+2.47 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+0.99** (+2.0%) |
+| **Net result** | **$+1.02** (+2.0%) |
 | At this rate, per day | $+0.04 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -16,7 +16,7 @@
 |---|---|---|---|
 | Will AI solve the Riemann Hypothesis in 2026? | $0.336 | 0 | 0.5% |
 | Will it be confirmed that a software or configuration error caused the | $0.303 | 2 | 6.5% |
-| Netanyahu out by December 13, 2026? | $0.153 | 0 | 1.2% |
+| Netanyahu out by December 13, 2026? | $0.192 | 0 | 1.2% |
 | AI lab announces Riemann Hypothesis solution next? | $0.149 | 0 | 2.7% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.113 | 0 | 2.9% |
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Re | $0.097 | 2 | 4.1% |
@@ -51,7 +51,7 @@
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
 
-30 times it pulled its orders for safety (fast move or other makers leaving).
+31 times it pulled its orders for safety (fast move or other makers leaving).
 
 4 paper fills (price moved through our order).
 

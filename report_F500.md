@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-263.8 hours, 2026-11-24 09:52:24 → 2026-12-05 09:42:59 UTC, budget $500
+264.3 hours, 2026-11-24 09:52:24 → 2026-12-05 10:13:14 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+26.83 |
+| Rewards earned | $+26.95 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.77 |
-| **Net result** | **$+22.06** (+4.4%) |
+| **Net result** | **$+22.18** (+4.4%) |
 | At this rate, per day | $+2.01 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -43,22 +43,24 @@
 | Will Predict.fun launch a token by December 31, 2026? | $0.281 | 0 | 3.6% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.280 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.278 | 0 | 4.9% |
+| Netanyahu out by December 13, 2026? | $0.269 | 0 | 1.4% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
-| Netanyahu out by December 13, 2026? | $0.229 | 0 | 1.5% |
+| Will the South African Reserve Bank make no change to the repo rate at | $0.206 | 0 | 4.2% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.203 | 0 | 4.0% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
 | Will China blockade Taiwan by December 31, 2027? | $0.199 | 0 | 5.7% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.180 | 0 | 1.1% |
-| Will the South African Reserve Bank make no change to the repo rate at | $0.174 | 0 | 4.2% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.161 | 2 | 3.7% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.6% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
+| Howard Lutnick out as Secretary of Commerce by December 31? | $0.131 | 0 | 0.7% |
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
 | Will Nebius default before 2028? | $0.122 | 0 | 1.2% |
+| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.122 | 0 | 2.6% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.120 | 0 | 1.6% |
 | Will Anthropic's valuation hit (HIGH) $1.6T by December 31? | $0.119 | 0 | 2.8% |
 | Will Thinking Machines default before 2028? | $0.116 | 0 | 1.4% |
@@ -66,8 +68,6 @@
 | Will TIME's Person of the Year for 2026 be a woman? | $0.107 | 0 | 2.6% |
 | Will Applied Digital default before 2028? | $0.106 | 0 | 1.3% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
-| Howard Lutnick out as Secretary of Commerce by December 31? | $0.103 | 0 | 0.7% |
-| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.094 | 0 | 2.6% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.078 | 0 | 3.3% |
 | Will Donald Trump post 40-59 Truth Social posts from December 4 to Dec | $0.076 | 0 | 13.7% |
@@ -100,7 +100,7 @@
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
 
-108 times it pulled its orders for safety (fast move or other makers leaving).
+109 times it pulled its orders for safety (fast move or other makers leaving).
 
 26 paper fills (price moved through our order).
 
