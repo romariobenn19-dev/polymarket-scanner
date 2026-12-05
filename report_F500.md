@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-266.9 hours, 2026-11-24 09:52:24 → 2026-12-05 12:44:14 UTC, budget $500
+267.3 hours, 2026-11-24 09:52:24 → 2026-12-05 13:12:10 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+27.51 |
+| Rewards earned | $+27.64 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-4.77 |
-| **Net result** | **$+22.74** (+4.5%) |
+| **Net result** | **$+22.86** (+4.6%) |
 | At this rate, per day | $+2.05 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -30,10 +30,10 @@
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | JD Vance Republican nomination odds leader on March 31? | $0.550 | 0 | 1.9% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.480 | 0 | 0.7% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.502 | 0 | 0.7% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.426 | 0 | 0.5% |
+| Netanyahu out by December 13, 2026? | $0.425 | 0 | 1.2% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.425 | 0 | 1.4% |
-| Netanyahu out by December 13, 2026? | $0.397 | 0 | 1.2% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
@@ -73,6 +73,7 @@
 | Will Donald Trump post 40-59 Truth Social posts from December 4 to Dec | $0.076 | 0 | 13.7% |
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.072 | 0 | 1.2% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Israel x Iran ceasefire continues through December 31? | $0.061 | 0 | 0.9% |
 | Will USD be between 3.0M and 3.5M Iranian rials on December 31? | $0.059 | 0 | 4.9% |
@@ -88,20 +89,19 @@
 | Will Magdalena Andersson be the next Prime Minister of Sweden? | $0.051 | 0 | 1.2% |
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | $0.051 | 0 | 0.6% |
 | Anthropic announces it has achieved AGI before 2028? | $0.048 | 0 | 2.3% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.047 | 0 | 1.2% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.047 | 0 | 1.4% |
 | Russia x Ukraine ceasefire agreement by February 28, 2027? | $0.039 | 0 | 0.8% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 7.9% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
+| Will Avengers: Doomsday be the top grossing movie of 2026? | $0.029 | 0 | 0.6% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
+| Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
-| Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.001 | 0 | 3.8% |
-| Will Avengers: Doomsday be the top grossing movie of 2026? | $0.001 | 0 | 0.6% |
 
 112 times it pulled its orders for safety (fast move or other makers leaving).
 
