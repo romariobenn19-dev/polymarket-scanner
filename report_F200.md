@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-561.0 hours, 2026-11-12 16:57:15 → 2026-12-06 01:57:50 UTC, budget $200
+567.0 hours, 2026-11-12 16:57:15 → 2026-12-06 07:58:29 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+25.03 |
+| Rewards earned | $+25.06 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+19.13** (+9.6%) |
-| At this rate, per day | $+0.82 |
+| **Net result** | **$+19.17** (+9.6%) |
+| At this rate, per day | $+0.81 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -23,7 +23,7 @@
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.724 | 0 | 1.1% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.646 | 0 | 1.8% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.681 | 0 | 1.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.618 | 0 | 0.8% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.553 | 0 | 7.1% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |

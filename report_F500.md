@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-280.1 hours, 2026-11-24 09:52:24 → 2026-12-06 01:57:51 UTC, budget $500
+286.1 hours, 2026-11-24 09:52:24 → 2026-12-06 07:58:30 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+29.11 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-11.42 |
-| **Net result** | **$+17.69** (+3.5%) |
-| At this rate, per day | $+1.52 |
-| Still holding (at midpoint) | $30.00 |
+| Rewards earned | $+29.15 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-14.62 |
+| **Net result** | **$+14.53** (+2.9%) |
+| At this rate, per day | $+1.22 |
+| Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
 
@@ -25,7 +25,7 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.894 | 0 | 1.7% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.768 | 0 | 3.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
-| Marco Rubio Republican nomination odds runner-up on December 31? | $0.698 | 0 | 2.5% |
+| Marco Rubio Republican nomination odds runner-up on December 31? | $0.726 | 0 | 2.5% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.614 | 0 | 6.1% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | JD Vance Republican nomination odds leader on March 31? | $0.550 | 0 | 1.9% |
@@ -46,7 +46,7 @@
 | Will the ECB make no change to the deposit facility rate at the March  | $0.280 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.278 | 0 | 4.9% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
-| Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.240 | 1 | 1.9% |
+| Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.240 | 2 | 1.9% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.239 | 0 | 4.3% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.224 | 0 | 0.7% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.214 | 0 | 2.8% |
@@ -108,10 +108,11 @@
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
+| Russia x Ukraine energy ceasefire agreement by June 30, 2027? | $0.010 | 0 | 2.0% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
 
-118 times it pulled its orders for safety (fast move or other makers leaving).
+120 times it pulled its orders for safety (fast move or other makers leaving).
 
-29 paper fills (price moved through our order).
+30 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._
