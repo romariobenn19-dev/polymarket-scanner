@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-571.1 hours, 2026-11-12 16:57:15 → 2026-12-06 12:00:27 UTC, budget $100
+571.6 hours, 2026-11-12 16:57:15 → 2026-12-06 12:30:37 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+15.66 |
+| Rewards earned | $+15.69 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.04 |
-| **Net result** | **$+10.62** (+10.6%) |
+| **Net result** | **$+10.65** (+10.6%) |
 | At this rate, per day | $+0.45 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -54,6 +54,7 @@
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.070 | 0 | 3.6% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
+| Next Claude Opus (5.6+) released by December 31, 2026? | $0.066 | 0 | 3.5% |
 | Will Riyadh airport be closed by December 15, 2026? | $0.065 | 0 | 15.7% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.059 | 0 | 0.7% |
@@ -75,7 +76,6 @@
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.038 | 0 | 1.3% |
 | Will Chovy win Worlds 2026 Finals MVP? | $0.038 | 0 | 5.5% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
-| Next Claude Opus (5.6+) released by December 31, 2026? | $0.036 | 0 | 3.9% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.036 | 0 | 1.6% |
 | Will Nate Sheppard be the 2026 D1 Rushing Yards Leader? | $0.035 | 0 | 5.9% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.034 | 0 | 8.1% |

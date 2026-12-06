@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-290.1 hours, 2026-11-24 09:52:24 → 2026-12-06 12:00:28 UTC, budget $500
+290.6 hours, 2026-11-24 09:52:24 → 2026-12-06 12:30:40 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+29.88 |
+| Rewards earned | $+29.96 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-14.62 |
-| **Net result** | **$+15.26** (+3.1%) |
-| At this rate, per day | $+1.26 |
+| **Net result** | **$+15.34** (+3.1%) |
+| At this rate, per day | $+1.27 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -20,16 +20,16 @@
 | Will 4 Jensen Huang affairs be reported by December 31? | $1.355 | 0 | 0.8% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $1.018 | 0 | 0.6% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.982 | 0 | 1.7% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.006 | 0 | 1.6% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.968 | 2 | 3.2% |
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
-| Marco Rubio Republican nomination odds runner-up on December 31? | $0.901 | 0 | 2.4% |
+| Marco Rubio Republican nomination odds runner-up on December 31? | $0.931 | 0 | 2.4% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.823 | 2 | 2.1% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.768 | 0 | 3.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.678 | 0 | 5.4% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
+| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.572 | 0 | 2.0% |
 | JD Vance Republican nomination odds leader on March 31? | $0.550 | 0 | 1.9% |
-| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.546 | 0 | 2.1% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.529 | 0 | 0.7% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.426 | 0 | 0.5% |
@@ -39,7 +39,7 @@
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.313 | 0 | 0.8% |
-| US announces end of Iranian blockade by February 28, 2027? | $0.305 | 0 | 3.9% |
+| US announces end of Iranian blockade by February 28, 2027? | $0.306 | 0 | 3.9% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.281 | 0 | 3.6% |

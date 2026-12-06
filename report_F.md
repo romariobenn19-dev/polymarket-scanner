@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-572.8 hours, 2026-11-12 15:14:49 → 2026-12-06 12:00:33 UTC, budget $50
+573.3 hours, 2026-11-12 15:14:49 → 2026-12-06 12:30:47 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+2.91 |
+| Rewards earned | $+2.95 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+1.47** (+2.9%) |
+| **Net result** | **$+1.50** (+3.0%) |
 | At this rate, per day | $+0.06 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -23,6 +23,7 @@
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Re | $0.097 | 2 | 4.1% |
 | Russian missile or drone impact in an EU country by December 31, 2026? | $0.089 | 0 | 5.4% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.080 | 0 | 6.2% |
+| Next Claude Opus (5.6+) released by December 31, 2026? | $0.072 | 0 | 3.8% |
 | Will Gemini Krypton debut in the top 3 of the Text Arena leaderboard b | $0.070 | 0 | 8.0% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
 | Will Riyadh airport be closed by December 15, 2026? | $0.066 | 0 | 15.8% |
@@ -41,7 +42,6 @@
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will Alibaba have the best Chinese AI model at the end of November 202 | $0.041 | 0 | 9.8% |
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
-| Next Claude Opus (5.6+) released by December 31, 2026? | $0.037 | 0 | 3.9% |
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
