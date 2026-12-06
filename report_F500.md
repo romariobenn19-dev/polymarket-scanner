@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-291.1 hours, 2026-11-24 09:52:24 → 2026-12-06 12:58:27 UTC, budget $500
+299.1 hours, 2026-11-24 09:52:24 → 2026-12-06 20:59:02 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+29.98 |
+| Rewards earned | $+30.12 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-14.62 |
-| **Net result** | **$+15.36** (+3.1%) |
-| At this rate, per day | $+1.27 |
+| **Net result** | **$+15.50** (+3.1%) |
+| At this rate, per day | $+1.24 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -46,9 +46,9 @@
 | Will the ECB make no change to the deposit facility rate at the March  | $0.280 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.278 | 0 | 4.9% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
+| Howard Lutnick out as Secretary of Commerce by December 31? | $0.255 | 0 | 0.7% |
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.240 | 2 | 1.9% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.239 | 0 | 4.3% |
-| Howard Lutnick out as Secretary of Commerce by December 31? | $0.224 | 0 | 0.7% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.214 | 0 | 2.8% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.203 | 0 | 4.0% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
@@ -64,6 +64,7 @@
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.124 | 0 | 1.6% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.123 | 0 | 1.6% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.122 | 0 | 3.4% |
 | Will Nebius default before 2028? | $0.122 | 0 | 1.2% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.120 | 0 | 1.6% |
@@ -78,7 +79,6 @@
 | Will Donald Trump post 40-59 Truth Social posts from December 4 to Dec | $0.076 | 0 | 13.7% |
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.072 | 0 | 1.2% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will the next Claude Opus model (5.6+) debut at a score of at least 15 | $0.068 | 0 | 5.4% |
 | Israel x Iran ceasefire continues through December 31? | $0.061 | 0 | 0.9% |
@@ -103,8 +103,10 @@
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 7.9% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
+| Kimberly Powell announced resignation or removal by December 31, 2026? | $0.031 | 0 | 0.6% |
 | Will Avengers: Doomsday be the top grossing movie of 2026? | $0.029 | 0 | 0.6% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
+| Will the Ornn H200 Index be at least $6.50 on December 31, 2026? | $0.027 | 0 | 1.2% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |

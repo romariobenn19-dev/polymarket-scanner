@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-572.0 hours, 2026-11-12 16:57:15 → 2026-12-06 12:58:22 UTC, budget $200
+580.0 hours, 2026-11-12 16:57:15 → 2026-12-06 20:58:52 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+25.54 |
+| Rewards earned | $+25.57 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+19.65** (+9.8%) |
-| At this rate, per day | $+0.82 |
+| **Net result** | **$+19.68** (+9.8%) |
+| At this rate, per day | $+0.81 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -60,6 +60,7 @@
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.125 | 0 | 1.6% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.120 | 0 | 0.7% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
+| Howard Lutnick out as Secretary of Commerce by December 31? | $0.107 | 0 | 0.4% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.102 | 0 | 4.1% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
@@ -72,7 +73,6 @@
 | Tesla and SpaceX merger officially announced by December 31? | $0.081 | 0 | 1.3% |
 | Will it be confirmed that a software or configuration error caused the | $0.076 | 0 | 2.9% |
 | Israel x Iran ceasefire continues through December 31? | $0.075 | 0 | 1.6% |
-| Howard Lutnick out as Secretary of Commerce by December 31? | $0.075 | 0 | 0.4% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.074 | 0 | 1.2% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.074 | 2 | 6.1% |
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
