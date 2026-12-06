@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-568.5 hours, 2026-11-12 16:57:15 → 2026-12-06 09:29:12 UTC, budget $200
+569.0 hours, 2026-11-12 16:57:15 → 2026-12-06 09:59:31 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+25.16 |
+| Rewards earned | $+25.23 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+19.27** (+9.6%) |
-| At this rate, per day | $+0.81 |
+| **Net result** | **$+19.34** (+9.7%) |
+| At this rate, per day | $+0.82 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -31,9 +31,9 @@
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.416 | 0 | 2.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.411 | 0 | 2.5% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.410 | 0 | 3.1% |
+| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.405 | 0 | 2.9% |
 | Netanyahu out by December 13, 2026? | $0.395 | 0 | 1.2% |
 | GTA VI Online released by March 31, 2027? | $0.384 | 0 | 0.8% |
-| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.368 | 0 | 3.6% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.368 | 0 | 1.2% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
@@ -46,10 +46,10 @@
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.242 | 0 | 4.4% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.224 | 0 | 2.8% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.204 | 0 | 4.0% |
+| Will Elon Musk post 1400+ tweets in December 2026? | $0.196 | 0 | 2.2% |
 | JD Vance Republican nomination odds leader on March 31? | $0.188 | 0 | 2.9% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.181 | 2 | 3.9% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
-| Will Elon Musk post 1400+ tweets in December 2026? | $0.162 | 0 | 2.2% |
 | Next Claude Opus (5.6+) released by November 30, 2026? | $0.160 | 0 | 2.6% |
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.150 | 0 | 6.0% |
