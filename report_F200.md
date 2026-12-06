@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-569.0 hours, 2026-11-12 16:57:15 → 2026-12-06 09:59:31 UTC, budget $200
+569.5 hours, 2026-11-12 16:57:15 → 2026-12-06 10:29:36 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+25.23 |
+| Rewards earned | $+25.30 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+19.34** (+9.7%) |
+| **Net result** | **$+19.41** (+9.7%) |
 | At this rate, per day | $+0.82 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -27,11 +27,11 @@
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.618 | 0 | 0.8% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.553 | 0 | 7.1% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
+| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.445 | 0 | 2.6% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.433 | 0 | 1.4% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.416 | 0 | 2.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.411 | 0 | 2.5% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.410 | 0 | 3.1% |
-| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.405 | 0 | 2.9% |
 | Netanyahu out by December 13, 2026? | $0.395 | 0 | 1.2% |
 | GTA VI Online released by March 31, 2027? | $0.384 | 0 | 0.8% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.368 | 0 | 1.2% |
@@ -45,8 +45,8 @@
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.242 | 0 | 4.4% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.224 | 0 | 2.8% |
+| Will Elon Musk post 1400+ tweets in December 2026? | $0.220 | 0 | 2.2% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.204 | 0 | 4.0% |
-| Will Elon Musk post 1400+ tweets in December 2026? | $0.196 | 0 | 2.2% |
 | JD Vance Republican nomination odds leader on March 31? | $0.188 | 0 | 2.9% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.181 | 2 | 3.9% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
@@ -81,7 +81,7 @@
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
-| US x Iran effective ceasefire continues through January 31, 2027? | $0.057 | 0 | 4.6% |
+| US x Iran effective ceasefire continues through January 31, 2027? | $0.058 | 0 | 4.6% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.055 | 0 | 3.6% |
@@ -110,7 +110,7 @@
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 
-106 times it pulled its orders for safety (fast move or other makers leaving).
+107 times it pulled its orders for safety (fast move or other makers leaving).
 
 24 paper fills (price moved through our order).
 
