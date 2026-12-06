@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-580.5 hours, 2026-11-12 16:57:15 → 2026-12-06 21:28:46 UTC, budget $100
+581.0 hours, 2026-11-12 16:57:15 → 2026-12-06 21:59:28 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+15.69 |
+| Rewards earned | $+15.71 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.04 |
-| **Net result** | **$+10.65** (+10.6%) |
+| **Net result** | **$+10.67** (+10.7%) |
 | At this rate, per day | $+0.44 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -90,6 +90,7 @@
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.027 | 0 | 1.9% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.023 | 0 | 1.6% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.020 | 0 | 1.0% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |

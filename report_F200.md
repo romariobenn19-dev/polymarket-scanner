@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-580.5 hours, 2026-11-12 16:57:15 → 2026-12-06 21:28:40 UTC, budget $200
+581.0 hours, 2026-11-12 16:57:15 → 2026-12-06 21:59:31 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+25.58 |
+| Rewards earned | $+25.62 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+19.68** (+9.8%) |
+| **Net result** | **$+19.73** (+9.9%) |
 | At this rate, per day | $+0.81 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -104,7 +104,9 @@
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
+| Taylor Swift pregnant before 2028? | $0.025 | 0 | 2.3% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.020 | 0 | 1.0% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.2% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |

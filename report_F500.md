@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-299.6 hours, 2026-11-24 09:52:24 → 2026-12-06 21:28:49 UTC, budget $500
+300.1 hours, 2026-11-24 09:52:24 → 2026-12-06 21:59:31 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+30.39 |
+| Rewards earned | $+30.52 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-14.62 |
-| **Net result** | **$+15.76** (+3.2%) |
-| At this rate, per day | $+1.26 |
+| **Net result** | **$+15.90** (+3.2%) |
+| At this rate, per day | $+1.27 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -38,25 +38,25 @@
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
+| Will Predict.fun launch a token by December 31, 2026? | $0.342 | 0 | 3.8% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.329 | 0 | 3.8% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.313 | 0 | 0.8% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
-| Will Predict.fun launch a token by December 31, 2026? | $0.281 | 0 | 3.6% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.280 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.278 | 0 | 4.9% |
-| Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.261 | 0 | 0.6% |
+| Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.240 | 2 | 1.9% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.239 | 0 | 4.3% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.214 | 0 | 2.8% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.206 | 0 | 1.7% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.203 | 0 | 4.0% |
+| Will the Ornn H200 Index be at least $6.50 on December 31, 2026? | $0.203 | 0 | 4.7% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
-| Will the Ornn H200 Index be at least $6.50 on December 31, 2026? | $0.201 | 0 | 4.7% |
 | Will China blockade Taiwan by December 31, 2027? | $0.199 | 0 | 5.7% |
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.199 | 2 | 7.4% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.186 | 0 | 1.9% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.180 | 0 | 1.1% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.161 | 2 | 3.7% |
@@ -108,6 +108,8 @@
 | Will Avengers: Doomsday be the top grossing movie of 2026? | $0.029 | 0 | 0.6% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
+| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.025 | 0 | 1.3% |
+| Taylor Swift pregnant before 2028? | $0.025 | 0 | 2.3% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
