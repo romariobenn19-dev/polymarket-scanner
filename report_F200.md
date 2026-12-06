@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-568.0 hours, 2026-11-12 16:57:15 → 2026-12-06 08:58:55 UTC, budget $200
+568.5 hours, 2026-11-12 16:57:15 → 2026-12-06 09:29:12 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+25.13 |
+| Rewards earned | $+25.16 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+19.24** (+9.6%) |
+| **Net result** | **$+19.27** (+9.6%) |
 | At this rate, per day | $+0.81 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -20,7 +20,7 @@
 | Iran leadership change by June 30, 2027? | $1.532 | 2 | 3.7% |
 | Next Israeli government formed by December 31, 2026? | $0.985 | 2 | 5.8% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.910 | 2 | 3.8% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.752 | 0 | 1.8% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.782 | 0 | 1.8% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.724 | 0 | 1.1% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
