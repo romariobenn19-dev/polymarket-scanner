@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-581.5 hours, 2026-11-12 16:57:15 → 2026-12-06 22:29:50 UTC, budget $100
+582.0 hours, 2026-11-12 16:57:15 → 2026-12-06 23:00:05 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+15.73 |
+| Rewards earned | $+15.75 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.04 |
-| **Net result** | **$+10.69** (+10.7%) |
+| **Net result** | **$+10.71** (+10.7%) |
 | At this rate, per day | $+0.44 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -57,6 +57,7 @@
 | Next Claude Opus (5.6+) released by December 31, 2026? | $0.066 | 0 | 3.5% |
 | Will Riyadh airport be closed by December 15, 2026? | $0.065 | 0 | 15.7% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.063 | 0 | 1.0% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.059 | 0 | 0.7% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.056 | 0 | 3.7% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
@@ -69,7 +70,6 @@
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.044 | 0 | 0.3% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.043 | 0 | 0.4% |
 | Netanyahu out by June 30, 2027? | $0.043 | 0 | 6.1% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.041 | 0 | 1.0% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will Alibaba have the best Chinese AI model at the end of November 202 | $0.041 | 0 | 9.8% |
 | Will Morgan Wallen be the Billboard #1 top artist in 2026? | $0.041 | 0 | 2.1% |

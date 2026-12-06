@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-581.5 hours, 2026-11-12 16:57:15 → 2026-12-06 22:29:41 UTC, budget $200
+582.0 hours, 2026-11-12 16:57:15 → 2026-12-06 23:00:00 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+25.67 |
+| Rewards earned | $+25.78 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+19.78** (+9.9%) |
+| **Net result** | **$+19.89** (+9.9%) |
 | At this rate, per day | $+0.82 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -63,6 +63,7 @@
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.113 | 0 | 0.4% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.102 | 0 | 4.1% |
+| Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.098 | 0 | 3.6% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
 | GTA VI Online released by June 30, 2027? | $0.097 | 0 | 0.5% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
@@ -82,6 +83,7 @@
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.068 | 0 | 5.8% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.063 | 0 | 1.0% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
@@ -94,7 +96,6 @@
 | Taylor Swift pregnant before 2028? | $0.047 | 0 | 2.3% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.046 | 0 | 1.4% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.043 | 0 | 2.5% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.042 | 0 | 1.0% |
 | Will the Xi and Takaichi handshake last 6–10 seconds during the summit | $0.041 | 0 | 1.8% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
@@ -112,7 +113,6 @@
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
-| Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.003 | 0 | 5.4% |
 
 109 times it pulled its orders for safety (fast move or other makers leaving).
 
