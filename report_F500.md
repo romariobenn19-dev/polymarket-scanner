@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-301.1 hours, 2026-11-24 09:52:24 → 2026-12-06 23:00:02 UTC, budget $500
+301.6 hours, 2026-11-24 09:52:24 → 2026-12-06 23:30:14 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+30.72 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-14.62 |
-| **Net result** | **$+16.09** (+3.2%) |
-| At this rate, per day | $+1.28 |
-| Still holding (at midpoint) | $0.00 |
+| Rewards earned | $+30.76 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-17.42 |
+| **Net result** | **$+13.34** (+2.7%) |
+| At this rate, per day | $+1.06 |
+| Still holding (at midpoint) | $14.00 |
 
 ## Markets quoted
 
@@ -27,7 +27,7 @@
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.823 | 2 | 2.1% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.768 | 0 | 3.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.678 | 0 | 5.4% |
-| JD Vance Republican nomination odds leader on March 31? | $0.588 | 0 | 1.9% |
+| JD Vance Republican nomination odds leader on March 31? | $0.615 | 0 | 1.9% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.572 | 0 | 2.0% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
@@ -41,13 +41,13 @@
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.329 | 0 | 3.8% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.313 | 0 | 0.8% |
+| Howard Lutnick out as Secretary of Commerce by December 31? | $0.291 | 0 | 0.6% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
-| Howard Lutnick out as Secretary of Commerce by December 31? | $0.283 | 0 | 0.6% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.280 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.278 | 0 | 4.9% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.249 | 0 | 1.6% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.260 | 1 | 1.5% |
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.240 | 2 | 1.9% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.239 | 0 | 4.3% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.214 | 0 | 2.8% |
@@ -98,8 +98,8 @@
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | $0.051 | 0 | 0.6% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.050 | 0 | 0.5% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.048 | 0 | 1.2% |
+| Taylor Swift pregnant before 2028? | $0.048 | 0 | 2.2% |
 | Anthropic announces it has achieved AGI before 2028? | $0.048 | 0 | 2.3% |
-| Taylor Swift pregnant before 2028? | $0.047 | 0 | 2.2% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.047 | 0 | 1.4% |
 | Israel x Iran ceasefire continues through December 18? | $0.042 | 0 | 1.2% |
 | Russia x Ukraine ceasefire agreement by February 28, 2027? | $0.039 | 0 | 0.8% |
@@ -116,9 +116,10 @@
 | Russia x Ukraine energy ceasefire agreement by June 30, 2027? | $0.015 | 0 | 1.4% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
+| Will the RSA-1024 challenge number be factored by March 31, 2027? | $0.002 | 0 | 4.0% |
 
-122 times it pulled its orders for safety (fast move or other makers leaving).
+123 times it pulled its orders for safety (fast move or other makers leaving).
 
-30 paper fills (price moved through our order).
+31 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._

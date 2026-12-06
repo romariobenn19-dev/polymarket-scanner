@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-582.0 hours, 2026-11-12 16:57:15 → 2026-12-06 23:00:05 UTC, budget $100
+582.6 hours, 2026-11-12 16:57:15 → 2026-12-06 23:30:17 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+15.75 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-5.04 |
-| **Net result** | **$+10.71** (+10.7%) |
-| At this rate, per day | $+0.44 |
-| Still holding (at midpoint) | $0.00 |
+| Rewards earned | $+15.76 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-7.84 |
+| **Net result** | **$+7.92** (+7.9%) |
+| At this rate, per day | $+0.33 |
+| Still holding (at midpoint) | $14.00 |
 
 ## Markets quoted
 
@@ -51,13 +51,13 @@
 | JD Vance Republican nomination odds leader on March 31? | $0.075 | 0 | 3.3% |
 | AI lab announces Riemann Hypothesis solution next? | $0.074 | 2 | 1.7% |
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.074 | 1 | 0.9% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.070 | 0 | 3.6% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
 | Next Claude Opus (5.6+) released by December 31, 2026? | $0.066 | 0 | 3.5% |
 | Will Riyadh airport be closed by December 15, 2026? | $0.065 | 0 | 15.7% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.063 | 0 | 1.0% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.059 | 0 | 0.7% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.056 | 0 | 3.7% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
@@ -97,8 +97,8 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
 
-99 times it pulled its orders for safety (fast move or other makers leaving).
+100 times it pulled its orders for safety (fast move or other makers leaving).
 
-18 paper fills (price moved through our order).
+19 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._

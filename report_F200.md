@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-582.0 hours, 2026-11-12 16:57:15 → 2026-12-06 23:00:00 UTC, budget $200
+582.5 hours, 2026-11-12 16:57:15 → 2026-12-06 23:30:13 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+25.78 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+19.89** (+9.9%) |
-| At this rate, per day | $+0.82 |
-| Still holding (at midpoint) | $0.00 |
+| Rewards earned | $+25.85 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-8.69 |
+| **Net result** | **$+17.16** (+8.6%) |
+| At this rate, per day | $+0.71 |
+| Still holding (at midpoint) | $14.00 |
 
 ## Markets quoted
 
@@ -51,6 +51,7 @@
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.181 | 2 | 3.9% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Next Claude Opus (5.6+) released by November 30, 2026? | $0.160 | 0 | 2.6% |
+| Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.153 | 0 | 2.9% |
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.150 | 0 | 6.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
@@ -63,7 +64,6 @@
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.113 | 0 | 0.4% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.102 | 0 | 4.1% |
-| Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.098 | 0 | 3.6% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
 | GTA VI Online released by June 30, 2027? | $0.097 | 0 | 0.5% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
@@ -75,6 +75,7 @@
 | Will it be confirmed that a software or configuration error caused the | $0.076 | 0 | 2.9% |
 | Israel x Iran ceasefire continues through December 31? | $0.075 | 0 | 1.6% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.074 | 0 | 1.2% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.074 | 1 | 0.9% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.074 | 2 | 6.1% |
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
 | Next Claude Opus (5.6+) released by December 31, 2026? | $0.072 | 0 | 3.8% |
@@ -83,7 +84,6 @@
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.068 | 0 | 5.8% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.063 | 0 | 1.0% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
@@ -93,7 +93,7 @@
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.050 | 0 | 3.4% |
 | Russia x Ukraine ceasefire agreement by December 31, 2027? | $0.050 | 0 | 3.7% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
-| Taylor Swift pregnant before 2028? | $0.047 | 0 | 2.3% |
+| Taylor Swift pregnant before 2028? | $0.048 | 0 | 2.2% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.046 | 0 | 1.4% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.043 | 0 | 2.5% |
 | Will the Xi and Takaichi handshake last 6–10 seconds during the summit | $0.041 | 0 | 1.8% |
@@ -114,8 +114,8 @@
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 
-109 times it pulled its orders for safety (fast move or other makers leaving).
+110 times it pulled its orders for safety (fast move or other makers leaving).
 
-24 paper fills (price moved through our order).
+25 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._
