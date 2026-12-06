@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-559.0 hours, 2026-11-12 16:57:15 → 2026-12-05 23:59:37 UTC, budget $100
+559.5 hours, 2026-11-12 16:57:15 → 2026-12-06 00:29:41 UTC, budget $100
 
 | | |
 |---|---|
 | Rewards earned | $+15.55 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-4.49 |
-| **Net result** | **$+11.06** (+11.1%) |
-| At this rate, per day | $+0.47 |
-| Still holding (at midpoint) | $11.30 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-5.04 |
+| **Net result** | **$+10.51** (+10.5%) |
+| At this rate, per day | $+0.45 |
+| Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
 
@@ -32,7 +32,7 @@
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.241 | 0 | 1.0% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
-| Next Astra Model (6.3+) released by December 31, 2026? | $0.200 | 1 | 7.7% |
+| Next Astra Model (6.3+) released by December 31, 2026? | $0.200 | 2 | 7.7% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
@@ -93,8 +93,8 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
 
-97 times it pulled its orders for safety (fast move or other makers leaving).
+98 times it pulled its orders for safety (fast move or other makers leaving).
 
-17 paper fills (price moved through our order).
+18 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._

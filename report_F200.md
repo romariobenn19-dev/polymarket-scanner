@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-559.0 hours, 2026-11-12 16:57:15 → 2026-12-05 23:59:21 UTC, budget $200
+559.5 hours, 2026-11-12 16:57:15 → 2026-12-06 00:29:49 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+24.66 |
+| Rewards earned | $+24.73 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+18.77** (+9.4%) |
+| **Net result** | **$+18.84** (+9.4%) |
 | At this rate, per day | $+0.81 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -22,7 +22,7 @@
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.910 | 2 | 3.8% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $0.655 | 0 | 1.1% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $0.656 | 0 | 1.1% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.646 | 0 | 1.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.618 | 0 | 0.8% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.553 | 0 | 7.1% |
@@ -49,6 +49,7 @@
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.181 | 2 | 3.9% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.162 | 0 | 2.2% |
+| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.162 | 0 | 2.7% |
 | Next Claude Opus (5.6+) released by November 30, 2026? | $0.160 | 0 | 2.6% |
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.150 | 0 | 6.0% |
@@ -62,7 +63,6 @@
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
 | GTA VI Online released by June 30, 2027? | $0.097 | 0 | 0.5% |
-| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.095 | 0 | 3.1% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.088 | 0 | 1.5% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.087 | 0 | 2.0% |

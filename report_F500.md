@@ -1,23 +1,23 @@
 # Rewards bot: paper results
 
-278.1 hours, 2026-11-24 09:52:24 → 2026-12-05 23:59:22 UTC, budget $500
+278.6 hours, 2026-11-24 09:52:24 → 2026-12-06 00:29:47 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+28.54 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-4.87 |
-| **Net result** | **$+23.67** (+4.7%) |
-| At this rate, per day | $+2.04 |
-| Still holding (at midpoint) | $11.30 |
+| Rewards earned | $+28.66 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-5.42 |
+| **Net result** | **$+23.24** (+4.6%) |
+| At this rate, per day | $+2.00 |
+| Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
 
 | Market | Rewards | Fills | Share of rewards (avg) |
 |---|---|---|---|
-| Will the Iranian regime fall before 2028? | $2.896 | 2 | 3.4% |
+| Will the Iranian regime fall before 2028? | $2.908 | 2 | 3.4% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $1.286 | 0 | 0.8% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $1.287 | 0 | 0.8% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $1.018 | 0 | 0.6% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.968 | 2 | 3.2% |
@@ -25,7 +25,7 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.894 | 0 | 1.7% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.768 | 0 | 3.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
-| Marco Rubio Republican nomination odds runner-up on December 31? | $0.635 | 0 | 2.5% |
+| Marco Rubio Republican nomination odds runner-up on December 31? | $0.636 | 0 | 2.5% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.614 | 0 | 6.1% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | JD Vance Republican nomination odds leader on March 31? | $0.550 | 0 | 1.9% |
@@ -51,15 +51,16 @@
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.203 | 0 | 4.0% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
 | Will China blockade Taiwan by December 31, 2027? | $0.199 | 0 | 5.7% |
-| Next Astra Model (6.3+) released by December 31, 2026? | $0.199 | 1 | 7.4% |
+| Next Astra Model (6.3+) released by December 31, 2026? | $0.199 | 2 | 7.4% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.180 | 0 | 1.1% |
+| Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.175 | 0 | 1.7% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
+| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.163 | 0 | 2.7% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.161 | 2 | 3.7% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.6% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
-| Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.135 | 0 | 1.7% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.124 | 0 | 1.6% |
@@ -72,7 +73,6 @@
 | Will Applied Digital default before 2028? | $0.106 | 0 | 1.3% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | Next Grok Model (4.8+) released by December 22, 2026? | $0.098 | 0 | 4.7% |
-| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.095 | 0 | 3.2% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.078 | 0 | 3.3% |
 | Will Donald Trump post 40-59 Truth Social posts from December 4 to Dec | $0.076 | 0 | 13.7% |
@@ -109,8 +109,8 @@
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
 
-114 times it pulled its orders for safety (fast move or other makers leaving).
+115 times it pulled its orders for safety (fast move or other makers leaving).
 
-27 paper fills (price moved through our order).
+28 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._
