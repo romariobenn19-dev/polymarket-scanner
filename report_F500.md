@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-279.1 hours, 2026-11-24 09:52:24 → 2026-12-06 01:00:04 UTC, budget $500
+279.6 hours, 2026-11-24 09:52:24 → 2026-12-06 01:30:23 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+28.83 |
+| Rewards earned | $+29.00 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.42 |
-| **Net result** | **$+23.41** (+4.7%) |
-| At this rate, per day | $+2.01 |
+| **Net result** | **$+23.59** (+4.7%) |
+| At this rate, per day | $+2.02 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -17,7 +17,7 @@
 | Will the Iranian regime fall before 2028? | $2.908 | 2 | 3.4% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $1.321 | 0 | 0.8% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $1.355 | 0 | 0.8% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $1.018 | 0 | 0.6% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.968 | 2 | 3.2% |
@@ -25,16 +25,17 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.894 | 0 | 1.7% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.768 | 0 | 3.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
-| Marco Rubio Republican nomination odds runner-up on December 31? | $0.670 | 0 | 2.5% |
+| Marco Rubio Republican nomination odds runner-up on December 31? | $0.698 | 0 | 2.5% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.614 | 0 | 6.1% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | JD Vance Republican nomination odds leader on March 31? | $0.550 | 0 | 1.9% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.502 | 0 | 0.7% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.504 | 0 | 0.7% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.426 | 0 | 0.5% |
 | Netanyahu out by December 13, 2026? | $0.425 | 0 | 1.2% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.425 | 0 | 1.4% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
+| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.372 | 0 | 3.6% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.313 | 0 | 0.8% |
@@ -44,7 +45,6 @@
 | Will Predict.fun launch a token by December 31, 2026? | $0.281 | 0 | 3.6% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.280 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.278 | 0 | 4.9% |
-| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.263 | 0 | 3.4% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.239 | 0 | 4.3% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.224 | 0 | 0.7% |
@@ -55,7 +55,7 @@
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.199 | 2 | 7.4% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.180 | 0 | 1.1% |
-| Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.175 | 0 | 1.7% |
+| Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.178 | 0 | 1.7% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.161 | 2 | 3.7% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
@@ -108,6 +108,7 @@
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
+| Will Kuwait join the Abraham Accords before 2028? | $0.002 | 0 | 3.3% |
 
 116 times it pulled its orders for safety (fast move or other makers leaving).
 

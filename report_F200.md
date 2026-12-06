@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-560.0 hours, 2026-11-12 16:57:15 → 2026-12-06 00:59:57 UTC, budget $200
+560.5 hours, 2026-11-12 16:57:15 → 2026-12-06 01:30:10 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+24.86 |
+| Rewards earned | $+25.01 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+18.97** (+9.5%) |
-| At this rate, per day | $+0.81 |
+| **Net result** | **$+19.11** (+9.6%) |
+| At this rate, per day | $+0.82 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -20,9 +20,9 @@
 | Iran leadership change by June 30, 2027? | $1.532 | 2 | 3.7% |
 | Next Israeli government formed by December 31, 2026? | $0.985 | 2 | 5.8% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.910 | 2 | 3.8% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $0.724 | 0 | 1.1% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $0.690 | 0 | 1.1% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.646 | 0 | 1.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.618 | 0 | 0.8% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.553 | 0 | 7.1% |
@@ -33,6 +33,7 @@
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.410 | 0 | 3.1% |
 | Netanyahu out by December 13, 2026? | $0.395 | 0 | 1.2% |
 | GTA VI Online released by March 31, 2027? | $0.384 | 0 | 0.8% |
+| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.368 | 0 | 3.6% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.368 | 0 | 1.2% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
@@ -41,7 +42,6 @@
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
-| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.257 | 0 | 3.3% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.242 | 0 | 4.4% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.224 | 0 | 2.8% |
@@ -108,6 +108,7 @@
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
+| Will Kuwait join the Abraham Accords before 2028? | $0.002 | 0 | 3.3% |
 
 106 times it pulled its orders for safety (fast move or other makers leaving).
 
