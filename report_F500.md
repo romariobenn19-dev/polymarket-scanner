@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-286.6 hours, 2026-11-24 09:52:24 → 2026-12-06 08:28:23 UTC, budget $500
+287.1 hours, 2026-11-24 09:52:24 → 2026-12-06 08:59:02 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+29.18 |
+| Rewards earned | $+29.25 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-14.62 |
-| **Net result** | **$+14.56** (+2.9%) |
+| **Net result** | **$+14.62** (+2.9%) |
 | At this rate, per day | $+1.22 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -23,10 +23,10 @@
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.968 | 2 | 3.2% |
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.894 | 0 | 1.7% |
+| Marco Rubio Republican nomination odds runner-up on December 31? | $0.783 | 0 | 2.5% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.768 | 0 | 3.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
-| Marco Rubio Republican nomination odds runner-up on December 31? | $0.754 | 0 | 2.5% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.614 | 0 | 6.1% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.647 | 0 | 5.7% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | JD Vance Republican nomination odds leader on March 31? | $0.550 | 0 | 1.9% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
