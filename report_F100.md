@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-569.5 hours, 2026-11-12 16:57:15 → 2026-12-06 10:29:43 UTC, budget $100
+570.0 hours, 2026-11-12 16:57:15 → 2026-12-06 10:59:52 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+15.58 |
+| Rewards earned | $+15.60 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.04 |
-| **Net result** | **$+10.54** (+10.5%) |
+| **Net result** | **$+10.56** (+10.6%) |
 | At this rate, per day | $+0.44 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -85,6 +85,7 @@
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will Fernando Mendoza win the 2026 NFL Offensive Rookie of the Year aw | $0.028 | 0 | 4.7% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.028 | 0 | 1.4% |
+| US x Iran effective ceasefire continues through January 31, 2027? | $0.027 | 0 | 4.2% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.027 | 0 | 1.9% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.023 | 0 | 1.6% |
@@ -93,7 +94,6 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
-| US x Iran effective ceasefire continues through January 31, 2027? | $0.001 | 0 | 4.4% |
 
 98 times it pulled its orders for safety (fast move or other makers leaving).
 

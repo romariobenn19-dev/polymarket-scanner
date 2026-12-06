@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-569.5 hours, 2026-11-12 16:57:15 → 2026-12-06 10:29:36 UTC, budget $200
+570.0 hours, 2026-11-12 16:57:15 → 2026-12-06 10:59:51 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+25.30 |
+| Rewards earned | $+25.35 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+19.41** (+9.7%) |
+| **Net result** | **$+19.46** (+9.7%) |
 | At this rate, per day | $+0.82 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -26,8 +26,8 @@
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.618 | 0 | 0.8% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.553 | 0 | 7.1% |
+| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.469 | 0 | 2.4% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
-| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.445 | 0 | 2.6% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.433 | 0 | 1.4% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.416 | 0 | 2.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.411 | 0 | 2.5% |
@@ -67,6 +67,7 @@
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.088 | 0 | 1.5% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.087 | 0 | 2.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
+| US x Iran effective ceasefire continues through January 31, 2027? | $0.084 | 0 | 4.5% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.084 | 0 | 1.9% |
 | Tesla and SpaceX merger officially announced by December 31? | $0.081 | 0 | 1.3% |
 | Will it be confirmed that a software or configuration error caused the | $0.076 | 0 | 2.9% |
@@ -81,7 +82,6 @@
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
-| US x Iran effective ceasefire continues through January 31, 2027? | $0.058 | 0 | 4.6% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.055 | 0 | 3.6% |
@@ -110,7 +110,7 @@
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 
-107 times it pulled its orders for safety (fast move or other makers leaving).
+108 times it pulled its orders for safety (fast move or other makers leaving).
 
 24 paper fills (price moved through our order).
 
