@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-300.1 hours, 2026-11-24 09:52:24 → 2026-12-06 21:59:31 UTC, budget $500
+300.6 hours, 2026-11-24 09:52:24 → 2026-12-06 22:29:41 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+30.52 |
+| Rewards earned | $+30.63 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-14.62 |
-| **Net result** | **$+15.90** (+3.2%) |
-| At this rate, per day | $+1.27 |
+| **Net result** | **$+16.01** (+3.2%) |
+| At this rate, per day | $+1.28 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -29,16 +29,16 @@
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.678 | 0 | 5.4% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.572 | 0 | 2.0% |
-| JD Vance Republican nomination odds leader on March 31? | $0.550 | 0 | 1.9% |
+| JD Vance Republican nomination odds leader on March 31? | $0.551 | 0 | 1.9% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.529 | 0 | 0.7% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.426 | 0 | 0.5% |
 | Netanyahu out by December 13, 2026? | $0.425 | 0 | 1.2% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.425 | 0 | 1.4% |
+| Will Predict.fun launch a token by December 31, 2026? | $0.391 | 0 | 3.8% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
-| Will Predict.fun launch a token by December 31, 2026? | $0.342 | 0 | 3.8% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.329 | 0 | 3.8% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.313 | 0 | 0.8% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
@@ -49,8 +49,8 @@
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.240 | 2 | 1.9% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.239 | 0 | 4.3% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.227 | 0 | 1.6% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.214 | 0 | 2.8% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.206 | 0 | 1.7% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.203 | 0 | 4.0% |
 | Will the Ornn H200 Index be at least $6.50 on December 31, 2026? | $0.203 | 0 | 4.7% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
@@ -97,7 +97,9 @@
 | Will Magdalena Andersson be the next Prime Minister of Sweden? | $0.051 | 0 | 1.2% |
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | $0.051 | 0 | 0.6% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.050 | 0 | 0.5% |
+| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.048 | 0 | 1.2% |
 | Anthropic announces it has achieved AGI before 2028? | $0.048 | 0 | 2.3% |
+| Taylor Swift pregnant before 2028? | $0.047 | 0 | 2.2% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.047 | 0 | 1.4% |
 | Israel x Iran ceasefire continues through December 18? | $0.042 | 0 | 1.2% |
 | Russia x Ukraine ceasefire agreement by February 28, 2027? | $0.039 | 0 | 0.8% |
@@ -108,8 +110,6 @@
 | Will Avengers: Doomsday be the top grossing movie of 2026? | $0.029 | 0 | 0.6% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
-| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.025 | 0 | 1.3% |
-| Taylor Swift pregnant before 2028? | $0.025 | 0 | 2.3% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |

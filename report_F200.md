@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-581.0 hours, 2026-11-12 16:57:15 → 2026-12-06 21:59:31 UTC, budget $200
+581.5 hours, 2026-11-12 16:57:15 → 2026-12-06 22:29:41 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+25.62 |
+| Rewards earned | $+25.67 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+19.73** (+9.9%) |
-| At this rate, per day | $+0.81 |
+| **Net result** | **$+19.78** (+9.9%) |
+| At this rate, per day | $+0.82 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -91,8 +91,10 @@
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.050 | 0 | 3.4% |
 | Russia x Ukraine ceasefire agreement by December 31, 2027? | $0.050 | 0 | 3.7% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
+| Taylor Swift pregnant before 2028? | $0.047 | 0 | 2.3% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.046 | 0 | 1.4% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.043 | 0 | 2.5% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.042 | 0 | 1.0% |
 | Will the Xi and Takaichi handshake last 6–10 seconds during the summit | $0.041 | 0 | 1.8% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
@@ -104,14 +106,13 @@
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
-| Taylor Swift pregnant before 2028? | $0.025 | 0 | 2.3% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.020 | 0 | 1.0% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.2% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
+| Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.003 | 0 | 5.4% |
 
 109 times it pulled its orders for safety (fast move or other makers leaving).
 

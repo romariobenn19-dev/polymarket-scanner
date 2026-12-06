@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-581.0 hours, 2026-11-12 16:57:15 → 2026-12-06 21:59:28 UTC, budget $100
+581.5 hours, 2026-11-12 16:57:15 → 2026-12-06 22:29:50 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+15.71 |
+| Rewards earned | $+15.73 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.04 |
-| **Net result** | **$+10.67** (+10.7%) |
+| **Net result** | **$+10.69** (+10.7%) |
 | At this rate, per day | $+0.44 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -69,6 +69,7 @@
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.044 | 0 | 0.3% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.043 | 0 | 0.4% |
 | Netanyahu out by June 30, 2027? | $0.043 | 0 | 6.1% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.041 | 0 | 1.0% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will Alibaba have the best Chinese AI model at the end of November 202 | $0.041 | 0 | 9.8% |
 | Will Morgan Wallen be the Billboard #1 top artist in 2026? | $0.041 | 0 | 2.1% |
@@ -90,7 +91,6 @@
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.027 | 0 | 1.9% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.023 | 0 | 1.6% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.020 | 0 | 1.0% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
