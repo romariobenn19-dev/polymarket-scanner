@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-290.6 hours, 2026-11-24 09:52:24 → 2026-12-06 12:30:40 UTC, budget $500
+291.1 hours, 2026-11-24 09:52:24 → 2026-12-06 12:58:27 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+29.96 |
+| Rewards earned | $+29.98 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-14.62 |
-| **Net result** | **$+15.34** (+3.1%) |
+| **Net result** | **$+15.36** (+3.1%) |
 | At this rate, per day | $+1.27 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -38,8 +38,8 @@
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
+| US announces end of Iranian blockade by February 28, 2027? | $0.329 | 0 | 3.8% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.313 | 0 | 0.8% |
-| US announces end of Iranian blockade by February 28, 2027? | $0.306 | 0 | 3.9% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.281 | 0 | 3.6% |
