@@ -1,10 +1,10 @@
 # Rewards bot: paper results
 
-580.0 hours, 2026-11-12 16:57:15 → 2026-12-06 20:58:52 UTC, budget $200
+580.5 hours, 2026-11-12 16:57:15 → 2026-12-06 21:28:40 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+25.57 |
+| Rewards earned | $+25.58 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
 | **Net result** | **$+19.68** (+9.8%) |
 | At this rate, per day | $+0.81 |
@@ -60,7 +60,7 @@
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.125 | 0 | 1.6% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.120 | 0 | 0.7% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
-| Howard Lutnick out as Secretary of Commerce by December 31? | $0.107 | 0 | 0.4% |
+| Howard Lutnick out as Secretary of Commerce by December 31? | $0.113 | 0 | 0.4% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.102 | 0 | 4.1% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
