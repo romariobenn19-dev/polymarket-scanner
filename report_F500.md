@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-286.1 hours, 2026-11-24 09:52:24 → 2026-12-06 07:58:30 UTC, budget $500
+286.6 hours, 2026-11-24 09:52:24 → 2026-12-06 08:28:23 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+29.15 |
+| Rewards earned | $+29.18 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-14.62 |
-| **Net result** | **$+14.53** (+2.9%) |
+| **Net result** | **$+14.56** (+2.9%) |
 | At this rate, per day | $+1.22 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -25,7 +25,7 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.894 | 0 | 1.7% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.768 | 0 | 3.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.766 | 2 | 2.1% |
-| Marco Rubio Republican nomination odds runner-up on December 31? | $0.726 | 0 | 2.5% |
+| Marco Rubio Republican nomination odds runner-up on December 31? | $0.754 | 0 | 2.5% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.614 | 0 | 6.1% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | JD Vance Republican nomination odds leader on March 31? | $0.550 | 0 | 1.9% |
@@ -107,8 +107,8 @@
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
+| Russia x Ukraine energy ceasefire agreement by June 30, 2027? | $0.015 | 0 | 1.4% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
-| Russia x Ukraine energy ceasefire agreement by June 30, 2027? | $0.010 | 0 | 2.0% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
 
 120 times it pulled its orders for safety (fast move or other makers leaving).
