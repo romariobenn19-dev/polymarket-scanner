@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-560.5 hours, 2026-11-12 16:57:15 → 2026-12-06 01:30:10 UTC, budget $200
+561.0 hours, 2026-11-12 16:57:15 → 2026-12-06 01:57:50 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+25.01 |
+| Rewards earned | $+25.03 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+19.11** (+9.6%) |
+| **Net result** | **$+19.13** (+9.6%) |
 | At this rate, per day | $+0.82 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -103,12 +103,12 @@
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
+| Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.2% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
-| Will Kuwait join the Abraham Accords before 2028? | $0.002 | 0 | 3.3% |
 
 106 times it pulled its orders for safety (fast move or other makers leaving).
 

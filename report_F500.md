@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-279.6 hours, 2026-11-24 09:52:24 → 2026-12-06 01:30:23 UTC, budget $500
+280.1 hours, 2026-11-24 09:52:24 → 2026-12-06 01:57:51 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+29.00 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-5.42 |
-| **Net result** | **$+23.59** (+4.7%) |
-| At this rate, per day | $+2.02 |
-| Still holding (at midpoint) | $0.00 |
+| Rewards earned | $+29.11 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-11.42 |
+| **Net result** | **$+17.69** (+3.5%) |
+| At this rate, per day | $+1.52 |
+| Still holding (at midpoint) | $30.00 |
 
 ## Markets quoted
 
@@ -30,7 +30,7 @@
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | JD Vance Republican nomination odds leader on March 31? | $0.550 | 0 | 1.9% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.504 | 0 | 0.7% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.529 | 0 | 0.7% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.426 | 0 | 0.5% |
 | Netanyahu out by December 13, 2026? | $0.425 | 0 | 1.2% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.425 | 0 | 1.4% |
@@ -46,6 +46,7 @@
 | Will the ECB make no change to the deposit facility rate at the March  | $0.280 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.278 | 0 | 4.9% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
+| Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.240 | 1 | 1.9% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.239 | 0 | 4.3% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.224 | 0 | 0.7% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.214 | 0 | 2.8% |
@@ -55,7 +56,6 @@
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.199 | 2 | 7.4% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.180 | 0 | 1.1% |
-| Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.178 | 0 | 1.7% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.161 | 2 | 3.7% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
@@ -105,13 +105,13 @@
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
+| Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
-| Will Kuwait join the Abraham Accords before 2028? | $0.002 | 0 | 3.3% |
 
-116 times it pulled its orders for safety (fast move or other makers leaving).
+118 times it pulled its orders for safety (fast move or other makers leaving).
 
-28 paper fills (price moved through our order).
+29 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._
