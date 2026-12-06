@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-289.1 hours, 2026-11-24 09:52:24 → 2026-12-06 10:59:49 UTC, budget $500
+289.6 hours, 2026-11-24 09:52:24 → 2026-12-06 11:30:10 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+29.64 |
+| Rewards earned | $+29.79 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-14.62 |
-| **Net result** | **$+15.02** (+3.0%) |
-| At this rate, per day | $+1.25 |
+| **Net result** | **$+15.17** (+3.0%) |
+| At this rate, per day | $+1.26 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -22,8 +22,8 @@
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $1.018 | 0 | 0.6% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.968 | 2 | 3.2% |
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.923 | 0 | 1.7% |
-| Marco Rubio Republican nomination odds runner-up on December 31? | $0.870 | 0 | 2.4% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.952 | 0 | 1.7% |
+| Marco Rubio Republican nomination odds runner-up on December 31? | $0.871 | 0 | 2.4% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.823 | 2 | 2.1% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.768 | 0 | 3.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.678 | 0 | 5.4% |
@@ -31,7 +31,7 @@
 | JD Vance Republican nomination odds leader on March 31? | $0.550 | 0 | 1.9% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.529 | 0 | 0.7% |
-| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.472 | 0 | 2.4% |
+| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.517 | 0 | 2.3% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.426 | 0 | 0.5% |
 | Netanyahu out by December 13, 2026? | $0.425 | 0 | 1.2% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.425 | 0 | 1.4% |
@@ -64,6 +64,7 @@
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.124 | 0 | 1.6% |
+| US x Iran effective ceasefire continues through January 31, 2027? | $0.122 | 0 | 3.4% |
 | Will Nebius default before 2028? | $0.122 | 0 | 1.2% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.120 | 0 | 1.6% |
 | Will Anthropic's valuation hit (HIGH) $1.6T by December 31? | $0.119 | 0 | 2.8% |
@@ -72,7 +73,6 @@
 | Will TIME's Person of the Year for 2026 be a woman? | $0.107 | 0 | 2.6% |
 | Will Applied Digital default before 2028? | $0.106 | 0 | 1.3% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
-| US x Iran effective ceasefire continues through January 31, 2027? | $0.105 | 0 | 3.4% |
 | Next Grok Model (4.8+) released by December 22, 2026? | $0.098 | 0 | 4.7% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | Will Donald Trump post 40-59 Truth Social posts from December 4 to Dec | $0.076 | 0 | 13.7% |
@@ -80,6 +80,7 @@
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.072 | 0 | 1.2% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
+| Will the next Claude Opus model (5.6+) debut at a score of at least 15 | $0.068 | 0 | 5.4% |
 | Israel x Iran ceasefire continues through December 31? | $0.061 | 0 | 0.9% |
 | Will USD be between 3.0M and 3.5M Iranian rials on December 31? | $0.059 | 0 | 4.9% |
 | Will Donald Trump post 60-79 Truth Social posts from December 4 to Dec | $0.059 | 0 | 5.5% |
@@ -91,6 +92,7 @@
 | Iran full airspace closure by February 28, 2027? | $0.055 | 0 | 1.1% |
 | Will Anna Kelly be the next White House Press Secretary? | $0.055 | 0 | 0.9% |
 | Will Annie Andrews be TIME Person of the Year 2026? | $0.053 | 0 | 1.0% |
+| Will a polynomial-time classical factoring algorithm be found by Decem | $0.052 | 0 | 0.6% |
 | Will Magdalena Andersson be the next Prime Minister of Sweden? | $0.051 | 0 | 1.2% |
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | $0.051 | 0 | 0.6% |
 | Anthropic announces it has achieved AGI before 2028? | $0.048 | 0 | 2.3% |
@@ -101,10 +103,8 @@
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 7.9% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
-| Will the next Claude Opus model (5.6+) debut at a score of at least 15 | $0.032 | 0 | 4.9% |
 | Will Avengers: Doomsday be the top grossing movie of 2026? | $0.029 | 0 | 0.6% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
-| Will a polynomial-time classical factoring algorithm be found by Decem | $0.027 | 0 | 0.6% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
