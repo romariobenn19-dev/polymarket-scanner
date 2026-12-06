@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-570.5 hours, 2026-11-12 16:57:15 → 2026-12-06 11:30:11 UTC, budget $200
+571.1 hours, 2026-11-12 16:57:15 → 2026-12-06 12:00:25 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+25.41 |
+| Rewards earned | $+25.48 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.89 |
-| **Net result** | **$+19.52** (+9.8%) |
+| **Net result** | **$+19.58** (+9.8%) |
 | At this rate, per day | $+0.82 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -26,7 +26,7 @@
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.618 | 0 | 0.8% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.553 | 0 | 7.1% |
-| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.514 | 0 | 2.3% |
+| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.542 | 0 | 2.1% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.433 | 0 | 1.4% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.416 | 0 | 2.6% |
@@ -96,6 +96,7 @@
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
+| Next Claude Opus (5.6+) released by December 31, 2026? | $0.036 | 0 | 3.9% |
 | AI labs announce 1 Millennium solution in 2026? | $0.035 | 0 | 0.5% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 8.0% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
@@ -109,9 +110,8 @@
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
-| Next Claude Opus (5.6+) released by December 31, 2026? | $0.002 | 0 | 4.1% |
 
-108 times it pulled its orders for safety (fast move or other makers leaving).
+109 times it pulled its orders for safety (fast move or other makers leaving).
 
 24 paper fills (price moved through our order).
 

@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-570.5 hours, 2026-11-12 16:57:15 → 2026-12-06 11:30:12 UTC, budget $100
+571.1 hours, 2026-11-12 16:57:15 → 2026-12-06 12:00:27 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+15.62 |
+| Rewards earned | $+15.66 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-5.04 |
-| **Net result** | **$+10.58** (+10.6%) |
+| **Net result** | **$+10.62** (+10.6%) |
 | At this rate, per day | $+0.45 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -75,6 +75,7 @@
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.038 | 0 | 1.3% |
 | Will Chovy win Worlds 2026 Finals MVP? | $0.038 | 0 | 5.5% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
+| Next Claude Opus (5.6+) released by December 31, 2026? | $0.036 | 0 | 3.9% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.036 | 0 | 1.6% |
 | Will Nate Sheppard be the 2026 D1 Rushing Yards Leader? | $0.035 | 0 | 5.9% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.034 | 0 | 8.1% |
@@ -94,9 +95,8 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
-| Next Claude Opus (5.6+) released by December 31, 2026? | $0.002 | 0 | 4.1% |
 
-98 times it pulled its orders for safety (fast move or other makers leaving).
+99 times it pulled its orders for safety (fast move or other makers leaving).
 
 18 paper fills (price moved through our order).
 

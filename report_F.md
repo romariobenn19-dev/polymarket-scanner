@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-572.3 hours, 2026-11-12 15:14:49 → 2026-12-06 11:30:18 UTC, budget $50
+572.8 hours, 2026-11-12 15:14:49 → 2026-12-06 12:00:33 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+2.88 |
+| Rewards earned | $+2.91 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+1.43** (+2.9%) |
+| **Net result** | **$+1.47** (+2.9%) |
 | At this rate, per day | $+0.06 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -41,6 +41,7 @@
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will Alibaba have the best Chinese AI model at the end of November 202 | $0.041 | 0 | 9.8% |
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
+| Next Claude Opus (5.6+) released by December 31, 2026? | $0.037 | 0 | 3.9% |
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
@@ -52,9 +53,8 @@
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
-| Next Claude Opus (5.6+) released by December 31, 2026? | $0.002 | 0 | 4.2% |
 
-34 times it pulled its orders for safety (fast move or other makers leaving).
+35 times it pulled its orders for safety (fast move or other makers leaving).
 
 4 paper fills (price moved through our order).
 
