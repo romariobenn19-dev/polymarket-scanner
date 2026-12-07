@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-593.1 hours, 2026-11-12 16:57:15 → 2026-12-07 10:04:23 UTC, budget $200
+593.6 hours, 2026-11-12 16:57:15 → 2026-12-07 10:34:36 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+26.21 |
+| Rewards earned | $+26.26 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.89 |
-| **Net result** | **$+16.32** (+8.2%) |
+| **Net result** | **$+16.37** (+8.2%) |
 | At this rate, per day | $+0.66 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -94,6 +94,7 @@
 | Will Hy4 debut at a score of at least 1440 by June 30, 2027? | $0.051 | 0 | 4.1% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.050 | 0 | 3.4% |
 | Russia x Ukraine ceasefire agreement by December 31, 2027? | $0.050 | 0 | 3.7% |
+| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.049 | 0 | 0.8% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.046 | 0 | 1.4% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.043 | 0 | 2.5% |
@@ -108,20 +109,19 @@
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
+| Will Luka Doncic lead the NBA in three-pointers made per game in 2026- | $0.028 | 0 | 6.7% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |
 | Will the RSA-1024 challenge number be factored by December 31, 2027? | $0.026 | 0 | 2.5% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
-| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.021 | 0 | 0.5% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.2% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
-| Will Luka Doncic lead the NBA in three-pointers made per game in 2026- | $0.001 | 0 | 8.0% |
 
-114 times it pulled its orders for safety (fast move or other makers leaving).
+115 times it pulled its orders for safety (fast move or other makers leaving).
 
 26 paper fills (price moved through our order).
 

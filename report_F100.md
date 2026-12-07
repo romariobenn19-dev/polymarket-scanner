@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-593.1 hours, 2026-11-12 16:57:15 → 2026-12-07 10:04:19 UTC, budget $100
+593.6 hours, 2026-11-12 16:57:15 → 2026-12-07 10:34:39 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+16.00 |
+| Rewards earned | $+16.03 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.04 |
-| **Net result** | **$+6.96** (+7.0%) |
+| **Net result** | **$+6.99** (+7.0%) |
 | At this rate, per day | $+0.28 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -90,6 +90,7 @@
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will Fernando Mendoza win the 2026 NFL Offensive Rookie of the Year aw | $0.028 | 0 | 4.7% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.028 | 0 | 1.4% |
+| Will Luka Doncic lead the NBA in three-pointers made per game in 2026- | $0.027 | 0 | 6.6% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.027 | 0 | 1.9% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
@@ -99,9 +100,8 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
-| Will Luka Doncic lead the NBA in three-pointers made per game in 2026- | $0.001 | 0 | 8.0% |
 
-102 times it pulled its orders for safety (fast move or other makers leaving).
+103 times it pulled its orders for safety (fast move or other makers leaving).
 
 20 paper fills (price moved through our order).
 
