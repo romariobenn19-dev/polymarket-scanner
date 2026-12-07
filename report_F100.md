@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-585.0 hours, 2026-11-12 16:57:15 → 2026-12-07 01:58:50 UTC, budget $100
+591.6 hours, 2026-11-12 16:57:15 → 2026-12-07 08:33:21 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+15.88 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-7.84 |
-| **Net result** | **$+8.04** (+8.0%) |
-| At this rate, per day | $+0.33 |
-| Still holding (at midpoint) | $14.00 |
+| Rewards earned | $+15.91 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-9.04 |
+| **Net result** | **$+6.87** (+6.9%) |
+| At this rate, per day | $+0.28 |
+| Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
 
@@ -35,7 +35,7 @@
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.200 | 2 | 7.7% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.175 | 1 | 1.0% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.175 | 2 | 1.0% |
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.142 | 0 | 4.5% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
@@ -88,6 +88,7 @@
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will Fernando Mendoza win the 2026 NFL Offensive Rookie of the Year aw | $0.028 | 0 | 4.7% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.028 | 0 | 1.4% |
+| US x Iran effective ceasefire continues through January 15, 2027? | $0.027 | 0 | 4.2% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.027 | 0 | 1.9% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.023 | 0 | 1.6% |
@@ -97,8 +98,8 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
 
-101 times it pulled its orders for safety (fast move or other makers leaving).
+102 times it pulled its orders for safety (fast move or other makers leaving).
 
-19 paper fills (price moved through our order).
+20 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._

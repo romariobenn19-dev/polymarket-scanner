@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-585.0 hours, 2026-11-12 16:57:15 → 2026-12-07 01:58:48 UTC, budget $200
+591.6 hours, 2026-11-12 16:57:15 → 2026-12-07 08:33:22 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+26.04 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-8.69 |
-| **Net result** | **$+17.35** (+8.7%) |
-| At this rate, per day | $+0.71 |
-| Still holding (at midpoint) | $14.00 |
+| Rewards earned | $+26.09 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-9.89 |
+| **Net result** | **$+16.20** (+8.1%) |
+| At this rate, per day | $+0.66 |
+| Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
 
@@ -49,7 +49,7 @@
 | JD Vance Republican nomination odds leader on March 31? | $0.209 | 0 | 2.6% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.204 | 0 | 4.0% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.181 | 2 | 3.9% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.176 | 1 | 1.0% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.176 | 2 | 1.0% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Next Claude Opus (5.6+) released by November 30, 2026? | $0.160 | 0 | 2.6% |
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.153 | 0 | 2.9% |
@@ -105,19 +105,21 @@
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
+| US x Iran effective ceasefire continues through January 15, 2027? | $0.027 | 0 | 4.2% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |
 | Will the RSA-1024 challenge number be factored by December 31, 2027? | $0.026 | 0 | 2.5% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.021 | 0 | 0.5% |
+| Will Javokhir Sindarov win on 2026-12-07 at FIDE World Chess Champions | $0.020 | 0 | 1.7% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.2% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 
-112 times it pulled its orders for safety (fast move or other makers leaving).
+114 times it pulled its orders for safety (fast move or other makers leaving).
 
-25 paper fills (price moved through our order).
+26 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._
