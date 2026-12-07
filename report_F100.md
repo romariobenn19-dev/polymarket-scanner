@@ -1,6 +1,6 @@
 # Rewards bot: paper results
 
-582.6 hours, 2026-11-12 16:57:15 → 2026-12-06 23:30:17 UTC, budget $100
+583.1 hours, 2026-11-12 16:57:15 → 2026-12-07 00:00:36 UTC, budget $100
 
 | | |
 |---|---|
@@ -48,10 +48,10 @@
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.082 | 0 | 3.7% |
 | Jack Lowden announced as next James Bond? | $0.077 | 0 | 2.6% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.077 | 1 | 0.8% |
 | JD Vance Republican nomination odds leader on March 31? | $0.075 | 0 | 3.3% |
 | AI lab announces Riemann Hypothesis solution next? | $0.074 | 2 | 1.7% |
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.074 | 1 | 0.9% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.070 | 0 | 3.6% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
@@ -97,7 +97,7 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
 
-100 times it pulled its orders for safety (fast move or other makers leaving).
+101 times it pulled its orders for safety (fast move or other makers leaving).
 
 19 paper fills (price moved through our order).
 

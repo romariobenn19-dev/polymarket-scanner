@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-301.6 hours, 2026-11-24 09:52:24 → 2026-12-06 23:30:14 UTC, budget $500
+302.1 hours, 2026-11-24 09:52:24 → 2026-12-07 00:00:29 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+30.76 |
+| Rewards earned | $+30.87 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-17.42 |
-| **Net result** | **$+13.34** (+2.7%) |
-| At this rate, per day | $+1.06 |
+| **Net result** | **$+13.45** (+2.7%) |
+| At this rate, per day | $+1.07 |
 | Still holding (at midpoint) | $14.00 |
 
 ## Markets quoted
@@ -27,7 +27,7 @@
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.823 | 2 | 2.1% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.768 | 0 | 3.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.678 | 0 | 5.4% |
-| JD Vance Republican nomination odds leader on March 31? | $0.615 | 0 | 1.9% |
+| JD Vance Republican nomination odds leader on March 31? | $0.642 | 0 | 1.9% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.572 | 0 | 2.0% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
@@ -46,8 +46,8 @@
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.280 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.278 | 0 | 4.9% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.263 | 1 | 1.3% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.260 | 1 | 1.5% |
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.240 | 2 | 1.9% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.239 | 0 | 4.3% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.214 | 0 | 2.8% |
@@ -79,6 +79,7 @@
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | Will Donald Trump post 40-59 Truth Social posts from December 4 to Dec | $0.076 | 0 | 13.7% |
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
+| Taylor Swift pregnant before 2028? | $0.073 | 0 | 2.3% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will the next Claude Opus model (5.6+) debut at a score of at least 15 | $0.068 | 0 | 5.4% |
@@ -97,8 +98,8 @@
 | Will Magdalena Andersson be the next Prime Minister of Sweden? | $0.051 | 0 | 1.2% |
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | $0.051 | 0 | 0.6% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.050 | 0 | 0.5% |
+| Will the RSA-1024 challenge number be factored by March 31, 2027? | $0.050 | 0 | 4.5% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.048 | 0 | 1.2% |
-| Taylor Swift pregnant before 2028? | $0.048 | 0 | 2.2% |
 | Anthropic announces it has achieved AGI before 2028? | $0.048 | 0 | 2.3% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.047 | 0 | 1.4% |
 | Israel x Iran ceasefire continues through December 18? | $0.042 | 0 | 1.2% |
@@ -116,9 +117,8 @@
 | Russia x Ukraine energy ceasefire agreement by June 30, 2027? | $0.015 | 0 | 1.4% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
-| Will the RSA-1024 challenge number be factored by March 31, 2027? | $0.002 | 0 | 4.0% |
 
-123 times it pulled its orders for safety (fast move or other makers leaving).
+124 times it pulled its orders for safety (fast move or other makers leaving).
 
 31 paper fills (price moved through our order).
 
