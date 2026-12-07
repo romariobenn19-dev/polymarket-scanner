@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-594.6 hours, 2026-11-12 16:57:15 → 2026-12-07 11:35:13 UTC, budget $100
+595.1 hours, 2026-11-12 16:57:15 → 2026-12-07 12:05:25 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+16.10 |
+| Rewards earned | $+16.11 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.04 |
-| **Net result** | **$+7.06** (+7.1%) |
+| **Net result** | **$+7.07** (+7.1%) |
 | At this rate, per day | $+0.29 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -85,6 +85,7 @@
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.034 | 0 | 8.1% |
 | Next Claude Opus (5.6+) released by December 14, 2026? | $0.033 | 0 | 3.1% |
 | Will the Central Bank of Chile make no change to the monetary policy r | $0.033 | 0 | 2.9% |
+| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.031 | 0 | 0.8% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.029 | 0 | 1.3% |
 | Will Rockstar release GTA VI on PC in January 2027 (ET)? | $0.029 | 0 | 5.5% |
@@ -93,7 +94,6 @@
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.028 | 0 | 1.4% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.027 | 0 | 1.9% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
-| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.026 | 0 | 1.3% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.023 | 0 | 1.6% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |

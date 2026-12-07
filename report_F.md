@@ -1,10 +1,10 @@
 # Rewards bot: paper results
 
-596.3 hours, 2026-11-12 15:14:49 → 2026-12-07 11:35:19 UTC, budget $50
+596.8 hours, 2026-11-12 15:14:49 → 2026-12-07 12:05:36 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+3.10 |
+| Rewards earned | $+3.11 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
 | **Net result** | **$+1.66** (+3.3%) |
 | At this rate, per day | $+0.07 |
@@ -46,8 +46,8 @@
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
+| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.031 | 0 | 0.8% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
-| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.027 | 0 | 1.3% |
 | Netanyahu out by June 30, 2027? | $0.019 | 0 | 5.5% |
 | Will no next Israeli Minister of Interior be appointed by February 28, | $0.018 | 0 | 2.2% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |

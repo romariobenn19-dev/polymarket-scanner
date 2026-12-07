@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-313.7 hours, 2026-11-24 09:52:24 → 2026-12-07 11:35:13 UTC, budget $500
+314.2 hours, 2026-11-24 09:52:24 → 2026-12-07 12:05:29 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+32.14 |
+| Rewards earned | $+32.18 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-18.62 |
-| **Net result** | **$+13.52** (+2.7%) |
-| At this rate, per day | $+1.03 |
+| **Net result** | **$+13.55** (+2.7%) |
+| At this rate, per day | $+1.04 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -17,13 +17,13 @@
 | Will the Iranian regime fall before 2028? | $2.908 | 2 | 3.4% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $1.423 | 0 | 0.8% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $1.425 | 0 | 0.8% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $1.018 | 0 | 0.6% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.006 | 0 | 1.6% |
+| JD Vance Republican nomination odds leader on March 31? | $0.975 | 0 | 1.9% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.968 | 2 | 3.2% |
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
-| JD Vance Republican nomination odds leader on March 31? | $0.945 | 0 | 1.9% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.931 | 0 | 2.4% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.823 | 2 | 2.1% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.768 | 0 | 3.9% |
@@ -40,7 +40,7 @@
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.362 | 2 | 1.3% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
-| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.336 | 0 | 1.8% |
+| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.341 | 0 | 1.7% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.329 | 0 | 3.8% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.313 | 0 | 0.8% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.299 | 0 | 4.3% |
