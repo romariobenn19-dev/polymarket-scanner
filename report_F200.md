@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-593.6 hours, 2026-11-12 16:57:15 → 2026-12-07 10:34:36 UTC, budget $200
+594.1 hours, 2026-11-12 16:57:15 → 2026-12-07 11:04:45 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+26.26 |
+| Rewards earned | $+26.42 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.89 |
-| **Net result** | **$+16.37** (+8.2%) |
-| At this rate, per day | $+0.66 |
+| **Net result** | **$+16.53** (+8.3%) |
+| At this rate, per day | $+0.67 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -53,6 +53,7 @@
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Next Claude Opus (5.6+) released by November 30, 2026? | $0.160 | 0 | 2.6% |
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.153 | 0 | 2.9% |
+| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.151 | 0 | 1.8% |
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.150 | 0 | 6.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
@@ -72,6 +73,7 @@
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.087 | 0 | 2.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.084 | 0 | 1.9% |
+| Will Luka Doncic lead the NBA in three-pointers made per game in 2026- | $0.081 | 0 | 8.6% |
 | Tesla and SpaceX merger officially announced by December 31? | $0.081 | 0 | 1.3% |
 | Will it be confirmed that a software or configuration error caused the | $0.076 | 0 | 2.9% |
 | Israel x Iran ceasefire continues through December 31? | $0.075 | 0 | 1.6% |
@@ -94,7 +96,6 @@
 | Will Hy4 debut at a score of at least 1440 by June 30, 2027? | $0.051 | 0 | 4.1% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.050 | 0 | 3.4% |
 | Russia x Ukraine ceasefire agreement by December 31, 2027? | $0.050 | 0 | 3.7% |
-| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.049 | 0 | 0.8% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.046 | 0 | 1.4% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.043 | 0 | 2.5% |
@@ -109,7 +110,6 @@
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
-| Will Luka Doncic lead the NBA in three-pointers made per game in 2026- | $0.028 | 0 | 6.7% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |
 | Will the RSA-1024 challenge number be factored by December 31, 2027? | $0.026 | 0 | 2.5% |

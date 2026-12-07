@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-593.6 hours, 2026-11-12 16:57:15 → 2026-12-07 10:34:39 UTC, budget $100
+594.1 hours, 2026-11-12 16:57:15 → 2026-12-07 11:04:48 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+16.03 |
+| Rewards earned | $+16.08 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.04 |
-| **Net result** | **$+6.99** (+7.0%) |
+| **Net result** | **$+7.04** (+7.0%) |
 | At this rate, per day | $+0.28 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -49,6 +49,7 @@
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.087 | 0 | 1.7% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.082 | 0 | 3.7% |
+| Will Luka Doncic lead the NBA in three-pointers made per game in 2026- | $0.079 | 0 | 8.5% |
 | Jack Lowden announced as next James Bond? | $0.077 | 0 | 2.6% |
 | AI lab announces Riemann Hypothesis solution next? | $0.074 | 2 | 1.7% |
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
@@ -90,7 +91,6 @@
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will Fernando Mendoza win the 2026 NFL Offensive Rookie of the Year aw | $0.028 | 0 | 4.7% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.028 | 0 | 1.4% |
-| Will Luka Doncic lead the NBA in three-pointers made per game in 2026- | $0.027 | 0 | 6.6% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.027 | 0 | 1.9% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
@@ -100,6 +100,7 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
+| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.002 | 0 | 2.2% |
 
 103 times it pulled its orders for safety (fast move or other makers leaving).
 

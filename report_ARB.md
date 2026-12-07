@@ -1,12 +1,12 @@
 # Sum-to-one gaps (watch only, no trades)
 
-224 scans over 393.6 hours. A gap = buying 5 shares of every outcome costs under $0.99.
+225 scans over 394.1 hours. A gap = buying 5 shares of every outcome costs under $0.99.
 
 **Different markets with a gap: 20. Of those, settling within 14 days and not open to new outcomes: 3.**
 
 | Market | Outcomes | Best cost | Profit | Days to end | Yearly | New outcomes possible | Times seen |
 |---|---|---|---|---|---|---|---|
-| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 390 | 6% | yes | 48 |
+| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 390 | 6% | yes | 49 |
 | Maduro Prison Time? | 5 | $0.940 | 6.0% | 392 | 6% | no | 25 |
 | South Africa Annual Inflation 2026 | 10 | $0.942 | 5.8% | 46 | 52% | no | 17 |
 | Next leader out of power before 2027? | 22 | $0.943 | 5.7% | 36 | 69% | no | 2 |
@@ -21,7 +21,7 @@
 | Will AOC announce a run for Senate or President before  | 3 | $0.961 | 3.9% | 397 | 4% | yes | 12 |
 | Kamala Harris 2028 election exact outcome? | 4 | $0.965 | 3.5% | 717 | 2% | no | 13 |
 | Pete Buttigieg 2028 election exact outcome? | 4 | $0.966 | 3.4% | 716 | 2% | no | 12 |
-| Which coalition will form the next Israeli government? | 22 | $0.969 | 3.1% | 390 | 3% | no | 4 |
+| Which coalition will form the next Israeli government? | 22 | $0.969 | 3.1% | 390 | 3% | no | 5 |
 | Bank of Israel Decision in January? | 5 | $0.973 | 2.7% | 44 | 26% | no | 1 |
 | Japan Core-Core CPI YoY in 2026 | 6 | $0.973 | 2.7% | 129 | 8% | no | 12 |
 | Alexandria Ocasio-Cortez 2028 election exact outcome? | 4 | $0.974 | 2.6% | 705 | 1% | no | 4 |
