@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-584.6 hours, 2026-11-12 16:57:15 → 2026-12-07 01:31:17 UTC, budget $200
+585.0 hours, 2026-11-12 16:57:15 → 2026-12-07 01:58:48 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+25.97 |
+| Rewards earned | $+26.04 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-8.69 |
-| **Net result** | **$+17.28** (+8.6%) |
+| **Net result** | **$+17.35** (+8.7%) |
 | At this rate, per day | $+0.71 |
 | Still holding (at midpoint) | $14.00 |
 
@@ -24,7 +24,7 @@
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.724 | 0 | 1.1% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.619 | 0 | 0.8% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.626 | 0 | 0.8% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.569 | 0 | 2.0% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.553 | 0 | 7.1% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
@@ -49,6 +49,7 @@
 | JD Vance Republican nomination odds leader on March 31? | $0.209 | 0 | 2.6% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.204 | 0 | 4.0% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.181 | 2 | 3.9% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.176 | 1 | 1.0% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Next Claude Opus (5.6+) released by November 30, 2026? | $0.160 | 0 | 2.6% |
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.153 | 0 | 2.9% |
@@ -58,7 +59,6 @@
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.7% |
 | Will China blockade Taiwan by December 31, 2027? | $0.139 | 2 | 4.2% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.134 | 0 | 3.7% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.133 | 1 | 0.8% |
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.125 | 0 | 1.6% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.120 | 0 | 0.7% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
@@ -106,6 +106,7 @@
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |
+| Will the RSA-1024 challenge number be factored by December 31, 2027? | $0.026 | 0 | 2.5% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.021 | 0 | 0.5% |
@@ -114,7 +115,6 @@
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
-| Will the RSA-1024 challenge number be factored by December 31, 2027? | $0.002 | 0 | 2.6% |
 
 112 times it pulled its orders for safety (fast move or other makers leaving).
 

@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-584.6 hours, 2026-11-12 16:57:15 → 2026-12-07 01:31:21 UTC, budget $100
+585.0 hours, 2026-11-12 16:57:15 → 2026-12-07 01:58:50 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+15.84 |
+| Rewards earned | $+15.88 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-7.84 |
-| **Net result** | **$+8.00** (+8.0%) |
+| **Net result** | **$+8.04** (+8.0%) |
 | At this rate, per day | $+0.33 |
 | Still holding (at midpoint) | $14.00 |
 
@@ -35,10 +35,10 @@
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.200 | 2 | 7.7% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.175 | 1 | 1.0% |
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.142 | 0 | 4.5% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.133 | 1 | 0.8% |
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.107 | 0 | 4.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
