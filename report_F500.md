@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-302.6 hours, 2026-11-24 09:52:24 → 2026-12-07 00:30:53 UTC, budget $500
+303.1 hours, 2026-11-24 09:52:24 → 2026-12-07 01:01:05 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+30.97 |
+| Rewards earned | $+31.06 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-17.42 |
-| **Net result** | **$+13.54** (+2.7%) |
-| At this rate, per day | $+1.07 |
+| **Net result** | **$+13.64** (+2.7%) |
+| At this rate, per day | $+1.08 |
 | Still holding (at midpoint) | $14.00 |
 
 ## Markets quoted
@@ -26,8 +26,8 @@
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.931 | 0 | 2.4% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.823 | 2 | 2.1% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.768 | 0 | 3.9% |
+| JD Vance Republican nomination odds leader on March 31? | $0.687 | 0 | 1.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.678 | 0 | 5.4% |
-| JD Vance Republican nomination odds leader on March 31? | $0.675 | 0 | 1.9% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.572 | 0 | 2.0% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
@@ -46,10 +46,10 @@
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.280 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.278 | 0 | 4.9% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.267 | 1 | 1.2% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.278 | 1 | 1.2% |
+| Will the South African Reserve Bank make no change to the repo rate at | $0.269 | 0 | 4.3% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.240 | 2 | 1.9% |
-| Will the South African Reserve Bank make no change to the repo rate at | $0.240 | 0 | 4.3% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.214 | 0 | 2.8% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.203 | 0 | 4.0% |
 | Will the Ornn H200 Index be at least $6.50 on December 31, 2026? | $0.203 | 0 | 4.7% |
@@ -83,6 +83,7 @@
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
+| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.069 | 0 | 1.1% |
 | Will the next Claude Opus model (5.6+) debut at a score of at least 15 | $0.068 | 0 | 5.4% |
 | Israel x Iran ceasefire continues through December 31? | $0.061 | 0 | 0.9% |
 | Will USD be between 3.0M and 3.5M Iranian rials on December 31? | $0.059 | 0 | 4.9% |
@@ -98,7 +99,6 @@
 | Will a polynomial-time classical factoring algorithm be found by Decem | $0.052 | 0 | 0.6% |
 | Will Magdalena Andersson be the next Prime Minister of Sweden? | $0.051 | 0 | 1.2% |
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | $0.051 | 0 | 0.6% |
-| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.050 | 0 | 1.2% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.050 | 0 | 0.5% |
 | Anthropic announces it has achieved AGI before 2028? | $0.048 | 0 | 2.3% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.047 | 0 | 1.4% |
@@ -108,6 +108,7 @@
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 7.9% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
+| Will the next Claude Sonnet model (5.6+) debut at a score of at least  | $0.030 | 0 | 4.5% |
 | Will Avengers: Doomsday be the top grossing movie of 2026? | $0.029 | 0 | 0.6% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
@@ -117,7 +118,6 @@
 | Russia x Ukraine energy ceasefire agreement by June 30, 2027? | $0.015 | 0 | 1.4% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
-| Will the next Claude Sonnet model (5.6+) debut at a score of at least  | $0.001 | 0 | 4.3% |
 
 125 times it pulled its orders for safety (fast move or other makers leaving).
 

@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-583.6 hours, 2026-11-12 16:57:15 → 2026-12-07 00:30:53 UTC, budget $200
+584.1 hours, 2026-11-12 16:57:15 → 2026-12-07 01:01:01 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+25.88 |
+| Rewards earned | $+25.91 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-8.69 |
-| **Net result** | **$+17.18** (+8.6%) |
+| **Net result** | **$+17.22** (+8.6%) |
 | At this rate, per day | $+0.71 |
 | Still holding (at midpoint) | $14.00 |
 
@@ -47,7 +47,7 @@
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.224 | 0 | 2.8% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.220 | 0 | 2.2% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.204 | 0 | 4.0% |
-| JD Vance Republican nomination odds leader on March 31? | $0.189 | 0 | 2.9% |
+| JD Vance Republican nomination odds leader on March 31? | $0.200 | 0 | 2.7% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.181 | 2 | 3.9% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Next Claude Opus (5.6+) released by November 30, 2026? | $0.160 | 0 | 2.6% |
@@ -66,12 +66,12 @@
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.102 | 0 | 4.1% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
 | GTA VI Online released by June 30, 2027? | $0.097 | 0 | 0.5% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.092 | 1 | 0.7% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.088 | 0 | 1.5% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.087 | 0 | 2.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.084 | 0 | 1.9% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.081 | 1 | 0.7% |
 | Tesla and SpaceX merger officially announced by December 31? | $0.081 | 0 | 1.3% |
 | Will it be confirmed that a software or configuration error caused the | $0.076 | 0 | 2.9% |
 | Israel x Iran ceasefire continues through December 31? | $0.075 | 0 | 1.6% |
@@ -113,7 +113,7 @@
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
-| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.001 | 0 | 0.5% |
+| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.012 | 0 | 0.6% |
 
 112 times it pulled its orders for safety (fast move or other makers leaving).
 
