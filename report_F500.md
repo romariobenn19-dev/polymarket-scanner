@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-311.7 hours, 2026-11-24 09:52:24 → 2026-12-07 09:34:01 UTC, budget $500
+312.2 hours, 2026-11-24 09:52:24 → 2026-12-07 10:04:24 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+31.65 |
+| Rewards earned | $+31.75 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-18.62 |
-| **Net result** | **$+13.03** (+2.6%) |
-| At this rate, per day | $+1.00 |
+| **Net result** | **$+13.13** (+2.6%) |
+| At this rate, per day | $+1.01 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -24,7 +24,7 @@
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.968 | 2 | 3.2% |
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.931 | 0 | 2.4% |
-| JD Vance Republican nomination odds leader on March 31? | $0.826 | 0 | 1.9% |
+| JD Vance Republican nomination odds leader on March 31? | $0.858 | 0 | 1.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.823 | 2 | 2.1% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.768 | 0 | 3.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.678 | 0 | 5.4% |
@@ -58,10 +58,10 @@
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.199 | 2 | 7.4% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.180 | 0 | 1.1% |
+| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.179 | 0 | 1.5% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.161 | 2 | 3.7% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
-| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.141 | 0 | 1.4% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.6% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
@@ -100,6 +100,7 @@
 | Will the next Claude Sonnet model (5.6+) debut at a score of at least  | $0.052 | 0 | 4.2% |
 | Will a polynomial-time classical factoring algorithm be found by Decem | $0.052 | 0 | 0.6% |
 | Will Magdalena Andersson be the next Prime Minister of Sweden? | $0.051 | 0 | 1.2% |
+| Will Hy4 debut at a score of at least 1440 by June 30, 2027? | $0.051 | 0 | 4.1% |
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | $0.051 | 0 | 0.6% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.050 | 0 | 0.5% |
 | Anthropic announces it has achieved AGI before 2028? | $0.048 | 0 | 2.3% |
@@ -113,15 +114,15 @@
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | Will Avengers: Doomsday be the top grossing movie of 2026? | $0.029 | 0 | 0.6% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
-| Will Hy4 debut at a score of at least 1440 by June 30, 2027? | $0.028 | 0 | 4.5% |
+| Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
-| Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.023 | 0 | 3.3% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
 | Russia x Ukraine energy ceasefire agreement by June 30, 2027? | $0.015 | 0 | 1.4% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
+| Will Luka Doncic lead the NBA in three-pointers made per game in 2026- | $0.001 | 0 | 8.0% |
 
 126 times it pulled its orders for safety (fast move or other makers leaving).
 

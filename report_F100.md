@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-592.6 hours, 2026-11-12 16:57:15 → 2026-12-07 09:33:58 UTC, budget $100
+593.1 hours, 2026-11-12 16:57:15 → 2026-12-07 10:04:19 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+15.97 |
+| Rewards earned | $+16.00 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.04 |
-| **Net result** | **$+6.93** (+6.9%) |
+| **Net result** | **$+6.96** (+7.0%) |
 | At this rate, per day | $+0.28 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -64,6 +64,7 @@
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.055 | 0 | 1.1% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.053 | 0 | 2.5% |
+| Will Hy4 debut at a score of at least 1440 by June 30, 2027? | $0.051 | 0 | 4.0% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.050 | 0 | 3.2% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.045 | 0 | 3.6% |
 | Will it be confirmed that a software or configuration error caused the | $0.044 | 0 | 2.3% |
@@ -87,18 +88,18 @@
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.029 | 0 | 1.3% |
 | Will Rockstar release GTA VI on PC in January 2027 (ET)? | $0.029 | 0 | 5.5% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
-| Will Hy4 debut at a score of at least 1440 by June 30, 2027? | $0.028 | 0 | 4.4% |
 | Will Fernando Mendoza win the 2026 NFL Offensive Rookie of the Year aw | $0.028 | 0 | 4.7% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.028 | 0 | 1.4% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.027 | 0 | 1.9% |
+| Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.023 | 0 | 1.6% |
-| Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.022 | 0 | 3.2% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
+| Will Luka Doncic lead the NBA in three-pointers made per game in 2026- | $0.001 | 0 | 8.0% |
 
 102 times it pulled its orders for safety (fast move or other makers leaving).
 
