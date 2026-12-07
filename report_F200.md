@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-592.1 hours, 2026-11-12 16:57:15 → 2026-12-07 09:03:14 UTC, budget $200
+592.6 hours, 2026-11-12 16:57:15 → 2026-12-07 09:33:59 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+26.13 |
+| Rewards earned | $+26.18 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.89 |
-| **Net result** | **$+16.24** (+8.1%) |
+| **Net result** | **$+16.29** (+8.1%) |
 | At this rate, per day | $+0.66 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -107,10 +107,12 @@
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
+| Will Hy4 debut at a score of at least 1440 by June 30, 2027? | $0.028 | 0 | 4.4% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |
 | Will the RSA-1024 challenge number be factored by December 31, 2027? | $0.026 | 0 | 2.5% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
+| Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.023 | 0 | 3.3% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.021 | 0 | 0.5% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.2% |

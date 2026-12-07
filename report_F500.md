@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-311.2 hours, 2026-11-24 09:52:24 → 2026-12-07 09:03:10 UTC, budget $500
+311.7 hours, 2026-11-24 09:52:24 → 2026-12-07 09:34:01 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+31.51 |
+| Rewards earned | $+31.65 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-18.62 |
-| **Net result** | **$+12.88** (+2.6%) |
-| At this rate, per day | $+0.99 |
+| **Net result** | **$+13.03** (+2.6%) |
+| At this rate, per day | $+1.00 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -24,8 +24,8 @@
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.968 | 2 | 3.2% |
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.931 | 0 | 2.4% |
+| JD Vance Republican nomination odds leader on March 31? | $0.826 | 0 | 1.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.823 | 2 | 2.1% |
-| JD Vance Republican nomination odds leader on March 31? | $0.791 | 0 | 1.9% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.768 | 0 | 3.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.678 | 0 | 5.4% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
@@ -61,6 +61,7 @@
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.161 | 2 | 3.7% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
+| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.141 | 0 | 1.4% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.6% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
@@ -80,7 +81,6 @@
 | Taylor Swift pregnant before 2028? | $0.093 | 0 | 2.3% |
 | Will the RSA-1024 challenge number be factored by March 31, 2027? | $0.087 | 0 | 4.2% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
-| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.083 | 0 | 1.1% |
 | Will Donald Trump post 40-59 Truth Social posts from December 4 to Dec | $0.076 | 0 | 13.7% |
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
 | Will the RSA-1024 challenge number be factored by December 31, 2027? | $0.074 | 0 | 7.2% |
@@ -113,9 +113,11 @@
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | Will Avengers: Doomsday be the top grossing movie of 2026? | $0.029 | 0 | 0.6% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
+| Will Hy4 debut at a score of at least 1440 by June 30, 2027? | $0.028 | 0 | 4.5% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
+| Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.023 | 0 | 3.3% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
 | Russia x Ukraine energy ceasefire agreement by June 30, 2027? | $0.015 | 0 | 1.4% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
