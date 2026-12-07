@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-591.6 hours, 2026-11-12 16:57:15 → 2026-12-07 08:33:22 UTC, budget $200
+592.1 hours, 2026-11-12 16:57:15 → 2026-12-07 09:03:14 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+26.09 |
+| Rewards earned | $+26.13 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.89 |
-| **Net result** | **$+16.20** (+8.1%) |
+| **Net result** | **$+16.24** (+8.1%) |
 | At this rate, per day | $+0.66 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -96,6 +96,8 @@
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.046 | 0 | 1.4% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.043 | 0 | 2.5% |
+| US x Iran effective ceasefire continues through January 15, 2027? | $0.043 | 0 | 3.4% |
+| Will Javokhir Sindarov win on 2026-12-07 at FIDE World Chess Champions | $0.042 | 0 | 1.6% |
 | Will the Xi and Takaichi handshake last 6–10 seconds during the summit | $0.041 | 0 | 1.8% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
@@ -105,13 +107,11 @@
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
-| US x Iran effective ceasefire continues through January 15, 2027? | $0.027 | 0 | 4.2% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |
 | Will the RSA-1024 challenge number be factored by December 31, 2027? | $0.026 | 0 | 2.5% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.021 | 0 | 0.5% |
-| Will Javokhir Sindarov win on 2026-12-07 at FIDE World Chess Champions | $0.020 | 0 | 1.7% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.2% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |

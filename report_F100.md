@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-591.6 hours, 2026-11-12 16:57:15 → 2026-12-07 08:33:21 UTC, budget $100
+592.1 hours, 2026-11-12 16:57:15 → 2026-12-07 09:03:15 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+15.91 |
+| Rewards earned | $+15.92 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.04 |
-| **Net result** | **$+6.87** (+6.9%) |
+| **Net result** | **$+6.88** (+6.9%) |
 | At this rate, per day | $+0.28 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -68,6 +68,7 @@
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.045 | 0 | 3.6% |
 | Will it be confirmed that a software or configuration error caused the | $0.044 | 0 | 2.3% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.044 | 0 | 0.3% |
+| US x Iran effective ceasefire continues through January 15, 2027? | $0.043 | 0 | 3.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.043 | 0 | 0.4% |
 | Netanyahu out by June 30, 2027? | $0.043 | 0 | 6.1% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
@@ -88,7 +89,6 @@
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will Fernando Mendoza win the 2026 NFL Offensive Rookie of the Year aw | $0.028 | 0 | 4.7% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.028 | 0 | 1.4% |
-| US x Iran effective ceasefire continues through January 15, 2027? | $0.027 | 0 | 4.2% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.027 | 0 | 1.9% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.023 | 0 | 1.6% |
