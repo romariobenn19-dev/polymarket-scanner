@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-314.2 hours, 2026-11-24 09:52:24 → 2026-12-07 12:05:29 UTC, budget $500
+314.7 hours, 2026-11-24 09:52:24 → 2026-12-07 12:35:43 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+32.18 |
+| Rewards earned | $+32.24 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-18.62 |
-| **Net result** | **$+13.55** (+2.7%) |
+| **Net result** | **$+13.61** (+2.7%) |
 | At this rate, per day | $+1.04 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -17,11 +17,11 @@
 | Will the Iranian regime fall before 2028? | $2.908 | 2 | 3.4% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $1.425 | 0 | 0.8% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $1.456 | 0 | 0.8% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $1.018 | 0 | 0.6% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.006 | 0 | 1.6% |
-| JD Vance Republican nomination odds leader on March 31? | $0.975 | 0 | 1.9% |
+| JD Vance Republican nomination odds leader on March 31? | $1.005 | 0 | 1.9% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.968 | 2 | 3.2% |
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.931 | 0 | 2.4% |
