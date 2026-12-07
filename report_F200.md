@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-583.1 hours, 2026-11-12 16:57:15 → 2026-12-07 00:00:34 UTC, budget $200
+583.6 hours, 2026-11-12 16:57:15 → 2026-12-07 00:30:53 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+25.86 |
+| Rewards earned | $+25.88 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-8.69 |
-| **Net result** | **$+17.17** (+8.6%) |
+| **Net result** | **$+17.18** (+8.6%) |
 | At this rate, per day | $+0.71 |
 | Still holding (at midpoint) | $14.00 |
 
@@ -47,7 +47,7 @@
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.224 | 0 | 2.8% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.220 | 0 | 2.2% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.204 | 0 | 4.0% |
-| JD Vance Republican nomination odds leader on March 31? | $0.188 | 0 | 2.9% |
+| JD Vance Republican nomination odds leader on March 31? | $0.189 | 0 | 2.9% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.181 | 2 | 3.9% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Next Claude Opus (5.6+) released by November 30, 2026? | $0.160 | 0 | 2.6% |
@@ -71,8 +71,8 @@
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.087 | 0 | 2.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.084 | 0 | 1.9% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.081 | 1 | 0.7% |
 | Tesla and SpaceX merger officially announced by December 31? | $0.081 | 0 | 1.3% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.077 | 1 | 0.8% |
 | Will it be confirmed that a software or configuration error caused the | $0.076 | 0 | 2.9% |
 | Israel x Iran ceasefire continues through December 31? | $0.075 | 0 | 1.6% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.074 | 0 | 1.2% |
@@ -83,10 +83,10 @@
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.068 | 0 | 5.8% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
+| Taylor Swift pregnant before 2028? | $0.064 | 0 | 1.6% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
-| Taylor Swift pregnant before 2028? | $0.056 | 0 | 1.8% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.055 | 0 | 3.6% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.053 | 0 | 1.4% |
@@ -113,8 +113,9 @@
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
+| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.001 | 0 | 0.5% |
 
-111 times it pulled its orders for safety (fast move or other makers leaving).
+112 times it pulled its orders for safety (fast move or other makers leaving).
 
 25 paper fills (price moved through our order).
 

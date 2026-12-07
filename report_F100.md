@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-583.1 hours, 2026-11-12 16:57:15 → 2026-12-07 00:00:36 UTC, budget $100
+583.6 hours, 2026-11-12 16:57:15 → 2026-12-07 00:30:52 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+15.76 |
+| Rewards earned | $+15.77 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-7.84 |
-| **Net result** | **$+7.92** (+7.9%) |
+| **Net result** | **$+7.93** (+7.9%) |
 | At this rate, per day | $+0.33 |
 | Still holding (at midpoint) | $14.00 |
 
@@ -47,9 +47,9 @@
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.087 | 0 | 1.7% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.082 | 0 | 3.7% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.081 | 1 | 0.7% |
 | Jack Lowden announced as next James Bond? | $0.077 | 0 | 2.6% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.077 | 1 | 0.8% |
-| JD Vance Republican nomination odds leader on March 31? | $0.075 | 0 | 3.3% |
+| JD Vance Republican nomination odds leader on March 31? | $0.076 | 0 | 3.3% |
 | AI lab announces Riemann Hypothesis solution next? | $0.074 | 2 | 1.7% |
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
