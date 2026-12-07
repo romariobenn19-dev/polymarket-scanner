@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-584.1 hours, 2026-11-12 16:57:15 → 2026-12-07 01:01:03 UTC, budget $100
+584.6 hours, 2026-11-12 16:57:15 → 2026-12-07 01:31:21 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+15.79 |
+| Rewards earned | $+15.84 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-7.84 |
-| **Net result** | **$+7.95** (+7.9%) |
+| **Net result** | **$+8.00** (+8.0%) |
 | At this rate, per day | $+0.33 |
 | Still holding (at midpoint) | $14.00 |
 
@@ -38,15 +38,15 @@
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.142 | 0 | 4.5% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
+| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.133 | 1 | 0.8% |
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.107 | 0 | 4.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
 | Next Grok Model (4.8+) released by December 22, 2026? | $0.097 | 0 | 4.7% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.097 | 0 | 2.7% |
-| Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.091 | 1 | 0.7% |
+| JD Vance Republican nomination odds leader on March 31? | $0.091 | 0 | 2.8% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.087 | 0 | 1.7% |
-| JD Vance Republican nomination odds leader on March 31? | $0.087 | 0 | 3.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.082 | 0 | 3.7% |
 | Jack Lowden announced as next James Bond? | $0.077 | 0 | 2.6% |
