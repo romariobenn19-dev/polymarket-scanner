@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-595.6 hours, 2026-11-12 16:57:15 → 2026-12-07 12:35:41 UTC, budget $200
+596.1 hours, 2026-11-12 16:57:15 → 2026-12-07 13:05:58 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+26.48 |
+| Rewards earned | $+26.52 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.89 |
-| **Net result** | **$+16.59** (+8.3%) |
+| **Net result** | **$+16.62** (+8.3%) |
 | At this rate, per day | $+0.67 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -20,8 +20,8 @@
 | Iran leadership change by June 30, 2027? | $1.532 | 2 | 3.7% |
 | Next Israeli government formed by December 31, 2026? | $0.985 | 2 | 5.8% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.910 | 2 | 3.8% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $0.788 | 0 | 1.1% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.782 | 0 | 1.8% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $0.757 | 0 | 1.1% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.626 | 0 | 0.8% |
@@ -120,6 +120,7 @@
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
+| Will the RSA-1024 challenge number be factored by March 31, 2027? | $0.003 | 0 | 4.4% |
 
 115 times it pulled its orders for safety (fast move or other makers leaving).
 

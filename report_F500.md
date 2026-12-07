@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-314.7 hours, 2026-11-24 09:52:24 → 2026-12-07 12:35:43 UTC, budget $500
+315.2 hours, 2026-11-24 09:52:24 → 2026-12-07 13:05:58 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+32.24 |
+| Rewards earned | $+32.30 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-18.62 |
-| **Net result** | **$+13.61** (+2.7%) |
+| **Net result** | **$+13.68** (+2.7%) |
 | At this rate, per day | $+1.04 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -17,11 +17,11 @@
 | Will the Iranian regime fall before 2028? | $2.908 | 2 | 3.4% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $1.456 | 0 | 0.8% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $1.488 | 0 | 0.9% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
+| JD Vance Republican nomination odds leader on March 31? | $1.036 | 0 | 1.9% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $1.018 | 0 | 0.6% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.006 | 0 | 1.6% |
-| JD Vance Republican nomination odds leader on March 31? | $1.005 | 0 | 1.9% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.968 | 2 | 3.2% |
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.931 | 0 | 2.4% |
@@ -76,10 +76,10 @@
 | Will TIME's Person of the Year for 2026 be a woman? | $0.107 | 0 | 2.6% |
 | Will Applied Digital default before 2028? | $0.106 | 0 | 1.3% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
-| Will Annie Andrews be TIME Person of the Year 2026? | $0.101 | 0 | 1.0% |
+| Will Annie Andrews be TIME Person of the Year 2026? | $0.103 | 0 | 1.0% |
 | Next Grok Model (4.8+) released by December 22, 2026? | $0.098 | 0 | 4.7% |
 | Taylor Swift pregnant before 2028? | $0.093 | 0 | 2.3% |
-| Will the RSA-1024 challenge number be factored by March 31, 2027? | $0.087 | 0 | 4.2% |
+| Will the RSA-1024 challenge number be factored by March 31, 2027? | $0.088 | 0 | 4.1% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | Will Luka Doncic lead the NBA in three-pointers made per game in 2026- | $0.080 | 0 | 8.5% |
 | Will Donald Trump post 40-59 Truth Social posts from December 4 to Dec | $0.076 | 0 | 13.7% |
