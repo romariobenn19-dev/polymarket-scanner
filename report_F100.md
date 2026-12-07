@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-594.1 hours, 2026-11-12 16:57:15 → 2026-12-07 11:04:48 UTC, budget $100
+594.6 hours, 2026-11-12 16:57:15 → 2026-12-07 11:35:13 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+16.08 |
+| Rewards earned | $+16.10 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.04 |
-| **Net result** | **$+7.04** (+7.0%) |
-| At this rate, per day | $+0.28 |
+| **Net result** | **$+7.06** (+7.1%) |
+| At this rate, per day | $+0.29 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -93,6 +93,7 @@
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.028 | 0 | 1.4% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.027 | 0 | 1.9% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
+| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.026 | 0 | 1.3% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.023 | 0 | 1.6% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
@@ -100,7 +101,6 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
-| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.002 | 0 | 2.2% |
 
 103 times it pulled its orders for safety (fast move or other makers leaving).
 

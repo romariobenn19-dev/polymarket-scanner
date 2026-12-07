@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-594.1 hours, 2026-11-12 16:57:15 → 2026-12-07 11:04:45 UTC, budget $200
+594.6 hours, 2026-11-12 16:57:15 → 2026-12-07 11:35:12 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+26.42 |
+| Rewards earned | $+26.44 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.89 |
-| **Net result** | **$+16.53** (+8.3%) |
+| **Net result** | **$+16.55** (+8.3%) |
 | At this rate, per day | $+0.67 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -49,11 +49,11 @@
 | JD Vance Republican nomination odds leader on March 31? | $0.209 | 0 | 2.6% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.204 | 0 | 4.0% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.181 | 2 | 3.9% |
+| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.176 | 0 | 1.7% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.176 | 2 | 1.0% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Next Claude Opus (5.6+) released by November 30, 2026? | $0.160 | 0 | 2.6% |
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.153 | 0 | 2.9% |
-| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.151 | 0 | 1.8% |
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.150 | 0 | 6.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |

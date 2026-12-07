@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-313.2 hours, 2026-11-24 09:52:24 → 2026-12-07 11:04:45 UTC, budget $500
+313.7 hours, 2026-11-24 09:52:24 → 2026-12-07 11:35:13 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+32.09 |
+| Rewards earned | $+32.14 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-18.62 |
-| **Net result** | **$+13.46** (+2.7%) |
+| **Net result** | **$+13.52** (+2.7%) |
 | At this rate, per day | $+1.03 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -23,8 +23,8 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.006 | 0 | 1.6% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.968 | 2 | 3.2% |
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
+| JD Vance Republican nomination odds leader on March 31? | $0.945 | 0 | 1.9% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.931 | 0 | 2.4% |
-| JD Vance Republican nomination odds leader on March 31? | $0.915 | 0 | 1.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.823 | 2 | 2.1% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.768 | 0 | 3.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.678 | 0 | 5.4% |
@@ -40,9 +40,9 @@
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.362 | 2 | 1.3% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
+| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.336 | 0 | 1.8% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.329 | 0 | 3.8% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.313 | 0 | 0.8% |
-| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.312 | 0 | 1.9% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.299 | 0 | 4.3% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.291 | 0 | 0.6% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
