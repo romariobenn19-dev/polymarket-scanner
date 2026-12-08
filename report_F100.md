@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-611.0 hours, 2026-11-12 16:57:15 → 2026-12-08 03:58:56 UTC, budget $100
+611.5 hours, 2026-11-12 16:57:15 → 2026-12-08 04:29:05 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+16.16 |
+| Rewards earned | $+16.19 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.04 |
-| **Net result** | **$+7.12** (+7.1%) |
+| **Net result** | **$+7.15** (+7.2%) |
 | At this rate, per day | $+0.28 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -79,6 +79,7 @@
 | Callum Turner announced as next James Bond? | $0.040 | 0 | 4.9% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.038 | 0 | 1.3% |
 | Will Chovy win Worlds 2026 Finals MVP? | $0.038 | 0 | 5.5% |
+| Anthropic announces its own chip before 2028? | $0.038 | 0 | 1.8% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.036 | 0 | 1.6% |
 | Will Nate Sheppard be the 2026 D1 Rushing Yards Leader? | $0.035 | 0 | 5.9% |
@@ -103,7 +104,6 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
-| Anthropic announces its own chip before 2028? | $0.001 | 0 | 1.8% |
 
 103 times it pulled its orders for safety (fast move or other makers leaving).
 
