@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-612.0 hours, 2026-11-12 16:57:15 → 2026-12-08 04:59:20 UTC, budget $100
+612.5 hours, 2026-11-12 16:57:15 → 2026-12-08 05:29:42 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+16.23 |
+| Rewards earned | $+16.26 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.04 |
-| **Net result** | **$+7.18** (+7.2%) |
+| **Net result** | **$+7.22** (+7.2%) |
 | At this rate, per day | $+0.28 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -42,6 +42,7 @@
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.107 | 0 | 4.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
+| Anthropic announces its own chip before 2028? | $0.103 | 0 | 1.6% |
 | Next Grok Model (4.8+) released by December 22, 2026? | $0.097 | 0 | 4.7% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.097 | 0 | 2.7% |
 | JD Vance Republican nomination odds leader on March 31? | $0.091 | 0 | 2.8% |
@@ -53,7 +54,6 @@
 | Jack Lowden announced as next James Bond? | $0.077 | 0 | 2.6% |
 | AI lab announces Riemann Hypothesis solution next? | $0.074 | 2 | 1.7% |
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
-| Anthropic announces its own chip before 2028? | $0.071 | 0 | 1.7% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.070 | 0 | 3.6% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |

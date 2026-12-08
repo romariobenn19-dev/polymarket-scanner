@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-331.1 hours, 2026-11-24 09:52:24 → 2026-12-08 04:59:28 UTC, budget $500
+331.6 hours, 2026-11-24 09:52:24 → 2026-12-08 05:29:32 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+32.89 |
+| Rewards earned | $+33.00 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-18.62 |
-| **Net result** | **$+14.27** (+2.9%) |
-| At this rate, per day | $+1.03 |
+| **Net result** | **$+14.38** (+2.9%) |
+| At this rate, per day | $+1.04 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -19,8 +19,8 @@
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $1.516 | 0 | 0.9% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.068 | 0 | 1.6% |
 | JD Vance Republican nomination odds leader on March 31? | $1.063 | 0 | 1.9% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.045 | 0 | 1.6% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $1.018 | 0 | 0.6% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.968 | 2 | 3.2% |
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
@@ -32,7 +32,7 @@
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.551 | 0 | 0.7% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
-| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.499 | 0 | 0.8% |
+| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.529 | 0 | 0.8% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.430 | 0 | 0.6% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.426 | 0 | 0.5% |
 | Netanyahu out by December 13, 2026? | $0.425 | 0 | 1.2% |
@@ -78,6 +78,7 @@
 | Will TIME's Person of the Year for 2026 be a woman? | $0.107 | 0 | 2.6% |
 | Will Applied Digital default before 2028? | $0.106 | 0 | 1.3% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
+| Anthropic announces its own chip before 2028? | $0.102 | 0 | 1.6% |
 | Next Grok Model (4.8+) released by December 22, 2026? | $0.098 | 0 | 4.7% |
 | Taylor Swift pregnant before 2028? | $0.093 | 0 | 2.3% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
@@ -86,7 +87,6 @@
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
 | Will the RSA-1024 challenge number be factored by December 31, 2027? | $0.074 | 0 | 7.2% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
-| Anthropic announces its own chip before 2028? | $0.071 | 0 | 1.7% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will the next Claude Opus model (5.6+) debut at a score of at least 15 | $0.068 | 0 | 5.4% |
 | Israel x Iran ceasefire continues through December 31? | $0.061 | 0 | 0.9% |
@@ -120,11 +120,11 @@
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
+| Will an AI lab announce another Millennium Prize solution by December  | $0.023 | 0 | 2.4% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
 | Russia x Ukraine energy ceasefire agreement by June 30, 2027? | $0.015 | 0 | 1.4% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
-| Will an AI lab announce another Millennium Prize solution by December  | $0.001 | 0 | 1.8% |
 
 130 times it pulled its orders for safety (fast move or other makers leaving).
 

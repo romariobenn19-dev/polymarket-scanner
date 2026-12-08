@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-612.0 hours, 2026-11-12 16:57:15 → 2026-12-08 04:59:27 UTC, budget $200
+612.5 hours, 2026-11-12 16:57:15 → 2026-12-08 05:29:33 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+26.84 |
+| Rewards earned | $+26.90 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.89 |
-| **Net result** | **$+16.95** (+8.5%) |
-| At this rate, per day | $+0.66 |
+| **Net result** | **$+17.00** (+8.5%) |
+| At this rate, per day | $+0.67 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -65,6 +65,7 @@
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.113 | 0 | 0.4% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
+| Anthropic announces its own chip before 2028? | $0.103 | 0 | 1.6% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.102 | 0 | 4.1% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
 | GTA VI Online released by June 30, 2027? | $0.097 | 0 | 0.5% |
@@ -82,12 +83,12 @@
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
 | Next Claude Opus (5.6+) released by December 31, 2026? | $0.072 | 0 | 3.8% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.071 | 0 | 5.6% |
-| Anthropic announces its own chip before 2028? | $0.071 | 0 | 1.7% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.068 | 0 | 5.8% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
 | Taylor Swift pregnant before 2028? | $0.064 | 0 | 1.6% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
+| Will an AI lab announce another Millennium Prize solution by December  | $0.060 | 0 | 1.1% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
@@ -105,7 +106,6 @@
 | Will Javokhir Sindarov win on 2026-12-07 at FIDE World Chess Champions | $0.042 | 0 | 1.6% |
 | Will the Xi and Takaichi handshake last 6–10 seconds during the summit | $0.041 | 0 | 1.8% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
-| Will an AI lab announce another Millennium Prize solution by December  | $0.037 | 0 | 0.9% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
 | AI labs announce 1 Millennium solution in 2026? | $0.035 | 0 | 0.5% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 8.0% |
