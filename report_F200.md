@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-611.5 hours, 2026-11-12 16:57:15 → 2026-12-08 04:29:02 UTC, budget $200
+612.0 hours, 2026-11-12 16:57:15 → 2026-12-08 04:59:27 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+26.77 |
+| Rewards earned | $+26.84 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.89 |
-| **Net result** | **$+16.88** (+8.4%) |
+| **Net result** | **$+16.95** (+8.5%) |
 | At this rate, per day | $+0.66 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -40,7 +40,7 @@
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
-| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.272 | 0 | 0.8% |
+| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.305 | 0 | 0.8% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
@@ -82,6 +82,7 @@
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
 | Next Claude Opus (5.6+) released by December 31, 2026? | $0.072 | 0 | 3.8% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.071 | 0 | 5.6% |
+| Anthropic announces its own chip before 2028? | $0.071 | 0 | 1.7% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.068 | 0 | 5.8% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
@@ -104,9 +105,8 @@
 | Will Javokhir Sindarov win on 2026-12-07 at FIDE World Chess Champions | $0.042 | 0 | 1.6% |
 | Will the Xi and Takaichi handshake last 6–10 seconds during the summit | $0.041 | 0 | 1.8% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
-| Anthropic announces its own chip before 2028? | $0.038 | 0 | 1.8% |
+| Will an AI lab announce another Millennium Prize solution by December  | $0.037 | 0 | 0.9% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
-| Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
 | AI labs announce 1 Millennium solution in 2026? | $0.035 | 0 | 0.5% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 8.0% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
