@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-614.5 hours, 2026-11-12 16:57:15 → 2026-12-08 07:28:00 UTC, budget $200
+625.9 hours, 2026-11-12 16:57:15 → 2026-12-08 18:48:59 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+27.05 |
+| Rewards earned | $+27.09 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.89 |
-| **Net result** | **$+17.16** (+8.6%) |
-| At this rate, per day | $+0.67 |
+| **Net result** | **$+17.19** (+8.6%) |
+| At this rate, per day | $+0.66 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -110,6 +110,7 @@
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
 | AI labs announce 1 Millennium solution in 2026? | $0.035 | 0 | 0.5% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 8.0% |
+| Israel x Iran ceasefire continues through December 31, 2027? | $0.033 | 0 | 3.9% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
@@ -123,6 +124,7 @@
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
+| US announces end of Iranian blockade by February 28, 2027? | $0.001 | 0 | 0.1% |
 
 116 times it pulled its orders for safety (fast move or other makers leaving).
 

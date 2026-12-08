@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-616.2 hours, 2026-11-12 15:14:49 → 2026-12-08 07:27:57 UTC, budget $50
+627.6 hours, 2026-11-12 15:14:49 → 2026-12-08 18:49:13 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+3.15 |
+| Rewards earned | $+3.19 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+1.71** (+3.4%) |
+| **Net result** | **$+1.75** (+3.5%) |
 | At this rate, per day | $+0.07 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -43,6 +43,7 @@
 | Will the next Qwen Max model (3.9+) debut at a score of at least 1500  | $0.043 | 0 | 7.3% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will Alibaba have the best Chinese AI model at the end of November 202 | $0.041 | 0 | 9.8% |
+| Will a Meta AI model reach 1515 Overall Arena Score by March 31, 2027? | $0.039 | 0 | 7.5% |
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |

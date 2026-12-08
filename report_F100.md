@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-614.5 hours, 2026-11-12 16:57:15 → 2026-12-08 07:27:52 UTC, budget $100
+625.9 hours, 2026-11-12 16:57:15 → 2026-12-08 18:49:00 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+16.37 |
+| Rewards earned | $+16.40 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.04 |
-| **Net result** | **$+7.33** (+7.3%) |
-| At this rate, per day | $+0.29 |
+| **Net result** | **$+7.36** (+7.4%) |
+| At this rate, per day | $+0.28 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -86,6 +86,7 @@
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.034 | 0 | 8.1% |
 | Next Claude Opus (5.6+) released by December 14, 2026? | $0.033 | 0 | 3.1% |
 | Will the Central Bank of Chile make no change to the monetary policy r | $0.033 | 0 | 2.9% |
+| Israel x Iran ceasefire continues through December 31, 2027? | $0.032 | 0 | 3.8% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.031 | 0 | 0.8% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.029 | 0 | 1.3% |
