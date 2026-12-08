@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-609.5 hours, 2026-11-12 16:57:15 → 2026-12-08 02:28:04 UTC, budget $200
+610.0 hours, 2026-11-12 16:57:15 → 2026-12-08 02:57:48 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+26.61 |
+| Rewards earned | $+26.63 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.89 |
-| **Net result** | **$+16.72** (+8.4%) |
+| **Net result** | **$+16.74** (+8.4%) |
 | At this rate, per day | $+0.66 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -52,12 +52,12 @@
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.180 | 0 | 1.5% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.176 | 2 | 1.0% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
+| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.170 | 0 | 0.7% |
 | Next Claude Opus (5.6+) released by November 30, 2026? | $0.160 | 0 | 2.6% |
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.153 | 0 | 2.9% |
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.150 | 0 | 6.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
-| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.145 | 0 | 0.7% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.7% |
 | Will China blockade Taiwan by December 31, 2027? | $0.139 | 2 | 4.2% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.134 | 0 | 3.7% |

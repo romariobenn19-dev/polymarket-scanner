@@ -1,19 +1,19 @@
 # Sum-to-one gaps (watch only, no trades)
 
-231 scans over 409.5 hours. A gap = buying 5 shares of every outcome costs under $0.99.
+232 scans over 410.0 hours. A gap = buying 5 shares of every outcome costs under $0.99.
 
 **Different markets with a gap: 20. Of those, settling within 14 days and not open to new outcomes: 3.**
 
 | Market | Outcomes | Best cost | Profit | Days to end | Yearly | New outcomes possible | Times seen |
 |---|---|---|---|---|---|---|---|
-| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 389 | 6% | yes | 55 |
+| Bank of England Decision in April? | 5 | $0.866 | 13.4% | 143 | 44% | yes | 2 |
+| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 389 | 6% | yes | 56 |
 | Maduro Prison Time? | 5 | $0.940 | 6.0% | 392 | 6% | no | 25 |
 | South Africa Annual Inflation 2026 | 10 | $0.942 | 5.8% | 46 | 52% | no | 17 |
 | Next leader out of power before 2027? | 22 | $0.943 | 5.7% | 36 | 69% | no | 2 |
 | Gavin Newsom 2028 election exact outcome? | 4 | $0.944 | 5.6% | 717 | 3% | no | 7 |
 | How many tropical cyclones will make landfall in China  | 6 | $0.945 | 5.5% | 213 | 10% | no | 9 |
 | Jon Ossoff 2028 election exact outcome? | 4 | $0.946 | 5.4% | 716 | 3% | no | 5 |
-| Bank of England Decision in April? | 5 | $0.947 | 5.3% | 144 | 15% | yes | 1 |
 | Perplexity IPO Closing Market Cap | 8 | $0.949 | 5.1% | 397 | 5% | no | 6 |
 | Tucker Carlson 2028 election exact outcome? | 4 | $0.952 | 4.8% | 715 | 3% | no | 40 |
 | Andy Beshear 2028 election exact outcome? | 4 | $0.954 | 4.6% | 717 | 2% | no | 2 |
