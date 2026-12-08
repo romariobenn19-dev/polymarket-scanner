@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-626.4 hours, 2026-11-12 16:57:15 → 2026-12-08 19:18:51 UTC, budget $200
+626.9 hours, 2026-11-12 16:57:15 → 2026-12-08 19:49:41 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+27.12 |
+| Rewards earned | $+27.18 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.89 |
-| **Net result** | **$+17.23** (+8.6%) |
+| **Net result** | **$+17.29** (+8.6%) |
 | At this rate, per day | $+0.66 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -36,11 +36,11 @@
 | GTA VI Online released by March 31, 2027? | $0.384 | 0 | 0.8% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.368 | 0 | 1.2% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
+| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.334 | 0 | 0.8% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
-| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.305 | 0 | 0.8% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
@@ -85,8 +85,8 @@
 | Next Claude Opus (5.6+) released by December 31, 2026? | $0.072 | 0 | 3.8% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.071 | 0 | 5.6% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
+| Israel x Iran ceasefire continues through December 31, 2027? | $0.068 | 0 | 4.1% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.068 | 0 | 5.8% |
-| Israel x Iran ceasefire continues through December 31, 2027? | $0.068 | 0 | 4.0% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
 | Taylor Swift pregnant before 2028? | $0.064 | 0 | 1.6% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
@@ -112,6 +112,7 @@
 | AI labs announce 1 Millennium solution in 2026? | $0.035 | 0 | 0.5% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 8.0% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
+| Israel x Iran ceasefire continues through January 31, 2027? | $0.033 | 0 | 3.9% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |

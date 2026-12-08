@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-345.4 hours, 2026-11-24 09:52:24 → 2026-12-08 19:18:54 UTC, budget $500
+346.0 hours, 2026-11-24 09:52:24 → 2026-12-08 19:49:30 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+33.52 |
+| Rewards earned | $+33.62 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-18.62 |
-| **Net result** | **$+14.90** (+3.0%) |
+| **Net result** | **$+15.00** (+3.0%) |
 | At this rate, per day | $+1.04 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -28,8 +28,8 @@
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.823 | 2 | 2.1% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.768 | 0 | 3.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.678 | 0 | 5.4% |
+| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.677 | 0 | 0.8% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.677 | 0 | 2.0% |
-| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.647 | 0 | 0.8% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.551 | 0 | 0.7% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
@@ -89,6 +89,7 @@
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will the next Claude Opus model (5.6+) debut at a score of at least 15 | $0.068 | 0 | 5.4% |
+| Will Take-Two report between 30 million and 33 million GTA VI units so | $0.068 | 0 | 2.5% |
 | Israel x Iran ceasefire continues through December 31, 2027? | $0.067 | 0 | 4.0% |
 | Israel x Iran ceasefire continues through December 31? | $0.061 | 0 | 0.9% |
 | Will USD be between 3.0M and 3.5M Iranian rials on December 31? | $0.059 | 0 | 4.9% |
@@ -115,8 +116,8 @@
 | Russia x Ukraine ceasefire agreement by February 28, 2027? | $0.039 | 0 | 0.8% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
-| Will Take-Two report between 30 million and 33 million GTA VI units so | $0.033 | 0 | 1.8% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 7.9% |
+| Israel x Iran ceasefire continues through January 31, 2027? | $0.032 | 0 | 3.8% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | Will Avengers: Doomsday be the top grossing movie of 2026? | $0.029 | 0 | 0.6% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |

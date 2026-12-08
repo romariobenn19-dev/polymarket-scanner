@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-626.4 hours, 2026-11-12 16:57:15 → 2026-12-08 19:18:57 UTC, budget $100
+626.9 hours, 2026-11-12 16:57:15 → 2026-12-08 19:49:33 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+16.44 |
+| Rewards earned | $+16.47 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.04 |
-| **Net result** | **$+7.40** (+7.4%) |
+| **Net result** | **$+7.43** (+7.4%) |
 | At this rate, per day | $+0.28 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -86,6 +86,7 @@
 | Will Nate Sheppard be the 2026 D1 Rushing Yards Leader? | $0.035 | 0 | 5.9% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.034 | 0 | 8.1% |
 | Next Claude Opus (5.6+) released by December 14, 2026? | $0.033 | 0 | 3.1% |
+| Israel x Iran ceasefire continues through January 31, 2027? | $0.033 | 0 | 3.9% |
 | Will the Central Bank of Chile make no change to the monetary policy r | $0.033 | 0 | 2.9% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.031 | 0 | 0.8% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |

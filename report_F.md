@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-628.1 hours, 2026-11-12 15:14:49 → 2026-12-08 19:18:58 UTC, budget $50
+628.6 hours, 2026-11-12 15:14:49 → 2026-12-08 19:49:46 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+3.25 |
+| Rewards earned | $+3.31 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+1.80** (+3.6%) |
+| **Net result** | **$+1.86** (+3.7%) |
 | At this rate, per day | $+0.07 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -19,9 +19,9 @@
 | Will it be confirmed that a software or configuration error caused the | $0.303 | 2 | 6.5% |
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.242 | 0 | 4.4% |
 | AI lab announces Riemann Hypothesis solution next? | $0.149 | 0 | 2.7% |
+| Will a Meta AI model reach 1515 Overall Arena Score by March 31, 2027? | $0.119 | 0 | 7.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.113 | 0 | 2.9% |
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Re | $0.097 | 2 | 4.1% |
-| Will a Meta AI model reach 1515 Overall Arena Score by March 31, 2027? | $0.092 | 0 | 8.9% |
 | Russian missile or drone impact in an EU country by December 31, 2026? | $0.089 | 0 | 5.4% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.080 | 0 | 6.2% |
 | Will Luka Doncic lead the NBA in three-pointers made per game in 2026- | $0.079 | 0 | 8.4% |
@@ -47,6 +47,7 @@
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
+| Israel x Iran ceasefire continues through January 31, 2027? | $0.033 | 0 | 3.8% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.031 | 0 | 0.8% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
 | Will Anyone's Legend win LPL 2027 Split 1? | $0.027 | 0 | 3.0% |
