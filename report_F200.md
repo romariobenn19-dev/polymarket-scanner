@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-612.5 hours, 2026-11-12 16:57:15 → 2026-12-08 05:29:33 UTC, budget $200
+613.0 hours, 2026-11-12 16:57:15 → 2026-12-08 05:59:49 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+26.90 |
+| Rewards earned | $+26.95 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.89 |
-| **Net result** | **$+17.00** (+8.5%) |
+| **Net result** | **$+17.06** (+8.5%) |
 | At this rate, per day | $+0.67 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -61,16 +61,17 @@
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.7% |
 | Will China blockade Taiwan by December 31, 2027? | $0.139 | 2 | 4.2% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.134 | 0 | 3.7% |
+| Anthropic announces its own chip before 2028? | $0.128 | 0 | 1.5% |
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.125 | 0 | 1.6% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.113 | 0 | 0.4% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
-| Anthropic announces its own chip before 2028? | $0.103 | 0 | 1.6% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.102 | 0 | 4.1% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
 | GTA VI Online released by June 30, 2027? | $0.097 | 0 | 0.5% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.088 | 0 | 1.5% |
+| Will an AI lab announce another Millennium Prize solution by December  | $0.087 | 0 | 1.3% |
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.087 | 0 | 2.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.084 | 0 | 1.9% |
@@ -88,7 +89,6 @@
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
 | Taylor Swift pregnant before 2028? | $0.064 | 0 | 1.6% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
-| Will an AI lab announce another Millennium Prize solution by December  | $0.060 | 0 | 1.1% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
@@ -122,6 +122,7 @@
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
+| Ilhan Omar arrested by June 30, 2027? | $0.001 | 0 | 2.8% |
 
 116 times it pulled its orders for safety (fast move or other makers leaving).
 

@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-331.6 hours, 2026-11-24 09:52:24 → 2026-12-08 05:29:32 UTC, budget $500
+332.1 hours, 2026-11-24 09:52:24 → 2026-12-08 05:59:52 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+33.00 |
+| Rewards earned | $+33.09 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-18.62 |
-| **Net result** | **$+14.38** (+2.9%) |
-| At this rate, per day | $+1.04 |
+| **Net result** | **$+14.47** (+2.9%) |
+| At this rate, per day | $+1.05 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -17,9 +17,9 @@
 | Will the Iranian regime fall before 2028? | $2.908 | 2 | 3.4% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $1.516 | 0 | 0.9% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $1.517 | 0 | 0.9% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.068 | 0 | 1.6% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.084 | 0 | 1.6% |
 | JD Vance Republican nomination odds leader on March 31? | $1.063 | 0 | 1.9% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $1.018 | 0 | 0.6% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.968 | 2 | 3.2% |
@@ -30,9 +30,9 @@
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.678 | 0 | 5.4% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.634 | 0 | 1.9% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
+| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.553 | 0 | 0.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.551 | 0 | 0.7% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
-| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.529 | 0 | 0.8% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.430 | 0 | 0.6% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.426 | 0 | 0.5% |
 | Netanyahu out by December 13, 2026? | $0.425 | 0 | 1.2% |
@@ -66,6 +66,7 @@
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
+| Anthropic announces its own chip before 2028? | $0.128 | 0 | 1.5% |
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.124 | 0 | 1.6% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.122 | 0 | 3.4% |
 | Will Nebius default before 2028? | $0.122 | 0 | 1.2% |
@@ -78,7 +79,6 @@
 | Will TIME's Person of the Year for 2026 be a woman? | $0.107 | 0 | 2.6% |
 | Will Applied Digital default before 2028? | $0.106 | 0 | 1.3% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
-| Anthropic announces its own chip before 2028? | $0.102 | 0 | 1.6% |
 | Next Grok Model (4.8+) released by December 22, 2026? | $0.098 | 0 | 4.7% |
 | Taylor Swift pregnant before 2028? | $0.093 | 0 | 2.3% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
@@ -104,6 +104,7 @@
 | Will Magdalena Andersson be the next Prime Minister of Sweden? | $0.051 | 0 | 1.2% |
 | Will Hy4 debut at a score of at least 1440 by June 30, 2027? | $0.051 | 0 | 4.1% |
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | $0.051 | 0 | 0.6% |
+| Will an AI lab announce another Millennium Prize solution by December  | $0.050 | 0 | 2.7% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.050 | 0 | 0.5% |
 | Anthropic announces it has achieved AGI before 2028? | $0.048 | 0 | 2.3% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.047 | 0 | 1.4% |
@@ -120,11 +121,11 @@
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
-| Will an AI lab announce another Millennium Prize solution by December  | $0.023 | 0 | 2.4% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
 | Russia x Ukraine energy ceasefire agreement by June 30, 2027? | $0.015 | 0 | 1.4% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
+| Ilhan Omar arrested by June 30, 2027? | $0.001 | 0 | 2.8% |
 
 130 times it pulled its orders for safety (fast move or other makers leaving).
 

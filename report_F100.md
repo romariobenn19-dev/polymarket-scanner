@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-612.5 hours, 2026-11-12 16:57:15 → 2026-12-08 05:29:42 UTC, budget $100
+613.0 hours, 2026-11-12 16:57:15 → 2026-12-08 06:00:04 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+16.26 |
+| Rewards earned | $+16.28 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.04 |
-| **Net result** | **$+7.22** (+7.2%) |
+| **Net result** | **$+7.24** (+7.2%) |
 | At this rate, per day | $+0.28 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -39,10 +39,10 @@
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.142 | 0 | 4.5% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
+| Anthropic announces its own chip before 2028? | $0.130 | 0 | 1.5% |
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.107 | 0 | 4.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
-| Anthropic announces its own chip before 2028? | $0.103 | 0 | 1.6% |
 | Next Grok Model (4.8+) released by December 22, 2026? | $0.097 | 0 | 4.7% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.097 | 0 | 2.7% |
 | JD Vance Republican nomination odds leader on March 31? | $0.091 | 0 | 2.8% |
