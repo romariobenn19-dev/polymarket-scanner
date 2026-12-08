@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-629.4 hours, 2026-11-12 16:57:15 → 2026-12-08 22:21:01 UTC, budget $200
+629.9 hours, 2026-11-12 16:57:15 → 2026-12-08 22:51:07 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+27.55 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-11.39 |
-| **Net result** | **$+16.16** (+8.1%) |
-| At this rate, per day | $+0.62 |
-| Still holding (at midpoint) | $4.30 |
+| Rewards earned | $+27.58 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-11.49 |
+| **Net result** | **$+16.09** (+8.0%) |
+| At this rate, per day | $+0.61 |
+| Still holding (at midpoint) | $4.20 |
 
 ## Markets quoted
 
@@ -26,7 +26,7 @@
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.626 | 0 | 0.8% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.610 | 0 | 2.0% |
-| Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.553 | 0 | 7.1% |
+| Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.560 | 0 | 7.1% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.433 | 0 | 1.4% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.416 | 0 | 2.6% |
@@ -71,6 +71,7 @@
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.102 | 0 | 4.1% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
 | GTA VI Online released by June 30, 2027? | $0.097 | 0 | 0.5% |
+| Israel x Iran ceasefire continues through December 31, 2027? | $0.094 | 0 | 3.7% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.088 | 0 | 1.5% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.087 | 0 | 1.3% |
@@ -87,7 +88,6 @@
 | Next Claude Opus (5.6+) released by December 31, 2026? | $0.072 | 0 | 3.8% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.071 | 0 | 5.6% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
-| Israel x Iran ceasefire continues through December 31, 2027? | $0.069 | 0 | 4.0% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.068 | 0 | 5.8% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
 | Taylor Swift pregnant before 2028? | $0.064 | 0 | 1.6% |
@@ -130,7 +130,7 @@
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.002 | 0 | 0.0% |
 
-119 times it pulled its orders for safety (fast move or other makers leaving).
+123 times it pulled its orders for safety (fast move or other makers leaving).
 
 27 paper fills (price moved through our order).
 

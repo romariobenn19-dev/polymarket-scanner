@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-631.1 hours, 2026-11-12 15:14:49 → 2026-12-08 22:21:11 UTC, budget $50
+631.6 hours, 2026-11-12 15:14:49 → 2026-12-08 22:51:26 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+3.47 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-2.95 |
-| **Net result** | **$+0.52** (+1.0%) |
+| Rewards earned | $+3.49 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-3.05 |
+| **Net result** | **$+0.44** (+0.9%) |
 | At this rate, per day | $+0.02 |
-| Still holding (at midpoint) | $4.30 |
+| Still holding (at midpoint) | $4.20 |
 
 ## Markets quoted
 
@@ -54,6 +54,7 @@
 | Will Anyone's Legend win LPL 2027 Split 1? | $0.027 | 0 | 3.0% |
 | Next Claude Opus (5.6+) released by December 15, 2026? | $0.019 | 0 | 1.8% |
 | Netanyahu out by June 30, 2027? | $0.019 | 0 | 5.5% |
+| Israel x Iran ceasefire continues through December 31, 2027? | $0.019 | 0 | 2.1% |
 | Will no next Israeli Minister of Interior be appointed by February 28, | $0.018 | 0 | 2.2% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.016 | 0 | 2.2% |
@@ -61,9 +62,8 @@
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
-| Israel x Iran ceasefire continues through December 31, 2027? | $0.001 | 0 | 1.7% |
 
-37 times it pulled its orders for safety (fast move or other makers leaving).
+38 times it pulled its orders for safety (fast move or other makers leaving).
 
 5 paper fills (price moved through our order).
 
