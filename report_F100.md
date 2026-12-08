@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-630.4 hours, 2026-11-12 16:57:15 → 2026-12-08 23:21:37 UTC, budget $100
+630.9 hours, 2026-11-12 16:57:15 → 2026-12-08 23:49:03 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+16.86 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-10.94 |
-| **Net result** | **$+5.92** (+5.9%) |
+| Rewards earned | $+16.89 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-10.84 |
+| **Net result** | **$+6.05** (+6.0%) |
 | At this rate, per day | $+0.23 |
-| Still holding (at midpoint) | $3.90 |
+| Still holding (at midpoint) | $4.00 |
 
 ## Markets quoted
 
@@ -37,9 +37,9 @@
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.175 | 2 | 1.0% |
+| Israel x Iran ceasefire continues through January 31, 2027? | $0.165 | 0 | 4.0% |
 | Will the Bank of England make no change to the Bank Rate at the Februa | $0.152 | 0 | 5.3% |
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
-| Israel x Iran ceasefire continues through January 31, 2027? | $0.145 | 0 | 4.3% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.142 | 0 | 4.5% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
@@ -107,9 +107,9 @@
 | Next Claude Opus (5.6+) released by December 15, 2026? | $0.019 | 0 | 1.8% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
+| Pedro Sánchez out as PM of Spain by January 22, 2027? | $0.014 | 0 | 0.7% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
-| Pedro Sánchez out as PM of Spain by January 22, 2027? | $0.001 | 0 | 0.7% |
 
 106 times it pulled its orders for safety (fast move or other makers leaving).
 

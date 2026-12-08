@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-630.4 hours, 2026-11-12 16:57:15 → 2026-12-08 23:21:22 UTC, budget $200
+630.9 hours, 2026-11-12 16:57:15 → 2026-12-08 23:48:53 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+27.60 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-11.79 |
-| **Net result** | **$+15.81** (+7.9%) |
-| At this rate, per day | $+0.60 |
-| Still holding (at midpoint) | $3.90 |
+| Rewards earned | $+27.66 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-11.69 |
+| **Net result** | **$+15.97** (+8.0%) |
+| At this rate, per day | $+0.61 |
+| Still holding (at midpoint) | $4.00 |
 
 ## Markets quoted
 
@@ -53,6 +53,7 @@
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.180 | 0 | 1.5% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.176 | 2 | 1.0% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
+| Israel x Iran ceasefire continues through January 31, 2027? | $0.164 | 0 | 4.0% |
 | Will the Bank of England make no change to the Bank Rate at the Februa | $0.160 | 0 | 5.5% |
 | Next Claude Opus (5.6+) released by November 30, 2026? | $0.160 | 0 | 2.6% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.154 | 0 | 3.5% |
@@ -60,7 +61,6 @@
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.150 | 0 | 6.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
-| Israel x Iran ceasefire continues through January 31, 2027? | $0.144 | 0 | 4.3% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.7% |
 | Will China blockade Taiwan by December 31, 2027? | $0.139 | 2 | 4.2% |
 | Anthropic announces its own chip before 2028? | $0.128 | 0 | 1.5% |
@@ -110,6 +110,7 @@
 | Will Javokhir Sindarov win on 2026-12-07 at FIDE World Chess Champions | $0.042 | 0 | 1.6% |
 | Will the Xi and Takaichi handshake last 6–10 seconds during the summit | $0.041 | 0 | 1.8% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
+| Pedro Sánchez out as PM of Spain by January 22, 2027? | $0.039 | 0 | 2.0% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
 | AI labs announce 1 Millennium solution in 2026? | $0.035 | 0 | 0.5% |
 | Will Take-Two report between 30 million and 33 million GTA VI units so | $0.034 | 0 | 1.9% |
@@ -128,7 +129,6 @@
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
-| Pedro Sánchez out as PM of Spain by January 22, 2027? | $0.002 | 0 | 2.1% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.002 | 0 | 0.0% |
 
 125 times it pulled its orders for safety (fast move or other makers leaving).
