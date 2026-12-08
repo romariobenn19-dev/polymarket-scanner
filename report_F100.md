@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-627.4 hours, 2026-11-12 16:57:15 → 2026-12-08 20:19:54 UTC, budget $100
+627.9 hours, 2026-11-12 16:57:15 → 2026-12-08 20:50:16 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+16.50 |
+| Rewards earned | $+16.55 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.04 |
-| **Net result** | **$+7.46** (+7.5%) |
+| **Net result** | **$+7.51** (+7.5%) |
 | At this rate, per day | $+0.29 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -42,6 +42,7 @@
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.118 | 0 | 2.6% |
+| Israel x Iran ceasefire continues through January 31, 2027? | $0.108 | 0 | 4.2% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.107 | 0 | 4.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
 | Next Grok Model (4.8+) released by December 22, 2026? | $0.097 | 0 | 4.7% |
@@ -62,7 +63,6 @@
 | Will Riyadh airport be closed by December 15, 2026? | $0.065 | 0 | 15.7% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.059 | 0 | 0.7% |
-| Israel x Iran ceasefire continues through January 31, 2027? | $0.059 | 0 | 3.5% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.056 | 0 | 3.7% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |

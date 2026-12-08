@@ -1,4 +1,4 @@
-# Paper test comparison (2026-12-08 20:20 UTC)
+# Paper test comparison (2026-12-08 20:50 UTC)
 
 Same live order books, no real orders. A uses $50; F runs with $50, $100, $200 and $500.
 
@@ -6,15 +6,15 @@ Same live order books, no real orders. A uses $50; F runs with $50, $100, $200 a
 |---|---|---|---|---|
 | What it does | Version 2 as is: both sides, halfway out | E + realistic fills, $1 payout floor, adjusted midpoint, 1 market per event, exit ramp, minute-level risk | Version F with $100 | Version F with $200 |
 | Budget | $50 | $50 | $100 | $200 |
-| Hours running | 205.4 | 205.3 | 203.6 | 203.7 |
-| Rewards (estimated) | $+1.34 | $+3.35 | $+16.50 | $+27.24 |
+| Hours running | 205.9 | 205.8 | 204.1 | 204.2 |
+| Rewards (estimated) | $+1.34 | $+3.40 | $+16.55 | $+27.31 |
 | Rewards Polymarket would pay ($1+/market/day) | $+0.00 | $+0.00 | $+1.73 | $+1.73 |
 | Gain/loss on shares | $+21.11 | $-1.45 | $-9.04 | $-9.89 |
-| **Net result** | **$+22.45** | **$+1.91** | **$+7.46** | **$+17.35** |
-| Net per day (at this pace) | $+2.62 | $+0.22 | $+0.88 | $+2.04 |
+| **Net result** | **$+22.45** | **$+1.96** | **$+7.51** | **$+17.42** |
+| Net per day (at this pace) | $+2.62 | $+0.23 | $+0.88 | $+2.05 |
 | Worst point | $-4.40 | $-1.29 | $-5.59 | $-6.60 |
 | Fills | 5 | 4 | 20 | 26 |
-| Safety pauses | 9132 | 36 | 103 | 116 |
+| Safety pauses | 9174 | 36 | 103 | 116 |
 
 - **A** markets: Will Joe Henley win The Voice: Season 30?; Will Diable play for Bilibili Gaming in 2027?; Jensen Huang admits to another affair by December 31?; Next Gemini Flash Model (3.9+) released by December 31, 2026; Will Anthropic be the second-best AI lab at the end of Novem; Will the next Fable model (5.2+) debut at a score of at leas; Will Anthropic raise between $75B and $85B in its IPO?; Will Anthropic have the best Math AI model at the end of Jan; Will Anthropic raise between $65B and $75B in its IPO?; Will NVIDIA's next CEO be an internal candidate?; Will Ian Buck be the next CEO of NVIDIA?; Will the D66–VVD–CDA Dutch coalition break in 2026?; Belgium snap election called by December 31?; Jensen Huang admits to another affair with a woman by Decemb; Will Jensen Huang rejoin NVIDIA by December 31, 2027?; Will 3 Jensen Huang affairs be reported by December 31?; Will Lady Gaga appear at the 2026 NFL Christmas Day halftime; Next Russia-Ukraine senior diplomatic meeting by November 30; Will Jensen Huang publicly testify before Congress by Decemb; Next Russia-Ukraine-EU Trilateral Diplomatic Meeting by Dece; Will Jensen Huang publicly testify before Congress by June 3
 - **F** markets: Tom Holland as Spider-Man?; Will "End of Beginning – Djo" be the top song for 2026?; Will Anthropic raise between $65B and $75B in its IPO?; Will the Ornn RTX 5090 Index be at least $0.75 on November 3; Will HoneyMad finish GTA VI by December 1?; Will HoneyMad finish GTA VI by November 28?; Will Z.ai be the third-best Chinese AI company at the end of; Howard Lutnick out as Secretary of Commerce by March 31, 202; Will it be confirmed that a software or configuration error ; Will Donald Trump post 80-99 Truth Social posts from Novembe; Will Nicolás Maduro be sentenced to no prison time?; Will Putin and Zelenskyy not meet by December 31, 2027?; Will Gemini Krypton debut in the top 3 of the Text Arena lea; 17 or fewer votes for Chris Van Hollen for Senate Democratic; Will Alibaba have the best Chinese AI model at the end of No; Will AI solve the Riemann Hypothesis in 2026?; Will Darius Acuff Jr. win the 2026-27 NBA Rookie of the Year; Will "GTA VI: The Album" first week sales be at least 150k?; Will Russia capture Rai-Oleksandrivka by December 31?; Will Nscale IPO by December 31, 2027?; Netanyahu out by June 30, 2027?; Will Google be the best AI lab on January 15, 2027?; Will the total domestic gross for "The Hunger Games: Sunrise; Claude 6 released by March 31, 2027?; Will Riyadh airport be closed by December 15, 2026?; Russian missile or drone impact in an EU country by December; Will no listed leader be out before 2027?; Will Drake be the second most streamed artist for 2026?; Will the ECB make no change to the deposit facility rate at ; AI lab announces Riemann Hypothesis solution in 2026?; AI lab announces Riemann Hypothesis solution next?; Will the next Qwen Max model (3.9+) debut at a score of at l; Will CDU win the most seats in the 2027 Schleswig-Holstein p; Will Benjamin Netanyahu be the next leader out before 2027?; Will the next Russia-Ukraine senior diplomatic meeting take ; Netanyahu out by December 13, 2026?; Will Jalen Brunson be TIME's Athlete of the Year for 2026?; Next Astra Model (6.3+) released by December 31, 2026?; Will no next Israeli Minister of Interior be appointed by Fe; Next Claude Opus (5.6+) released by December 31, 2026?; Will Hy4 debut at a score of at least 1440 by June 30, 2027?; Will Luka Doncic lead the NBA in three-pointers made per gam; Will Gina Hinojosa be TIME Person of the Year 2026?; Will Anyone's Legend win LPL 2027 Split 1?; Next Claude Opus (5.6+) released by December 15, 2026?; Will a Meta AI model reach 1515 Overall Arena Score by March; Israel x Iran ceasefire continues through January 31, 2027?
