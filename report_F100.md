@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-628.9 hours, 2026-11-12 16:57:15 → 2026-12-08 21:50:44 UTC, budget $100
+629.4 hours, 2026-11-12 16:57:15 → 2026-12-08 22:21:01 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+16.67 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-10.64 |
-| **Net result** | **$+6.03** (+6.0%) |
-| At this rate, per day | $+0.23 |
-| Still holding (at midpoint) | $4.20 |
+| Rewards earned | $+16.77 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-10.54 |
+| **Net result** | **$+6.23** (+6.2%) |
+| At this rate, per day | $+0.24 |
+| Still holding (at midpoint) | $4.30 |
 
 ## Markets quoted
 
@@ -37,6 +37,7 @@
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.175 | 2 | 1.0% |
+| Will the Bank of England make no change to the Bank Rate at the Februa | $0.152 | 0 | 5.3% |
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
 | Israel x Iran ceasefire continues through January 31, 2027? | $0.143 | 0 | 4.3% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.142 | 0 | 4.5% |
@@ -57,12 +58,11 @@
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.070 | 0 | 3.6% |
+| Israel x Iran ceasefire continues through December 31, 2027? | $0.069 | 0 | 4.0% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
-| Israel x Iran ceasefire continues through December 31, 2027? | $0.067 | 0 | 4.0% |
 | Next Claude Opus (5.6+) released by December 31, 2026? | $0.066 | 0 | 3.5% |
 | Will Riyadh airport be closed by December 15, 2026? | $0.065 | 0 | 15.7% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
-| Will the Bank of England make no change to the Bank Rate at the Februa | $0.060 | 0 | 3.4% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.059 | 0 | 0.7% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.056 | 0 | 3.7% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
@@ -108,8 +108,9 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
+| Will the total domestic gross for "The Hunger Games: Sunrise on the Re | $0.002 | 0 | 5.0% |
 
-104 times it pulled its orders for safety (fast move or other makers leaving).
+105 times it pulled its orders for safety (fast move or other makers leaving).
 
 21 paper fills (price moved through our order).
 

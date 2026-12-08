@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-628.9 hours, 2026-11-12 16:57:15 → 2026-12-08 21:50:37 UTC, budget $200
+629.4 hours, 2026-11-12 16:57:15 → 2026-12-08 22:21:01 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+27.45 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-11.49 |
-| **Net result** | **$+15.95** (+8.0%) |
-| At this rate, per day | $+0.61 |
-| Still holding (at midpoint) | $4.20 |
+| Rewards earned | $+27.55 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-11.39 |
+| **Net result** | **$+16.16** (+8.1%) |
+| At this rate, per day | $+0.62 |
+| Still holding (at midpoint) | $4.30 |
 
 ## Markets quoted
 
@@ -53,6 +53,7 @@
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.180 | 0 | 1.5% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.176 | 2 | 1.0% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
+| Will the Bank of England make no change to the Bank Rate at the Februa | $0.160 | 0 | 5.5% |
 | Next Claude Opus (5.6+) released by November 30, 2026? | $0.160 | 0 | 2.6% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.154 | 0 | 3.5% |
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.153 | 0 | 2.9% |
@@ -86,12 +87,11 @@
 | Next Claude Opus (5.6+) released by December 31, 2026? | $0.072 | 0 | 3.8% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.071 | 0 | 5.6% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
-| Israel x Iran ceasefire continues through December 31, 2027? | $0.068 | 0 | 4.1% |
+| Israel x Iran ceasefire continues through December 31, 2027? | $0.069 | 0 | 4.0% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.068 | 0 | 5.8% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
 | Taylor Swift pregnant before 2028? | $0.064 | 0 | 1.6% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
-| Will the Bank of England make no change to the Bank Rate at the Februa | $0.059 | 0 | 3.4% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
@@ -130,7 +130,7 @@
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.002 | 0 | 0.0% |
 
-117 times it pulled its orders for safety (fast move or other makers leaving).
+119 times it pulled its orders for safety (fast move or other makers leaving).
 
 27 paper fills (price moved through our order).
 
