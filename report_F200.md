@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-629.9 hours, 2026-11-12 16:57:15 → 2026-12-08 22:51:07 UTC, budget $200
+630.4 hours, 2026-11-12 16:57:15 → 2026-12-08 23:21:22 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+27.58 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-11.49 |
-| **Net result** | **$+16.09** (+8.0%) |
-| At this rate, per day | $+0.61 |
-| Still holding (at midpoint) | $4.20 |
+| Rewards earned | $+27.60 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-11.79 |
+| **Net result** | **$+15.81** (+7.9%) |
+| At this rate, per day | $+0.60 |
+| Still holding (at midpoint) | $3.90 |
 
 ## Markets quoted
 
@@ -60,18 +60,18 @@
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.150 | 0 | 6.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
-| Israel x Iran ceasefire continues through January 31, 2027? | $0.143 | 0 | 4.3% |
+| Israel x Iran ceasefire continues through January 31, 2027? | $0.144 | 0 | 4.3% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.7% |
 | Will China blockade Taiwan by December 31, 2027? | $0.139 | 2 | 4.2% |
 | Anthropic announces its own chip before 2028? | $0.128 | 0 | 1.5% |
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.125 | 0 | 1.6% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.113 | 0 | 0.4% |
+| Israel x Iran ceasefire continues through December 31, 2027? | $0.112 | 0 | 3.3% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.102 | 0 | 4.1% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
 | GTA VI Online released by June 30, 2027? | $0.097 | 0 | 0.5% |
-| Israel x Iran ceasefire continues through December 31, 2027? | $0.094 | 0 | 3.7% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.088 | 0 | 1.5% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.087 | 0 | 1.3% |
@@ -128,9 +128,10 @@
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
+| Pedro Sánchez out as PM of Spain by January 22, 2027? | $0.002 | 0 | 2.1% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.002 | 0 | 0.0% |
 
-123 times it pulled its orders for safety (fast move or other makers leaving).
+125 times it pulled its orders for safety (fast move or other makers leaving).
 
 27 paper fills (price moved through our order).
 

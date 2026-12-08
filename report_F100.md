@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-629.9 hours, 2026-11-12 16:57:15 → 2026-12-08 22:51:19 UTC, budget $100
+630.4 hours, 2026-11-12 16:57:15 → 2026-12-08 23:21:37 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+16.82 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-10.64 |
-| **Net result** | **$+6.18** (+6.2%) |
-| At this rate, per day | $+0.24 |
-| Still holding (at midpoint) | $4.20 |
+| Rewards earned | $+16.86 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-10.94 |
+| **Net result** | **$+5.92** (+5.9%) |
+| At this rate, per day | $+0.23 |
+| Still holding (at midpoint) | $3.90 |
 
 ## Markets quoted
 
@@ -39,15 +39,15 @@
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.175 | 2 | 1.0% |
 | Will the Bank of England make no change to the Bank Rate at the Februa | $0.152 | 0 | 5.3% |
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
-| Israel x Iran ceasefire continues through January 31, 2027? | $0.143 | 0 | 4.3% |
+| Israel x Iran ceasefire continues through January 31, 2027? | $0.145 | 0 | 4.3% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.142 | 0 | 4.5% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.118 | 0 | 2.6% |
+| Israel x Iran ceasefire continues through December 31, 2027? | $0.111 | 0 | 3.3% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.107 | 0 | 4.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
 | Next Grok Model (4.8+) released by December 22, 2026? | $0.097 | 0 | 4.7% |
-| Israel x Iran ceasefire continues through December 31, 2027? | $0.093 | 0 | 3.6% |
 | JD Vance Republican nomination odds leader on March 31? | $0.091 | 0 | 2.8% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.087 | 0 | 1.7% |
@@ -71,6 +71,7 @@
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.053 | 0 | 2.5% |
 | Will Hy4 debut at a score of at least 1440 by June 30, 2027? | $0.051 | 0 | 4.0% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.050 | 0 | 3.2% |
+| Will the total domestic gross for "The Hunger Games: Sunrise on the Re | $0.046 | 0 | 2.9% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.045 | 0 | 3.6% |
 | Will it be confirmed that a software or configuration error caused the | $0.044 | 0 | 2.3% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.044 | 0 | 0.3% |
@@ -89,7 +90,6 @@
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.034 | 0 | 8.1% |
 | Next Claude Opus (5.6+) released by December 14, 2026? | $0.033 | 0 | 3.1% |
 | Will the Central Bank of Chile make no change to the monetary policy r | $0.033 | 0 | 2.9% |
-| Will the total domestic gross for "The Hunger Games: Sunrise on the Re | $0.031 | 0 | 3.7% |
 | Will The Odyssey be the #1 searched movie on Google this year? | $0.031 | 1 | 1.1% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.031 | 0 | 0.8% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
@@ -109,6 +109,7 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
+| Pedro Sánchez out as PM of Spain by January 22, 2027? | $0.001 | 0 | 0.7% |
 
 106 times it pulled its orders for safety (fast move or other makers leaving).
 
