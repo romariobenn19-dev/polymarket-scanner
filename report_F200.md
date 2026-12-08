@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-613.5 hours, 2026-11-12 16:57:15 → 2026-12-08 06:30:13 UTC, budget $200
+614.1 hours, 2026-11-12 16:57:15 → 2026-12-08 07:00:33 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+26.97 |
+| Rewards earned | $+27.00 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.89 |
-| **Net result** | **$+17.08** (+8.5%) |
+| **Net result** | **$+17.10** (+8.6%) |
 | At this rate, per day | $+0.67 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -25,7 +25,7 @@
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.626 | 0 | 0.8% |
-| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.569 | 0 | 2.0% |
+| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.572 | 0 | 2.0% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.553 | 0 | 7.1% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.433 | 0 | 1.4% |
@@ -60,7 +60,7 @@
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.7% |
 | Will China blockade Taiwan by December 31, 2027? | $0.139 | 2 | 4.2% |
-| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.134 | 0 | 3.7% |
+| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.137 | 0 | 3.7% |
 | Anthropic announces its own chip before 2028? | $0.128 | 0 | 1.5% |
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.125 | 0 | 1.6% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
@@ -103,6 +103,7 @@
 | Will the RSA-1024 challenge number be factored by March 31, 2027? | $0.045 | 0 | 4.4% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.043 | 0 | 2.5% |
 | US x Iran effective ceasefire continues through January 15, 2027? | $0.043 | 0 | 3.4% |
+| Ilhan Omar arrested by June 30, 2027? | $0.042 | 0 | 2.0% |
 | Will Javokhir Sindarov win on 2026-12-07 at FIDE World Chess Champions | $0.042 | 0 | 1.6% |
 | Will the Xi and Takaichi handshake last 6–10 seconds during the summit | $0.041 | 0 | 1.8% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
@@ -116,7 +117,6 @@
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |
 | Will the RSA-1024 challenge number be factored by December 31, 2027? | $0.026 | 0 | 2.5% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
-| Ilhan Omar arrested by June 30, 2027? | $0.024 | 0 | 2.2% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.2% |

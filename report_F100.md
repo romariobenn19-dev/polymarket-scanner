@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-613.6 hours, 2026-11-12 16:57:15 → 2026-12-08 06:30:17 UTC, budget $100
+614.1 hours, 2026-11-12 16:57:15 → 2026-12-08 07:00:36 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+16.32 |
+| Rewards earned | $+16.35 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.04 |
-| **Net result** | **$+7.28** (+7.3%) |
-| At this rate, per day | $+0.28 |
+| **Net result** | **$+7.31** (+7.3%) |
+| At this rate, per day | $+0.29 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -33,18 +33,18 @@
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.241 | 0 | 1.0% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.200 | 2 | 7.7% |
+| Anthropic announces its own chip before 2028? | $0.197 | 0 | 1.6% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.175 | 2 | 1.0% |
-| Anthropic announces its own chip before 2028? | $0.164 | 0 | 1.5% |
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.142 | 0 | 4.5% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.107 | 0 | 4.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
+| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.100 | 0 | 2.7% |
 | Next Grok Model (4.8+) released by December 22, 2026? | $0.097 | 0 | 4.7% |
-| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.097 | 0 | 2.7% |
 | JD Vance Republican nomination odds leader on March 31? | $0.091 | 0 | 2.8% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.087 | 0 | 1.7% |
