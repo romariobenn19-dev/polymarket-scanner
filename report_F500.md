@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-347.0 hours, 2026-11-24 09:52:24 → 2026-12-08 20:50:12 UTC, budget $500
+347.5 hours, 2026-11-24 09:52:24 → 2026-12-08 21:20:18 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+33.80 |
+| Rewards earned | $+33.86 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-18.62 |
-| **Net result** | **$+15.18** (+3.0%) |
+| **Net result** | **$+15.24** (+3.0%) |
 | At this rate, per day | $+1.05 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -33,8 +33,8 @@
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.551 | 0 | 0.7% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
+| Howard Lutnick out as Secretary of Commerce by December 31? | $0.463 | 0 | 0.6% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.451 | 0 | 0.5% |
-| Howard Lutnick out as Secretary of Commerce by December 31? | $0.451 | 0 | 0.6% |
 | Netanyahu out by December 13, 2026? | $0.425 | 0 | 1.2% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.425 | 0 | 1.4% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.391 | 0 | 3.8% |
@@ -42,7 +42,7 @@
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.362 | 2 | 1.3% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
-| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.341 | 0 | 1.7% |
+| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.342 | 0 | 1.7% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.336 | 0 | 3.8% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.299 | 0 | 4.3% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
@@ -63,14 +63,15 @@
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.161 | 2 | 3.7% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
 | Anthropic announces its own chip before 2028? | $0.154 | 0 | 1.5% |
+| Israel x Iran ceasefire continues through January 31, 2027? | $0.143 | 0 | 4.2% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.6% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
+| Will Take-Two report between 30 million and 33 million GTA VI units so | $0.135 | 0 | 2.5% |
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.124 | 0 | 1.6% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.122 | 0 | 3.4% |
 | Will Nebius default before 2028? | $0.122 | 0 | 1.2% |
-| Will Take-Two report between 30 million and 33 million GTA VI units so | $0.120 | 0 | 2.7% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.120 | 0 | 1.6% |
 | Will Annie Andrews be TIME Person of the Year 2026? | $0.120 | 0 | 1.0% |
 | Will Anthropic's valuation hit (HIGH) $1.6T by December 31? | $0.119 | 0 | 2.8% |
@@ -78,7 +79,6 @@
 | Jon Ossoff 2028 presidential odds leader on December 31? | $0.109 | 0 | 1.8% |
 | Will the RSA-1024 challenge number be factored by March 31, 2027? | $0.108 | 0 | 3.6% |
 | Will TIME's Person of the Year for 2026 be a woman? | $0.107 | 0 | 2.6% |
-| Israel x Iran ceasefire continues through January 31, 2027? | $0.107 | 0 | 4.2% |
 | Will Applied Digital default before 2028? | $0.106 | 0 | 1.3% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | Next Grok Model (4.8+) released by December 22, 2026? | $0.098 | 0 | 4.7% |
@@ -130,6 +130,8 @@
 | Russia x Ukraine energy ceasefire agreement by June 30, 2027? | $0.015 | 0 | 1.4% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
+| Will The Odyssey be the #1 searched movie on Google this year? | $0.002 | 0 | 1.9% |
+| Will the Bank of England make no change to the Bank Rate at the Februa | $0.001 | 0 | 1.9% |
 
 130 times it pulled its orders for safety (fast move or other makers leaving).
 

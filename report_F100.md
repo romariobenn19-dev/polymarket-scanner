@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-627.9 hours, 2026-11-12 16:57:15 → 2026-12-08 20:50:16 UTC, budget $100
+628.4 hours, 2026-11-12 16:57:15 → 2026-12-08 21:20:27 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+16.55 |
+| Rewards earned | $+16.59 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.04 |
-| **Net result** | **$+7.51** (+7.5%) |
+| **Net result** | **$+7.55** (+7.5%) |
 | At this rate, per day | $+0.29 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -38,11 +38,11 @@
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.175 | 2 | 1.0% |
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
+| Israel x Iran ceasefire continues through January 31, 2027? | $0.143 | 0 | 4.3% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.142 | 0 | 4.5% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.118 | 0 | 2.6% |
-| Israel x Iran ceasefire continues through January 31, 2027? | $0.108 | 0 | 4.2% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.107 | 0 | 4.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
 | Next Grok Model (4.8+) released by December 22, 2026? | $0.097 | 0 | 4.7% |
@@ -106,6 +106,8 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
+| Will The Odyssey be the #1 searched movie on Google this year? | $0.002 | 0 | 1.9% |
+| Will the Bank of England make no change to the Bank Rate at the Februa | $0.001 | 0 | 1.9% |
 
 103 times it pulled its orders for safety (fast move or other makers leaving).
 

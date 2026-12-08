@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-627.9 hours, 2026-11-12 16:57:15 → 2026-12-08 20:50:12 UTC, budget $200
+628.4 hours, 2026-11-12 16:57:15 → 2026-12-08 21:20:19 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+27.31 |
+| Rewards earned | $+27.36 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.89 |
-| **Net result** | **$+17.42** (+8.7%) |
+| **Net result** | **$+17.47** (+8.7%) |
 | At this rate, per day | $+0.67 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -59,13 +59,13 @@
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.150 | 0 | 6.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
+| Israel x Iran ceasefire continues through January 31, 2027? | $0.143 | 0 | 4.3% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.7% |
 | Will China blockade Taiwan by December 31, 2027? | $0.139 | 2 | 4.2% |
 | Anthropic announces its own chip before 2028? | $0.128 | 0 | 1.5% |
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.125 | 0 | 1.6% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.113 | 0 | 0.4% |
-| Israel x Iran ceasefire continues through January 31, 2027? | $0.107 | 0 | 4.2% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.102 | 0 | 4.1% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
@@ -111,6 +111,7 @@
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
 | AI labs announce 1 Millennium solution in 2026? | $0.035 | 0 | 0.5% |
+| Will Take-Two report between 30 million and 33 million GTA VI units so | $0.034 | 0 | 1.9% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 8.0% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
@@ -120,13 +121,14 @@
 | Will the RSA-1024 challenge number be factored by December 31, 2027? | $0.026 | 0 | 2.5% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
-| Will Take-Two report between 30 million and 33 million GTA VI units so | $0.021 | 0 | 2.3% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.2% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.002 | 0 | 0.0% |
+| Will The Odyssey be the #1 searched movie on Google this year? | $0.001 | 0 | 1.8% |
+| Will the Bank of England make no change to the Bank Rate at the Februa | $0.001 | 0 | 1.9% |
 
 116 times it pulled its orders for safety (fast move or other makers leaving).
 

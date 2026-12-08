@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-629.6 hours, 2026-11-12 15:14:49 → 2026-12-08 20:50:19 UTC, budget $50
+630.1 hours, 2026-11-12 15:14:49 → 2026-12-08 21:20:36 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+3.40 |
+| Rewards earned | $+3.44 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+1.96** (+3.9%) |
-| At this rate, per day | $+0.07 |
+| **Net result** | **$+1.99** (+4.0%) |
+| At this rate, per day | $+0.08 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -19,9 +19,9 @@
 | Will it be confirmed that a software or configuration error caused the | $0.303 | 2 | 6.5% |
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.242 | 0 | 4.4% |
 | AI lab announces Riemann Hypothesis solution next? | $0.149 | 0 | 2.7% |
+| Israel x Iran ceasefire continues through January 31, 2027? | $0.143 | 0 | 4.3% |
 | Will a Meta AI model reach 1515 Overall Arena Score by March 31, 2027? | $0.139 | 0 | 6.7% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.113 | 0 | 2.9% |
-| Israel x Iran ceasefire continues through January 31, 2027? | $0.108 | 0 | 4.2% |
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Re | $0.097 | 2 | 4.1% |
 | Russian missile or drone impact in an EU country by December 31, 2026? | $0.089 | 0 | 5.4% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.080 | 0 | 6.2% |
@@ -60,6 +60,7 @@
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
+| Will The Odyssey be the #1 searched movie on Google this year? | $0.003 | 0 | 2.3% |
 
 36 times it pulled its orders for safety (fast move or other makers leaving).
 
