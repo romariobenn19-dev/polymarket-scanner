@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-596.6 hours, 2026-11-12 16:57:15 → 2026-12-07 13:33:11 UTC, budget $100
+609.5 hours, 2026-11-12 16:57:15 → 2026-12-08 02:28:00 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+16.11 |
+| Rewards earned | $+16.12 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.04 |
-| **Net result** | **$+7.07** (+7.1%) |
+| **Net result** | **$+7.08** (+7.1%) |
 | At this rate, per day | $+0.28 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -98,6 +98,7 @@
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.023 | 0 | 1.6% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
+| Will Anyone's Legend win LPL 2027 Split 1? | $0.015 | 0 | 3.5% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |

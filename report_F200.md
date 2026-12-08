@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-596.6 hours, 2026-11-12 16:57:15 → 2026-12-07 13:33:11 UTC, budget $200
+609.5 hours, 2026-11-12 16:57:15 → 2026-12-08 02:28:04 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+26.58 |
+| Rewards earned | $+26.61 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.89 |
-| **Net result** | **$+16.69** (+8.3%) |
-| At this rate, per day | $+0.67 |
+| **Net result** | **$+16.72** (+8.4%) |
+| At this rate, per day | $+0.66 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -57,11 +57,11 @@
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.150 | 0 | 6.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
+| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.145 | 0 | 0.7% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.7% |
 | Will China blockade Taiwan by December 31, 2027? | $0.139 | 2 | 4.2% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.134 | 0 | 3.7% |
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.125 | 0 | 1.6% |
-| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.120 | 0 | 0.7% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.113 | 0 | 0.4% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |

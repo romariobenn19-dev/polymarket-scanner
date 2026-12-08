@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-315.7 hours, 2026-11-24 09:52:24 → 2026-12-07 13:33:12 UTC, budget $500
+328.6 hours, 2026-11-24 09:52:24 → 2026-12-08 02:27:53 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+32.39 |
+| Rewards earned | $+32.46 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-18.62 |
-| **Net result** | **$+13.77** (+2.8%) |
-| At this rate, per day | $+1.05 |
+| **Net result** | **$+13.84** (+2.8%) |
+| At this rate, per day | $+1.01 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -20,8 +20,8 @@
 | Will 4 Jensen Huang affairs be reported by December 31? | $1.516 | 0 | 0.9% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | JD Vance Republican nomination odds leader on March 31? | $1.063 | 0 | 1.9% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.029 | 0 | 1.6% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $1.018 | 0 | 0.6% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.006 | 0 | 1.6% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.968 | 2 | 3.2% |
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.931 | 0 | 2.4% |
@@ -41,10 +41,10 @@
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.362 | 2 | 1.3% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.341 | 0 | 1.7% |
+| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.338 | 0 | 0.8% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.329 | 0 | 3.8% |
-| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.313 | 0 | 0.8% |
+| Howard Lutnick out as Secretary of Commerce by December 31? | $0.311 | 0 | 0.6% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.299 | 0 | 4.3% |
-| Howard Lutnick out as Secretary of Commerce by December 31? | $0.291 | 0 | 0.6% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.280 | 0 | 3.6% |
@@ -124,7 +124,7 @@
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
 
-128 times it pulled its orders for safety (fast move or other makers leaving).
+129 times it pulled its orders for safety (fast move or other makers leaving).
 
 32 paper fills (price moved through our order).
 
