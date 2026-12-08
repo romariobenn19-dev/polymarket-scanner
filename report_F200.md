@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-610.5 hours, 2026-11-12 16:57:15 → 2026-12-08 03:28:29 UTC, budget $200
+611.0 hours, 2026-11-12 16:57:15 → 2026-12-08 03:58:43 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+26.67 |
+| Rewards earned | $+26.70 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.89 |
-| **Net result** | **$+16.78** (+8.4%) |
+| **Net result** | **$+16.81** (+8.4%) |
 | At this rate, per day | $+0.66 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -44,10 +44,10 @@
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.242 | 0 | 4.4% |
+| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.240 | 0 | 0.8% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.224 | 0 | 2.8% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.220 | 0 | 2.2% |
 | JD Vance Republican nomination odds leader on March 31? | $0.209 | 0 | 2.6% |
-| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.206 | 0 | 0.7% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.204 | 0 | 4.0% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.181 | 2 | 3.9% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.180 | 0 | 1.5% |
@@ -122,7 +122,7 @@
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 
-115 times it pulled its orders for safety (fast move or other makers leaving).
+116 times it pulled its orders for safety (fast move or other makers leaving).
 
 26 paper fills (price moved through our order).
 
