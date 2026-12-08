@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-628.4 hours, 2026-11-12 16:57:15 → 2026-12-08 21:20:27 UTC, budget $100
+628.9 hours, 2026-11-12 16:57:15 → 2026-12-08 21:50:44 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+16.59 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-9.04 |
-| **Net result** | **$+7.55** (+7.5%) |
-| At this rate, per day | $+0.29 |
-| Still holding (at midpoint) | $0.00 |
+| Rewards earned | $+16.67 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-10.64 |
+| **Net result** | **$+6.03** (+6.0%) |
+| At this rate, per day | $+0.23 |
+| Still holding (at midpoint) | $4.20 |
 
 ## Markets quoted
 
@@ -62,6 +62,7 @@
 | Next Claude Opus (5.6+) released by December 31, 2026? | $0.066 | 0 | 3.5% |
 | Will Riyadh airport be closed by December 15, 2026? | $0.065 | 0 | 15.7% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
+| Will the Bank of England make no change to the Bank Rate at the Februa | $0.060 | 0 | 3.4% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.059 | 0 | 0.7% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.056 | 0 | 3.7% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
@@ -88,6 +89,7 @@
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.034 | 0 | 8.1% |
 | Next Claude Opus (5.6+) released by December 14, 2026? | $0.033 | 0 | 3.1% |
 | Will the Central Bank of Chile make no change to the monetary policy r | $0.033 | 0 | 2.9% |
+| Will The Odyssey be the #1 searched movie on Google this year? | $0.031 | 1 | 1.1% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.031 | 0 | 0.8% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.029 | 0 | 1.3% |
@@ -106,11 +108,9 @@
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
-| Will The Odyssey be the #1 searched movie on Google this year? | $0.002 | 0 | 1.9% |
-| Will the Bank of England make no change to the Bank Rate at the Februa | $0.001 | 0 | 1.9% |
 
-103 times it pulled its orders for safety (fast move or other makers leaving).
+104 times it pulled its orders for safety (fast move or other makers leaving).
 
-20 paper fills (price moved through our order).
+21 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._

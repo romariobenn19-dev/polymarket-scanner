@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-628.4 hours, 2026-11-12 16:57:15 → 2026-12-08 21:20:19 UTC, budget $200
+628.9 hours, 2026-11-12 16:57:15 → 2026-12-08 21:50:37 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+27.36 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-9.89 |
-| **Net result** | **$+17.47** (+8.7%) |
-| At this rate, per day | $+0.67 |
-| Still holding (at midpoint) | $0.00 |
+| Rewards earned | $+27.45 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-11.49 |
+| **Net result** | **$+15.95** (+8.0%) |
+| At this rate, per day | $+0.61 |
+| Still holding (at midpoint) | $4.20 |
 
 ## Markets quoted
 
@@ -91,6 +91,7 @@
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
 | Taylor Swift pregnant before 2028? | $0.064 | 0 | 1.6% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
+| Will the Bank of England make no change to the Bank Rate at the Februa | $0.059 | 0 | 3.4% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
@@ -114,6 +115,7 @@
 | Will Take-Two report between 30 million and 33 million GTA VI units so | $0.034 | 0 | 1.9% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 8.0% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
+| Will The Odyssey be the #1 searched movie on Google this year? | $0.030 | 1 | 1.1% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
@@ -127,11 +129,9 @@
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.002 | 0 | 0.0% |
-| Will The Odyssey be the #1 searched movie on Google this year? | $0.001 | 0 | 1.8% |
-| Will the Bank of England make no change to the Bank Rate at the Februa | $0.001 | 0 | 1.9% |
 
-116 times it pulled its orders for safety (fast move or other makers leaving).
+117 times it pulled its orders for safety (fast move or other makers leaving).
 
-26 paper fills (price moved through our order).
+27 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._

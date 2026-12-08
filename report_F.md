@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-630.1 hours, 2026-11-12 15:14:49 → 2026-12-08 21:20:36 UTC, budget $50
+630.6 hours, 2026-11-12 15:14:49 → 2026-12-08 21:50:52 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+3.44 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+1.99** (+4.0%) |
-| At this rate, per day | $+0.08 |
-| Still holding (at midpoint) | $0.00 |
+| Rewards earned | $+3.47 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-3.05 |
+| **Net result** | **$+0.42** (+0.8%) |
+| At this rate, per day | $+0.02 |
+| Still holding (at midpoint) | $4.20 |
 
 ## Markets quoted
 
@@ -48,6 +48,7 @@
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
+| Will The Odyssey be the #1 searched movie on Google this year? | $0.032 | 1 | 1.1% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.031 | 0 | 0.8% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
 | Will Anyone's Legend win LPL 2027 Split 1? | $0.027 | 0 | 3.0% |
@@ -60,10 +61,9 @@
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
-| Will The Odyssey be the #1 searched movie on Google this year? | $0.003 | 0 | 2.3% |
 
-36 times it pulled its orders for safety (fast move or other makers leaving).
+37 times it pulled its orders for safety (fast move or other makers leaving).
 
-4 paper fills (price moved through our order).
+5 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._

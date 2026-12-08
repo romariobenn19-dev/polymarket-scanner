@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-347.5 hours, 2026-11-24 09:52:24 → 2026-12-08 21:20:18 UTC, budget $500
+348.0 hours, 2026-11-24 09:52:24 → 2026-12-08 21:50:37 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+33.86 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $-18.62 |
-| **Net result** | **$+15.24** (+3.0%) |
-| At this rate, per day | $+1.05 |
-| Still holding (at midpoint) | $0.00 |
+| Rewards earned | $+34.04 |
+| Gain/loss on shares bought and sold (valued at midpoint) | $-20.22 |
+| **Net result** | **$+13.82** (+2.8%) |
+| At this rate, per day | $+0.95 |
+| Still holding (at midpoint) | $4.20 |
 
 ## Markets quoted
 
@@ -40,9 +40,9 @@
 | Will Predict.fun launch a token by December 31, 2026? | $0.391 | 0 | 3.8% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
+| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.363 | 0 | 1.6% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.362 | 2 | 1.3% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
-| Will Gina Hinojosa be TIME Person of the Year 2026? | $0.342 | 0 | 1.7% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.336 | 0 | 3.8% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.299 | 0 | 4.3% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
@@ -58,16 +58,16 @@
 | Will China blockade Taiwan by December 31, 2027? | $0.199 | 0 | 5.7% |
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.199 | 2 | 7.4% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
+| Will Take-Two report between 30 million and 33 million GTA VI units so | $0.184 | 0 | 2.9% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.180 | 0 | 1.1% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.161 | 2 | 3.7% |
+| Israel x Iran ceasefire continues through January 31, 2027? | $0.160 | 0 | 3.8% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
 | Anthropic announces its own chip before 2028? | $0.154 | 0 | 1.5% |
-| Israel x Iran ceasefire continues through January 31, 2027? | $0.143 | 0 | 4.2% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.6% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
-| Will Take-Two report between 30 million and 33 million GTA VI units so | $0.135 | 0 | 2.5% |
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.124 | 0 | 1.6% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.122 | 0 | 3.4% |
@@ -93,6 +93,7 @@
 | Will the next Claude Opus model (5.6+) debut at a score of at least 15 | $0.068 | 0 | 5.4% |
 | Israel x Iran ceasefire continues through December 31, 2027? | $0.067 | 0 | 4.0% |
 | Israel x Iran ceasefire continues through December 31? | $0.061 | 0 | 0.9% |
+| Will the Bank of England make no change to the Bank Rate at the Februa | $0.059 | 0 | 3.4% |
 | Will USD be between 3.0M and 3.5M Iranian rials on December 31? | $0.059 | 0 | 4.9% |
 | Will Donald Trump post 60-79 Truth Social posts from December 4 to Dec | $0.059 | 0 | 5.5% |
 | Netanyahu out by June 30, 2027? | $0.058 | 0 | 1.9% |
@@ -119,6 +120,7 @@
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 7.9% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
+| Will The Odyssey be the #1 searched movie on Google this year? | $0.030 | 1 | 1.1% |
 | Will Avengers: Doomsday be the top grossing movie of 2026? | $0.029 | 0 | 0.6% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
@@ -130,11 +132,9 @@
 | Russia x Ukraine energy ceasefire agreement by June 30, 2027? | $0.015 | 0 | 1.4% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
-| Will The Odyssey be the #1 searched movie on Google this year? | $0.002 | 0 | 1.9% |
-| Will the Bank of England make no change to the Bank Rate at the Februa | $0.001 | 0 | 1.9% |
 
-130 times it pulled its orders for safety (fast move or other makers leaving).
+131 times it pulled its orders for safety (fast move or other makers leaving).
 
-32 paper fills (price moved through our order).
+33 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._

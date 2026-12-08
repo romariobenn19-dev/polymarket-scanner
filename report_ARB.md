@@ -1,13 +1,13 @@
 # Sum-to-one gaps (watch only, no trades)
 
-247 scans over 428.3 hours. A gap = buying 5 shares of every outcome costs under $0.99.
+248 scans over 428.8 hours. A gap = buying 5 shares of every outcome costs under $0.99.
 
 **Different markets with a gap: 20. Of those, settling within 14 days and not open to new outcomes: 3.**
 
 | Market | Outcomes | Best cost | Profit | Days to end | Yearly | New outcomes possible | Times seen |
 |---|---|---|---|---|---|---|---|
 | Bank of England Decision in April? | 5 | $0.866 | 13.4% | 143 | 44% | yes | 6 |
-| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 388 | 6% | yes | 71 |
+| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 388 | 6% | yes | 72 |
 | Maduro Prison Time? | 5 | $0.940 | 6.0% | 392 | 6% | no | 25 |
 | South Africa Annual Inflation 2026 | 10 | $0.942 | 5.8% | 46 | 52% | no | 17 |
 | Where will the next Russia-Ukraine senior diplomatic me | 29 | $0.942 | 5.8% | 388 | 6% | no | 12 |
@@ -21,9 +21,9 @@
 | China Annual Inflation 2026 | 9 | $0.955 | 4.5% | 50 | 39% | no | 10 |
 | Apple’s Market Cap end of 2026? | 7 | $0.960 | 4.0% | 35 | 53% | no | 7 |
 | Will AOC announce a run for Senate or President before  | 3 | $0.961 | 3.9% | 397 | 4% | yes | 12 |
+| Which coalition will form the next Israeli government? | 22 | $0.961 | 3.9% | 388 | 4% | no | 8 |
 | Kamala Harris 2028 election exact outcome? | 4 | $0.965 | 3.5% | 717 | 2% | no | 13 |
 | Pete Buttigieg 2028 election exact outcome? | 4 | $0.966 | 3.4% | 716 | 2% | no | 12 |
-| Which coalition will form the next Israeli government? | 22 | $0.969 | 3.1% | 390 | 3% | no | 7 |
 | Bank of Israel Decision in January? | 5 | $0.973 | 2.7% | 44 | 26% | no | 1 |
 | Japan Core-Core CPI YoY in 2026 | 6 | $0.973 | 2.7% | 129 | 8% | no | 12 |
 
