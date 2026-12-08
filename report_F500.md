@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-332.1 hours, 2026-11-24 09:52:24 → 2026-12-08 05:59:52 UTC, budget $500
+332.6 hours, 2026-11-24 09:52:24 → 2026-12-08 06:30:16 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+33.09 |
+| Rewards earned | $+33.19 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-18.62 |
-| **Net result** | **$+14.47** (+2.9%) |
+| **Net result** | **$+14.56** (+2.9%) |
 | At this rate, per day | $+1.05 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -17,7 +17,7 @@
 | Will the Iranian regime fall before 2028? | $2.908 | 2 | 3.4% |
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
-| Will 4 Jensen Huang affairs be reported by December 31? | $1.517 | 0 | 0.9% |
+| Will 4 Jensen Huang affairs be reported by December 31? | $1.544 | 0 | 0.9% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.084 | 0 | 1.6% |
 | JD Vance Republican nomination odds leader on March 31? | $1.063 | 0 | 1.9% |
@@ -29,8 +29,8 @@
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.768 | 0 | 3.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.678 | 0 | 5.4% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.634 | 0 | 1.9% |
+| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.594 | 0 | 0.8% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
-| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.553 | 0 | 0.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.551 | 0 | 0.7% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.430 | 0 | 0.6% |
@@ -119,13 +119,13 @@
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
+| Ilhan Omar arrested by June 30, 2027? | $0.024 | 0 | 2.2% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
 | Russia x Ukraine energy ceasefire agreement by June 30, 2027? | $0.015 | 0 | 1.4% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
-| Ilhan Omar arrested by June 30, 2027? | $0.001 | 0 | 2.8% |
 
 130 times it pulled its orders for safety (fast move or other makers leaving).
 

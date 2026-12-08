@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-613.0 hours, 2026-11-12 16:57:15 → 2026-12-08 05:59:49 UTC, budget $200
+613.5 hours, 2026-11-12 16:57:15 → 2026-12-08 06:30:13 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+26.95 |
+| Rewards earned | $+26.97 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.89 |
-| **Net result** | **$+17.06** (+8.5%) |
+| **Net result** | **$+17.08** (+8.5%) |
 | At this rate, per day | $+0.67 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -116,13 +116,13 @@
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |
 | Will the RSA-1024 challenge number be factored by December 31, 2027? | $0.026 | 0 | 2.5% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
+| Ilhan Omar arrested by June 30, 2027? | $0.024 | 0 | 2.2% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.2% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
-| Ilhan Omar arrested by June 30, 2027? | $0.001 | 0 | 2.8% |
 
 116 times it pulled its orders for safety (fast move or other makers leaving).
 
