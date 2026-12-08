@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-614.1 hours, 2026-11-12 16:57:15 → 2026-12-08 07:00:33 UTC, budget $200
+614.5 hours, 2026-11-12 16:57:15 → 2026-12-08 07:28:00 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+27.00 |
+| Rewards earned | $+27.05 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.89 |
-| **Net result** | **$+17.10** (+8.6%) |
+| **Net result** | **$+17.16** (+8.6%) |
 | At this rate, per day | $+0.67 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -25,7 +25,7 @@
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.626 | 0 | 0.8% |
-| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.572 | 0 | 2.0% |
+| Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.610 | 0 | 2.0% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.553 | 0 | 7.1% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.433 | 0 | 1.4% |
@@ -54,13 +54,13 @@
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.176 | 2 | 1.0% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Next Claude Opus (5.6+) released by November 30, 2026? | $0.160 | 0 | 2.6% |
+| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.154 | 0 | 3.5% |
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.153 | 0 | 2.9% |
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.150 | 0 | 6.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
 | Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.7% |
 | Will China blockade Taiwan by December 31, 2027? | $0.139 | 2 | 4.2% |
-| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.137 | 0 | 3.7% |
 | Anthropic announces its own chip before 2028? | $0.128 | 0 | 1.5% |
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.125 | 0 | 1.6% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |

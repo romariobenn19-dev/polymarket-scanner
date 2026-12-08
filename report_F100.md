@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-614.1 hours, 2026-11-12 16:57:15 → 2026-12-08 07:00:36 UTC, budget $100
+614.5 hours, 2026-11-12 16:57:15 → 2026-12-08 07:27:52 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+16.35 |
+| Rewards earned | $+16.37 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.04 |
-| **Net result** | **$+7.31** (+7.3%) |
+| **Net result** | **$+7.33** (+7.3%) |
 | At this rate, per day | $+0.29 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -41,9 +41,9 @@
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.142 | 0 | 4.5% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
+| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.118 | 0 | 2.6% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.107 | 0 | 4.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
-| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.100 | 0 | 2.7% |
 | Next Grok Model (4.8+) released by December 22, 2026? | $0.097 | 0 | 4.7% |
 | JD Vance Republican nomination odds leader on March 31? | $0.091 | 0 | 2.8% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
