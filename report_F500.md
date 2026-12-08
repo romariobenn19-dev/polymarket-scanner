@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-329.1 hours, 2026-11-24 09:52:24 → 2026-12-08 02:57:56 UTC, budget $500
+329.6 hours, 2026-11-24 09:52:24 → 2026-12-08 03:28:29 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+32.52 |
+| Rewards earned | $+32.59 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-18.62 |
-| **Net result** | **$+13.90** (+2.8%) |
-| At this rate, per day | $+1.01 |
+| **Net result** | **$+13.96** (+2.8%) |
+| At this rate, per day | $+1.02 |
 | Still holding (at midpoint) | $0.00 |
 
 ## Markets quoted
@@ -35,15 +35,15 @@
 | Will AI solve the Riemann Hypothesis in 2026? | $0.426 | 0 | 0.5% |
 | Netanyahu out by December 13, 2026? | $0.425 | 0 | 1.2% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.425 | 0 | 1.4% |
+| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.400 | 0 | 0.8% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.391 | 0 | 3.8% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.381 | 0 | 2.5% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
-| Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.364 | 0 | 0.8% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.362 | 2 | 1.3% |
+| Howard Lutnick out as Secretary of Commerce by December 31? | $0.358 | 0 | 0.6% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.341 | 0 | 1.7% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.329 | 0 | 3.8% |
-| Howard Lutnick out as Secretary of Commerce by December 31? | $0.328 | 0 | 0.6% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.299 | 0 | 4.3% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |

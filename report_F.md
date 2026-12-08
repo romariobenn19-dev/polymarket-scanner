@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-611.7 hours, 2026-11-12 15:14:49 → 2026-12-08 02:57:56 UTC, budget $50
+612.2 hours, 2026-11-12 15:14:49 → 2026-12-08 03:28:47 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+3.13 |
+| Rewards earned | $+3.14 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-1.45 |
-| **Net result** | **$+1.69** (+3.4%) |
+| **Net result** | **$+1.70** (+3.4%) |
 | At this rate, per day | $+0.07 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -55,6 +55,7 @@
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.016 | 0 | 2.2% |
 | Will Google be the best AI lab on January 15, 2027? | $0.014 | 0 | 8.3% |
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
+| Next Claude Opus (5.6+) released by December 15, 2026? | $0.010 | 0 | 1.8% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
 
