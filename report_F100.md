@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-625.9 hours, 2026-11-12 16:57:15 → 2026-12-08 18:49:00 UTC, budget $100
+626.4 hours, 2026-11-12 16:57:15 → 2026-12-08 19:18:57 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+16.40 |
+| Rewards earned | $+16.44 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-9.04 |
-| **Net result** | **$+7.36** (+7.4%) |
+| **Net result** | **$+7.40** (+7.4%) |
 | At this rate, per day | $+0.28 |
 | Still holding (at midpoint) | $0.00 |
 
@@ -57,6 +57,7 @@
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.070 | 0 | 3.6% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
+| Israel x Iran ceasefire continues through December 31, 2027? | $0.067 | 0 | 4.0% |
 | Next Claude Opus (5.6+) released by December 31, 2026? | $0.066 | 0 | 3.5% |
 | Will Riyadh airport be closed by December 15, 2026? | $0.065 | 0 | 15.7% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
@@ -86,7 +87,6 @@
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.034 | 0 | 8.1% |
 | Next Claude Opus (5.6+) released by December 14, 2026? | $0.033 | 0 | 3.1% |
 | Will the Central Bank of Chile make no change to the monetary policy r | $0.033 | 0 | 2.9% |
-| Israel x Iran ceasefire continues through December 31, 2027? | $0.032 | 0 | 3.8% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.031 | 0 | 0.8% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.029 | 0 | 1.3% |
