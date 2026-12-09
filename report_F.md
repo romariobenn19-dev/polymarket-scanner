@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-648.1 hours, 2026-11-12 15:14:49 → 2026-12-09 15:18:34 UTC, budget $50
+648.6 hours, 2026-11-12 15:14:49 → 2026-12-09 15:48:51 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+3.65 |
+| Rewards earned | $+3.68 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.25 |
-| **Net result** | **$+0.41** (+0.8%) |
+| **Net result** | **$+0.43** (+0.9%) |
 | At this rate, per day | $+0.02 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -52,6 +52,7 @@
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
 | Will The Odyssey be the #1 searched movie on Google this year? | $0.032 | 1 | 1.1% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.031 | 0 | 0.8% |
+| Jensen Huang publicly testifies before Congress again by January 31, 2 | $0.030 | 0 | 3.4% |
 | Israel x Iran ceasefire continues through December 31, 2027? | $0.029 | 0 | 1.8% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
 | Will Anyone's Legend win LPL 2027 Split 1? | $0.027 | 0 | 3.0% |
@@ -64,7 +65,6 @@
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
-| Jensen Huang publicly testifies before Congress again by January 31, 2 | $0.002 | 0 | 4.1% |
 
 38 times it pulled its orders for safety (fast move or other makers leaving).
 

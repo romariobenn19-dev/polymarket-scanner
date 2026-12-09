@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-646.4 hours, 2026-11-12 16:57:15 → 2026-12-09 15:18:18 UTC, budget $100
+646.9 hours, 2026-11-12 16:57:15 → 2026-12-09 15:48:35 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+17.20 |
+| Rewards earned | $+17.26 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-10.84 |
-| **Net result** | **$+6.36** (+6.4%) |
+| **Net result** | **$+6.42** (+6.4%) |
 | At this rate, per day | $+0.24 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -85,6 +85,7 @@
 | Will Morgan Wallen be the Billboard #1 top artist in 2026? | $0.041 | 0 | 2.1% |
 | Callum Turner announced as next James Bond? | $0.040 | 0 | 4.9% |
 | Will Chovy win Worlds 2026 Finals MVP? | $0.038 | 0 | 5.5% |
+| Will Discord not IPO by December 31, 2027? | $0.037 | 0 | 3.4% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.036 | 0 | 1.6% |
 | Will Nate Sheppard be the 2026 D1 Rushing Yards Leader? | $0.035 | 0 | 5.9% |
@@ -93,6 +94,7 @@
 | Will the Central Bank of Chile make no change to the monetary policy r | $0.033 | 0 | 2.9% |
 | Will The Odyssey be the #1 searched movie on Google this year? | $0.031 | 1 | 1.1% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.031 | 0 | 0.8% |
+| Jensen Huang publicly testifies before Congress again by January 31, 2 | $0.030 | 0 | 3.4% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.029 | 0 | 1.3% |
 | Will Rockstar release GTA VI on PC in January 2027 (ET)? | $0.029 | 0 | 5.5% |
@@ -112,8 +114,6 @@
 | Taylor Swift pregnant before 2027? | $0.010 | 0 | 1.6% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
-| Will Discord not IPO by December 31, 2027? | $0.001 | 0 | 3.9% |
-| Jensen Huang publicly testifies before Congress again by January 31, 2 | $0.001 | 0 | 4.1% |
 
 113 times it pulled its orders for safety (fast move or other makers leaving).
 
