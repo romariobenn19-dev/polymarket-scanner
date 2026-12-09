@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-630.9 hours, 2026-11-12 16:57:15 → 2026-12-08 23:48:53 UTC, budget $200
+642.8 hours, 2026-11-12 16:57:15 → 2026-12-09 11:46:32 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+27.66 |
+| Rewards earned | $+27.72 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-11.69 |
-| **Net result** | **$+15.97** (+8.0%) |
-| At this rate, per day | $+0.61 |
+| **Net result** | **$+16.03** (+8.0%) |
+| At this rate, per day | $+0.60 |
 | Still holding (at midpoint) | $4.00 |
 
 ## Markets quoted
@@ -44,9 +44,9 @@
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
+| Will Elon Musk post 1400+ tweets in December 2026? | $0.250 | 0 | 2.2% |
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.242 | 0 | 4.4% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.224 | 0 | 2.8% |
-| Will Elon Musk post 1400+ tweets in December 2026? | $0.220 | 0 | 2.2% |
 | JD Vance Republican nomination odds leader on March 31? | $0.209 | 0 | 2.6% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.204 | 0 | 4.0% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.181 | 2 | 3.9% |
@@ -118,6 +118,7 @@
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
 | Will The Odyssey be the #1 searched movie on Google this year? | $0.030 | 1 | 1.1% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
+| Will a single person become TIME's 2026 Person of the Year? | $0.029 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |
@@ -131,7 +132,7 @@
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.002 | 0 | 0.0% |
 
-125 times it pulled its orders for safety (fast move or other makers leaving).
+126 times it pulled its orders for safety (fast move or other makers leaving).
 
 27 paper fills (price moved through our order).
 

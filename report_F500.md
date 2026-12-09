@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-349.9 hours, 2026-11-24 09:52:24 → 2026-12-08 23:48:53 UTC, budget $500
+361.9 hours, 2026-11-24 09:52:24 → 2026-12-09 11:46:44 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+34.82 |
+| Rewards earned | $+34.95 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-21.22 |
-| **Net result** | **$+13.59** (+2.7%) |
-| At this rate, per day | $+0.93 |
+| **Net result** | **$+13.72** (+2.7%) |
+| At this rate, per day | $+0.91 |
 | Still holding (at midpoint) | $4.00 |
 
 ## Markets quoted
@@ -26,9 +26,9 @@
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.931 | 0 | 2.4% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.881 | 2 | 3.9% |
-| Will Elon Musk post 1400+ tweets in December 2026? | $0.823 | 2 | 2.1% |
+| Will Elon Musk post 1400+ tweets in December 2026? | $0.841 | 2 | 2.1% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.729 | 0 | 5.3% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.707 | 0 | 0.8% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.678 | 0 | 5.4% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.677 | 0 | 2.0% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.551 | 0 | 0.7% |
@@ -49,10 +49,10 @@
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.280 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.278 | 0 | 4.9% |
+| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.266 | 0 | 2.8% |
 | Will Take-Two report between 30 million and 33 million GTA VI units so | $0.264 | 0 | 3.3% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.240 | 2 | 1.9% |
-| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.234 | 0 | 2.8% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.203 | 0 | 4.0% |
 | Will the Ornn H200 Index be at least $6.50 on December 31, 2026? | $0.203 | 0 | 4.7% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
@@ -124,6 +124,7 @@
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | Will The Odyssey be the #1 searched movie on Google this year? | $0.030 | 1 | 1.1% |
 | Will Avengers: Doomsday be the top grossing movie of 2026? | $0.029 | 0 | 0.6% |
+| Will a single person become TIME's 2026 Person of the Year? | $0.029 | 0 | 1.4% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
