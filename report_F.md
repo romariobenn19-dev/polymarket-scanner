@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-648.6 hours, 2026-11-12 15:14:49 → 2026-12-09 15:48:51 UTC, budget $50
+649.1 hours, 2026-11-12 15:14:49 → 2026-12-09 16:19:07 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+3.68 |
+| Rewards earned | $+3.70 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.25 |
-| **Net result** | **$+0.43** (+0.9%) |
+| **Net result** | **$+0.46** (+0.9%) |
 | At this rate, per day | $+0.02 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -38,6 +38,7 @@
 | 17 or fewer votes for Chris Van Hollen for Senate Democratic Leader? | $0.054 | 0 | 10.0% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.053 | 0 | 1.4% |
 | Will no listed leader be out before 2027? | $0.053 | 0 | 3.7% |
+| Jensen Huang publicly testifies before Congress again by January 31, 2 | $0.053 | 0 | 3.1% |
 | Will Hy4 debut at a score of at least 1440 by June 30, 2027? | $0.051 | 0 | 4.1% |
 | Will Hou Yu-ih win the KMT nomination to contest the 2028 Taiwanese pr | $0.047 | 0 | 4.9% |
 | Will Darius Acuff Jr. win the 2026-27 NBA Rookie of the Year? | $0.047 | 0 | 13.7% |
@@ -52,7 +53,6 @@
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
 | Will The Odyssey be the #1 searched movie on Google this year? | $0.032 | 1 | 1.1% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.031 | 0 | 0.8% |
-| Jensen Huang publicly testifies before Congress again by January 31, 2 | $0.030 | 0 | 3.4% |
 | Israel x Iran ceasefire continues through December 31, 2027? | $0.029 | 0 | 1.8% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
 | Will Anyone's Legend win LPL 2027 Split 1? | $0.027 | 0 | 3.0% |
@@ -65,6 +65,7 @@
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
+| Cloudflare warning finding revealed as Anthropic's by March 31? | $0.003 | 0 | 6.9% |
 
 38 times it pulled its orders for safety (fast move or other makers leaving).
 

@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-646.9 hours, 2026-11-12 16:57:15 → 2026-12-09 15:48:35 UTC, budget $100
+647.4 hours, 2026-11-12 16:57:15 → 2026-12-09 16:18:52 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+17.26 |
+| Rewards earned | $+17.32 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-10.84 |
-| **Net result** | **$+6.42** (+6.4%) |
+| **Net result** | **$+6.48** (+6.5%) |
 | At this rate, per day | $+0.24 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -57,6 +57,7 @@
 | Will Luka Doncic lead the NBA in three-pointers made per game in 2026- | $0.079 | 0 | 8.5% |
 | Jack Lowden announced as next James Bond? | $0.077 | 0 | 2.6% |
 | Will the Central Bank of Chile make no change to the monetary policy r | $0.077 | 0 | 3.4% |
+| Will Discord not IPO by December 31, 2027? | $0.074 | 0 | 3.6% |
 | AI lab announces Riemann Hypothesis solution next? | $0.074 | 2 | 1.7% |
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
@@ -71,6 +72,7 @@
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.055 | 0 | 1.1% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.053 | 0 | 2.5% |
+| Jensen Huang publicly testifies before Congress again by January 31, 2 | $0.053 | 0 | 3.1% |
 | Will Hy4 debut at a score of at least 1440 by June 30, 2027? | $0.051 | 0 | 4.0% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.050 | 0 | 3.2% |
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Re | $0.046 | 0 | 2.9% |
@@ -85,7 +87,6 @@
 | Will Morgan Wallen be the Billboard #1 top artist in 2026? | $0.041 | 0 | 2.1% |
 | Callum Turner announced as next James Bond? | $0.040 | 0 | 4.9% |
 | Will Chovy win Worlds 2026 Finals MVP? | $0.038 | 0 | 5.5% |
-| Will Discord not IPO by December 31, 2027? | $0.037 | 0 | 3.4% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.036 | 0 | 1.6% |
 | Will Nate Sheppard be the 2026 D1 Rushing Yards Leader? | $0.035 | 0 | 5.9% |
@@ -94,7 +95,6 @@
 | Will the Central Bank of Chile make no change to the monetary policy r | $0.033 | 0 | 2.9% |
 | Will The Odyssey be the #1 searched movie on Google this year? | $0.031 | 1 | 1.1% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.031 | 0 | 0.8% |
-| Jensen Huang publicly testifies before Congress again by January 31, 2 | $0.030 | 0 | 3.4% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.029 | 0 | 1.3% |
 | Will Rockstar release GTA VI on PC in January 2027 (ET)? | $0.029 | 0 | 5.5% |
@@ -114,6 +114,7 @@
 | Taylor Swift pregnant before 2027? | $0.010 | 0 | 1.6% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
+| Cuban regime falls by December 31, 2027? | $0.001 | 0 | 1.3% |
 
 113 times it pulled its orders for safety (fast move or other makers leaving).
 

@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-646.9 hours, 2026-11-12 16:57:15 → 2026-12-09 15:48:38 UTC, budget $200
+647.4 hours, 2026-11-12 16:57:15 → 2026-12-09 16:18:44 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+28.20 |
+| Rewards earned | $+28.27 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-11.69 |
-| **Net result** | **$+16.51** (+8.3%) |
+| **Net result** | **$+16.58** (+8.3%) |
 | At this rate, per day | $+0.61 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -61,7 +61,7 @@
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.150 | 0 | 6.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
-| Cuban regime falls by December 31, 2027? | $0.140 | 0 | 2.7% |
+| Cuban regime falls by December 31, 2027? | $0.141 | 0 | 2.7% |
 | Will China blockade Taiwan by December 31, 2027? | $0.139 | 2 | 4.2% |
 | Anthropic announces its own chip before 2028? | $0.128 | 0 | 1.5% |
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.125 | 0 | 1.6% |
@@ -88,7 +88,9 @@
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
 | Next Claude Opus (5.6+) released by December 31, 2026? | $0.072 | 0 | 3.8% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.071 | 0 | 5.6% |
+| Government shutdown by December 31, 2027? | $0.070 | 0 | 3.4% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
+| Etched deal with a major AI lab announced before 2028? | $0.070 | 0 | 1.7% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.068 | 0 | 5.8% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
 | Mohammad Reza Sheibani leaves Lebanon by March 31, 2027? | $0.065 | 0 | 3.9% |
@@ -114,9 +116,7 @@
 | Will the Xi and Takaichi handshake last 6–10 seconds during the summit | $0.041 | 0 | 1.8% |
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Pedro Sánchez out as PM of Spain by January 22, 2027? | $0.039 | 0 | 2.0% |
-| Government shutdown by December 31, 2027? | $0.037 | 0 | 3.4% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
-| Etched deal with a major AI lab announced before 2028? | $0.036 | 0 | 1.7% |
 | AI labs announce 1 Millennium solution in 2026? | $0.035 | 0 | 0.5% |
 | Will Take-Two report between 30 million and 33 million GTA VI units so | $0.034 | 0 | 1.9% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 8.0% |
@@ -136,6 +136,7 @@
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.002 | 0 | 0.0% |
+| Will Scott Colom be TIME Person of the Year 2026? | $0.001 | 0 | 2.2% |
 
 133 times it pulled its orders for safety (fast move or other makers leaving).
 
