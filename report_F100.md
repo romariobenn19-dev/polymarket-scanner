@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-644.8 hours, 2026-11-12 16:57:15 → 2026-12-09 13:47:43 UTC, budget $100
+645.3 hours, 2026-11-12 16:57:15 → 2026-12-09 14:17:56 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+17.05 |
+| Rewards earned | $+17.08 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-10.84 |
-| **Net result** | **$+6.21** (+6.2%) |
+| **Net result** | **$+6.24** (+6.2%) |
 | At this rate, per day | $+0.23 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -40,10 +40,10 @@
 | Israel x Iran ceasefire continues through January 31, 2027? | $0.165 | 0 | 4.0% |
 | Will the Bank of England make no change to the Bank Rate at the Februa | $0.152 | 0 | 5.3% |
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
+| Will Elon Musk post 1400+ tweets in December 2026? | $0.146 | 0 | 1.5% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.142 | 0 | 4.5% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
-| Will Elon Musk post 1400+ tweets in December 2026? | $0.118 | 0 | 1.5% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.118 | 0 | 2.6% |
 | Israel x Iran ceasefire continues through December 31, 2027? | $0.111 | 0 | 3.3% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.107 | 0 | 4.5% |
@@ -111,6 +111,7 @@
 | Pedro Sánchez out as PM of Spain by January 22, 2027? | $0.014 | 0 | 0.7% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
+| Taylor Swift pregnant before 2027? | $0.000 | 0 | 1.5% |
 
 108 times it pulled its orders for safety (fast move or other makers leaving).
 

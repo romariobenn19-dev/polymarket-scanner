@@ -1,6 +1,6 @@
 # Rewards bot: paper results
 
-646.6 hours, 2026-11-12 15:14:49 → 2026-12-09 13:47:49 UTC, budget $50
+647.1 hours, 2026-11-12 15:14:49 → 2026-12-09 14:18:05 UTC, budget $50
 
 | | |
 |---|---|
@@ -63,6 +63,7 @@
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
+| Will Hou Yu-ih win the KMT nomination to contest the 2028 Taiwanese pr | $0.001 | 0 | 5.5% |
 
 38 times it pulled its orders for safety (fast move or other makers leaving).
 

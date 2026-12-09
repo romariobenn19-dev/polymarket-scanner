@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-644.8 hours, 2026-11-12 16:57:15 → 2026-12-09 13:47:38 UTC, budget $200
+645.3 hours, 2026-11-12 16:57:15 → 2026-12-09 14:17:39 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+27.93 |
+| Rewards earned | $+27.99 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-11.69 |
-| **Net result** | **$+16.23** (+8.1%) |
-| At this rate, per day | $+0.60 |
+| **Net result** | **$+16.29** (+8.1%) |
+| At this rate, per day | $+0.61 |
 | Still holding (at midpoint) | $4.00 |
 
 ## Markets quoted
@@ -38,10 +38,10 @@
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.364 | 0 | 0.8% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
+| Will Elon Musk post 1400+ tweets in December 2026? | $0.328 | 0 | 2.1% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
-| Will Elon Musk post 1400+ tweets in December 2026? | $0.301 | 0 | 2.2% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
@@ -91,6 +91,7 @@
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.068 | 0 | 5.8% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
+| Mohammad Reza Sheibani leaves Lebanon by March 31, 2027? | $0.065 | 0 | 3.9% |
 | Taylor Swift pregnant before 2028? | $0.064 | 0 | 1.6% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
@@ -120,7 +121,6 @@
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
 | Will The Odyssey be the #1 searched movie on Google this year? | $0.030 | 1 | 1.1% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
-| Mohammad Reza Sheibani leaves Lebanon by March 31, 2027? | $0.029 | 0 | 3.5% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |
