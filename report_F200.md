@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-645.3 hours, 2026-11-12 16:57:15 → 2026-12-09 14:17:39 UTC, budget $200
+645.8 hours, 2026-11-12 16:57:15 → 2026-12-09 14:48:08 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+27.99 |
+| Rewards earned | $+28.05 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-11.69 |
-| **Net result** | **$+16.29** (+8.1%) |
+| **Net result** | **$+16.35** (+8.2%) |
 | At this rate, per day | $+0.61 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -36,9 +36,9 @@
 | GTA VI Online released by March 31, 2027? | $0.384 | 0 | 0.8% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.368 | 0 | 1.2% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.364 | 0 | 0.8% |
+| Will Elon Musk post 1400+ tweets in December 2026? | $0.362 | 0 | 2.1% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
-| Will Elon Musk post 1400+ tweets in December 2026? | $0.328 | 0 | 2.1% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
@@ -126,6 +126,7 @@
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |
 | Will the RSA-1024 challenge number be factored by December 31, 2027? | $0.026 | 0 | 2.5% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
+| Taylor Swift pregnant before 2027? | $0.024 | 0 | 4.3% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.2% |
@@ -134,7 +135,7 @@
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.002 | 0 | 0.0% |
 
-128 times it pulled its orders for safety (fast move or other makers leaving).
+130 times it pulled its orders for safety (fast move or other makers leaving).
 
 27 paper fills (price moved through our order).
 

@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-647.1 hours, 2026-11-12 15:14:49 → 2026-12-09 14:18:05 UTC, budget $50
+647.6 hours, 2026-11-12 15:14:49 → 2026-12-09 14:48:18 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+3.60 |
+| Rewards earned | $+3.61 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.25 |
-| **Net result** | **$+0.36** (+0.7%) |
+| **Net result** | **$+0.37** (+0.7%) |
 | At this rate, per day | $+0.01 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -61,9 +61,9 @@
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.016 | 0 | 2.2% |
 | Will Google be the best AI lab on January 15, 2027? | $0.014 | 0 | 8.3% |
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
+| Will Hou Yu-ih win the KMT nomination to contest the 2028 Taiwanese pr | $0.011 | 0 | 2.2% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
-| Will Hou Yu-ih win the KMT nomination to contest the 2028 Taiwanese pr | $0.001 | 0 | 5.5% |
 
 38 times it pulled its orders for safety (fast move or other makers leaving).
 
