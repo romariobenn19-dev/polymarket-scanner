@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-647.4 hours, 2026-11-12 16:57:15 → 2026-12-09 16:18:52 UTC, budget $100
+647.8 hours, 2026-11-12 16:57:15 → 2026-12-09 16:46:44 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+17.32 |
+| Rewards earned | $+17.35 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-10.84 |
-| **Net result** | **$+6.48** (+6.5%) |
+| **Net result** | **$+6.51** (+6.5%) |
 | At this rate, per day | $+0.24 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -104,6 +104,7 @@
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.027 | 0 | 1.9% |
 | Will Anyone's Legend win LPL 2027 Split 1? | $0.027 | 0 | 3.0% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
+| Cuban regime falls by December 31, 2027? | $0.026 | 0 | 1.3% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.023 | 0 | 1.6% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
@@ -114,7 +115,6 @@
 | Taylor Swift pregnant before 2027? | $0.010 | 0 | 1.6% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
-| Cuban regime falls by December 31, 2027? | $0.001 | 0 | 1.3% |
 
 113 times it pulled its orders for safety (fast move or other makers leaving).
 

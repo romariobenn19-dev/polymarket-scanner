@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-649.1 hours, 2026-11-12 15:14:49 → 2026-12-09 16:19:07 UTC, budget $50
+649.5 hours, 2026-11-12 15:14:49 → 2026-12-09 16:46:41 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+3.70 |
+| Rewards earned | $+3.74 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.25 |
-| **Net result** | **$+0.46** (+0.9%) |
+| **Net result** | **$+0.49** (+1.0%) |
 | At this rate, per day | $+0.02 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -49,6 +49,7 @@
 | Will HoneyMad finish GTA VI by December 1? | $0.041 | 0 | 2.0% |
 | Will Alibaba have the best Chinese AI model at the end of November 202 | $0.041 | 0 | 9.8% |
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
+| Cloudflare warning finding revealed as Anthropic's by March 31? | $0.037 | 0 | 5.9% |
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
 | Will The Odyssey be the #1 searched movie on Google this year? | $0.032 | 1 | 1.1% |
@@ -65,7 +66,6 @@
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
-| Cloudflare warning finding revealed as Anthropic's by March 31? | $0.003 | 0 | 6.9% |
 
 38 times it pulled its orders for safety (fast move or other makers leaving).
 

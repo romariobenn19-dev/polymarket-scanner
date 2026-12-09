@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-366.4 hours, 2026-11-24 09:52:24 → 2026-12-09 16:18:47 UTC, budget $500
+366.9 hours, 2026-11-24 09:52:24 → 2026-12-09 16:46:29 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+36.00 |
+| Rewards earned | $+36.14 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-21.22 |
-| **Net result** | **$+14.78** (+3.0%) |
-| At this rate, per day | $+0.97 |
+| **Net result** | **$+14.91** (+3.0%) |
+| At this rate, per day | $+0.98 |
 | Still holding (at midpoint) | $4.00 |
 
 ## Markets quoted
@@ -30,8 +30,8 @@
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.781 | 0 | 5.2% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.707 | 0 | 0.8% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.677 | 0 | 2.0% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.576 | 0 | 0.7% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.552 | 0 | 0.7% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.479 | 0 | 1.6% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.478 | 0 | 0.6% |
@@ -63,12 +63,12 @@
 | Israel x Iran ceasefire continues through January 31, 2027? | $0.193 | 0 | 3.3% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.180 | 0 | 1.1% |
+| Cuban regime falls by December 31, 2027? | $0.180 | 0 | 2.6% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.179 | 0 | 3.6% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Will the Bank of England make no change to the Bank Rate at the Februa | $0.162 | 0 | 5.5% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.161 | 2 | 3.7% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.161 | 0 | 4.0% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
-| Cuban regime falls by December 31, 2027? | $0.156 | 0 | 2.6% |
 | Anthropic announces its own chip before 2028? | $0.154 | 0 | 1.5% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
@@ -128,21 +128,21 @@
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 7.9% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
+| Jensen Huang publicly testifies before Congress again by January 31, 2 | $0.031 | 0 | 3.9% |
 | Will The Odyssey be the #1 searched movie on Google this year? | $0.030 | 1 | 1.1% |
 | Will Avengers: Doomsday be the top grossing movie of 2026? | $0.029 | 0 | 0.6% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
+| Etched deal with a major AI lab announced before 2028? | $0.023 | 0 | 1.2% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Will Jahmyr Gibbs be the highest-scoring RB of the 2026-27 NFL season? | $0.022 | 0 | 2.7% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.3% |
 | Russia x Ukraine energy ceasefire agreement by June 30, 2027? | $0.015 | 0 | 1.4% |
+| Will Scott Colom be TIME Person of the Year 2026? | $0.015 | 0 | 1.2% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
-| Jensen Huang publicly testifies before Congress again by January 31, 2 | $0.001 | 0 | 3.5% |
-| Will Scott Colom be TIME Person of the Year 2026? | $0.001 | 0 | 2.2% |
-| Etched deal with a major AI lab announced before 2028? | $0.001 | 0 | 1.0% |
 
 149 times it pulled its orders for safety (fast move or other makers leaving).
 
