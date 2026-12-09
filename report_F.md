@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-647.6 hours, 2026-11-12 15:14:49 → 2026-12-09 14:48:18 UTC, budget $50
+648.1 hours, 2026-11-12 15:14:49 → 2026-12-09 15:18:34 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+3.61 |
+| Rewards earned | $+3.65 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.25 |
-| **Net result** | **$+0.37** (+0.7%) |
-| At this rate, per day | $+0.01 |
+| **Net result** | **$+0.41** (+0.8%) |
+| At this rate, per day | $+0.02 |
 | Still holding (at midpoint) | $4.00 |
 
 ## Markets quoted
@@ -39,6 +39,7 @@
 | Will the ECB make no change to the deposit facility rate at the March  | $0.053 | 0 | 1.4% |
 | Will no listed leader be out before 2027? | $0.053 | 0 | 3.7% |
 | Will Hy4 debut at a score of at least 1440 by June 30, 2027? | $0.051 | 0 | 4.1% |
+| Will Hou Yu-ih win the KMT nomination to contest the 2028 Taiwanese pr | $0.047 | 0 | 4.9% |
 | Will Darius Acuff Jr. win the 2026-27 NBA Rookie of the Year? | $0.047 | 0 | 13.7% |
 | Will Anthropic raise between $65B and $75B in its IPO? | $0.047 | 0 | 2.6% |
 | Will Z.ai be the third-best Chinese AI company at the end of November  | $0.047 | 0 | 4.2% |
@@ -61,9 +62,9 @@
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.016 | 0 | 2.2% |
 | Will Google be the best AI lab on January 15, 2027? | $0.014 | 0 | 8.3% |
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
-| Will Hou Yu-ih win the KMT nomination to contest the 2028 Taiwanese pr | $0.011 | 0 | 2.2% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
+| Jensen Huang publicly testifies before Congress again by January 31, 2 | $0.002 | 0 | 4.1% |
 
 38 times it pulled its orders for safety (fast move or other makers leaving).
 

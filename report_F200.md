@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-645.8 hours, 2026-11-12 16:57:15 → 2026-12-09 14:48:08 UTC, budget $200
+646.4 hours, 2026-11-12 16:57:15 → 2026-12-09 15:18:24 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+28.05 |
+| Rewards earned | $+28.13 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-11.69 |
-| **Net result** | **$+16.35** (+8.2%) |
+| **Net result** | **$+16.44** (+8.2%) |
 | At this rate, per day | $+0.61 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -28,6 +28,7 @@
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.610 | 0 | 2.0% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.560 | 0 | 7.1% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
+| Will Elon Musk post 1400+ tweets in December 2026? | $0.437 | 2 | 2.2% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $0.433 | 0 | 1.4% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.416 | 0 | 2.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.411 | 0 | 2.5% |
@@ -36,7 +37,6 @@
 | GTA VI Online released by March 31, 2027? | $0.384 | 0 | 0.8% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.368 | 0 | 1.2% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.364 | 0 | 0.8% |
-| Will Elon Musk post 1400+ tweets in December 2026? | $0.362 | 0 | 2.1% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.331 | 0 | 1.5% |
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
@@ -119,6 +119,7 @@
 | Will Take-Two report between 30 million and 33 million GTA VI units so | $0.034 | 0 | 1.9% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 8.0% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
+| Taylor Swift pregnant before 2027? | $0.032 | 0 | 4.7% |
 | Will The Odyssey be the #1 searched movie on Google this year? | $0.030 | 1 | 1.1% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
@@ -126,7 +127,6 @@
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |
 | Will the RSA-1024 challenge number be factored by December 31, 2027? | $0.026 | 0 | 2.5% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.026 | 0 | 0.4% |
-| Taylor Swift pregnant before 2027? | $0.024 | 0 | 4.3% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.2% |
@@ -134,9 +134,11 @@
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.002 | 0 | 0.0% |
+| Government shutdown by December 31, 2027? | $0.001 | 0 | 3.5% |
+| Etched deal with a major AI lab announced before 2028? | $0.001 | 0 | 1.5% |
 
-130 times it pulled its orders for safety (fast move or other makers leaving).
+133 times it pulled its orders for safety (fast move or other makers leaving).
 
-27 paper fills (price moved through our order).
+29 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._

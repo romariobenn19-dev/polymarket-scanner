@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-645.8 hours, 2026-11-12 16:57:15 → 2026-12-09 14:48:03 UTC, budget $100
+646.4 hours, 2026-11-12 16:57:15 → 2026-12-09 15:18:18 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+17.12 |
+| Rewards earned | $+17.20 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-10.84 |
-| **Net result** | **$+6.28** (+6.3%) |
-| At this rate, per day | $+0.23 |
+| **Net result** | **$+6.36** (+6.4%) |
+| At this rate, per day | $+0.24 |
 | Still holding (at midpoint) | $4.00 |
 
 ## Markets quoted
@@ -30,13 +30,13 @@
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.280 | 0 | 2.4% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.279 | 0 | 3.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
+| Will Elon Musk post 1400+ tweets in December 2026? | $0.254 | 2 | 1.8% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.241 | 0 | 1.0% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.200 | 2 | 7.7% |
 | Anthropic announces its own chip before 2028? | $0.197 | 0 | 1.6% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
-| Will Elon Musk post 1400+ tweets in December 2026? | $0.180 | 0 | 1.5% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.175 | 2 | 1.0% |
 | Israel x Iran ceasefire continues through January 31, 2027? | $0.165 | 0 | 4.0% |
 | Will the Bank of England make no change to the Bank Rate at the Februa | $0.152 | 0 | 5.3% |
@@ -109,12 +109,14 @@
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 22, 2027? | $0.014 | 0 | 0.7% |
+| Taylor Swift pregnant before 2027? | $0.010 | 0 | 1.6% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
-| Taylor Swift pregnant before 2027? | $0.008 | 0 | 1.4% |
+| Will Discord not IPO by December 31, 2027? | $0.001 | 0 | 3.9% |
+| Jensen Huang publicly testifies before Congress again by January 31, 2 | $0.001 | 0 | 4.1% |
 
-110 times it pulled its orders for safety (fast move or other makers leaving).
+113 times it pulled its orders for safety (fast move or other makers leaving).
 
-21 paper fills (price moved through our order).
+23 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._

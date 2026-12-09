@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-364.9 hours, 2026-11-24 09:52:24 → 2026-12-09 14:47:55 UTC, budget $500
+365.4 hours, 2026-11-24 09:52:24 → 2026-12-09 15:18:23 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+35.64 |
+| Rewards earned | $+35.80 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-21.22 |
-| **Net result** | **$+14.42** (+2.9%) |
-| At this rate, per day | $+0.95 |
+| **Net result** | **$+14.58** (+2.9%) |
+| At this rate, per day | $+0.96 |
 | Still holding (at midpoint) | $4.00 |
 
 ## Markets quoted
@@ -22,10 +22,10 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.084 | 0 | 1.6% |
 | JD Vance Republican nomination odds leader on March 31? | $1.063 | 0 | 1.9% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $1.018 | 0 | 0.6% |
+| Will Elon Musk post 1400+ tweets in December 2026? | $0.980 | 4 | 2.1% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.968 | 2 | 3.2% |
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.931 | 0 | 2.4% |
-| Will Elon Musk post 1400+ tweets in December 2026? | $0.929 | 2 | 2.1% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.881 | 2 | 3.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.781 | 0 | 5.2% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.707 | 0 | 0.8% |
@@ -38,7 +38,7 @@
 | Will AI solve the Riemann Hypothesis in 2026? | $0.451 | 0 | 0.5% |
 | Netanyahu out by December 13, 2026? | $0.425 | 0 | 1.2% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.425 | 0 | 1.4% |
-| Will Putin and Zelenskyy not meet by December 31, 2027? | $0.398 | 0 | 2.5% |
+| Will Putin and Zelenskyy not meet by December 31, 2027? | $0.399 | 0 | 2.5% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.391 | 0 | 3.8% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.362 | 2 | 1.3% |
@@ -53,6 +53,7 @@
 | Will Take-Two report between 30 million and 33 million GTA VI units so | $0.264 | 0 | 3.3% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.240 | 2 | 1.9% |
+| Government shutdown by December 31, 2027? | $0.230 | 0 | 3.7% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.203 | 0 | 4.0% |
 | Will the Ornn H200 Index be at least $6.50 on December 31, 2026? | $0.203 | 0 | 4.7% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
@@ -61,17 +62,16 @@
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.199 | 2 | 7.4% |
 | Israel x Iran ceasefire continues through January 31, 2027? | $0.193 | 0 | 3.3% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
-| Government shutdown by December 31, 2027? | $0.188 | 0 | 3.6% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.180 | 0 | 1.1% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Will the Bank of England make no change to the Bank Rate at the Februa | $0.162 | 0 | 5.5% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.161 | 2 | 3.7% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.161 | 0 | 4.0% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
+| Cuban regime falls by December 31, 2027? | $0.155 | 0 | 2.6% |
 | Anthropic announces its own chip before 2028? | $0.154 | 0 | 1.5% |
-| Cuban regime falls by December 31, 2027? | $0.145 | 0 | 2.6% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.131 | 0 | 4.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.124 | 0 | 1.6% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.122 | 0 | 3.4% |
@@ -109,6 +109,7 @@
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.056 | 0 | 2.0% |
 | Iran full airspace closure by February 28, 2027? | $0.055 | 0 | 1.1% |
 | Will Anna Kelly be the next White House Press Secretary? | $0.055 | 0 | 0.9% |
+| Taylor Swift pregnant before 2027? | $0.053 | 0 | 5.2% |
 | Will the next Claude Sonnet model (5.6+) debut at a score of at least  | $0.052 | 0 | 4.2% |
 | Will a polynomial-time classical factoring algorithm be found by Decem | $0.052 | 0 | 0.6% |
 | Will Magdalena Andersson be the next Prime Minister of Sweden? | $0.051 | 0 | 1.2% |
@@ -131,7 +132,6 @@
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
-| Taylor Swift pregnant before 2027? | $0.024 | 0 | 4.3% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
 | Will Jahmyr Gibbs be the highest-scoring RB of the 2026-27 NFL season? | $0.022 | 0 | 2.7% |
@@ -139,9 +139,10 @@
 | Russia x Ukraine energy ceasefire agreement by June 30, 2027? | $0.015 | 0 | 1.4% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
+| Will Discord not IPO by December 31, 2027? | $0.001 | 0 | 3.9% |
 
-146 times it pulled its orders for safety (fast move or other makers leaving).
+149 times it pulled its orders for safety (fast move or other makers leaving).
 
-35 paper fills (price moved through our order).
+37 paper fills (price moved through our order).
 
 _Paper test against live order books; see rewards_bot.py for the assumptions. Hours of data say little: judge it over several days that include news-driven moves._
