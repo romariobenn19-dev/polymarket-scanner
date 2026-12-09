@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-644.3 hours, 2026-11-12 16:57:15 → 2026-12-09 13:16:53 UTC, budget $200
+644.8 hours, 2026-11-12 16:57:15 → 2026-12-09 13:47:38 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+27.87 |
+| Rewards earned | $+27.93 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-11.69 |
-| **Net result** | **$+16.18** (+8.1%) |
+| **Net result** | **$+16.23** (+8.1%) |
 | At this rate, per day | $+0.60 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -41,7 +41,7 @@
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
-| Will Elon Musk post 1400+ tweets in December 2026? | $0.278 | 0 | 2.2% |
+| Will Elon Musk post 1400+ tweets in December 2026? | $0.301 | 0 | 2.2% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
@@ -103,8 +103,8 @@
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.050 | 0 | 3.4% |
 | Russia x Ukraine ceasefire agreement by December 31, 2027? | $0.050 | 0 | 3.7% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
+| Will the Central Bank of Chile make no change to the monetary policy r | $0.047 | 0 | 2.0% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.046 | 0 | 1.4% |
-| Will the Central Bank of Chile make no change to the monetary policy r | $0.046 | 0 | 2.0% |
 | Will the RSA-1024 challenge number be factored by March 31, 2027? | $0.045 | 0 | 4.4% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.043 | 0 | 2.5% |
 | US x Iran effective ceasefire continues through January 15, 2027? | $0.043 | 0 | 3.4% |
@@ -120,6 +120,7 @@
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
 | Will The Odyssey be the #1 searched movie on Google this year? | $0.030 | 1 | 1.1% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
+| Mohammad Reza Sheibani leaves Lebanon by March 31, 2027? | $0.029 | 0 | 3.5% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |

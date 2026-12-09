@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-363.4 hours, 2026-11-24 09:52:24 → 2026-12-09 13:16:56 UTC, budget $500
+363.9 hours, 2026-11-24 09:52:24 → 2026-12-09 13:47:26 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+35.33 |
+| Rewards earned | $+35.42 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-21.22 |
-| **Net result** | **$+14.11** (+2.8%) |
-| At this rate, per day | $+0.93 |
+| **Net result** | **$+14.20** (+2.8%) |
+| At this rate, per day | $+0.94 |
 | Still holding (at midpoint) | $4.00 |
 
 ## Markets quoted
@@ -25,8 +25,8 @@
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.968 | 2 | 3.2% |
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.931 | 0 | 2.4% |
+| Will Elon Musk post 1400+ tweets in December 2026? | $0.889 | 2 | 2.1% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.881 | 2 | 3.9% |
-| Will Elon Musk post 1400+ tweets in December 2026? | $0.867 | 2 | 2.1% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.781 | 0 | 5.2% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.707 | 0 | 0.8% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.677 | 0 | 2.0% |
@@ -43,7 +43,7 @@
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.362 | 2 | 1.3% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
-| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.343 | 0 | 2.8% |
+| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.344 | 0 | 2.8% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.336 | 0 | 3.8% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.299 | 0 | 4.3% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
@@ -78,10 +78,11 @@
 | Will Annie Andrews be TIME Person of the Year 2026? | $0.120 | 0 | 1.0% |
 | Will Anthropic's valuation hit (HIGH) $1.6T by December 31? | $0.119 | 0 | 2.8% |
 | Will Thinking Machines default before 2028? | $0.116 | 0 | 1.4% |
-| Will a single person become TIME's 2026 Person of the Year? | $0.111 | 0 | 1.5% |
+| Will a single person become TIME's 2026 Person of the Year? | $0.112 | 0 | 1.5% |
 | Israel x Iran ceasefire continues through December 31, 2027? | $0.111 | 0 | 3.3% |
 | Jon Ossoff 2028 presidential odds leader on December 31? | $0.109 | 0 | 1.8% |
 | Will the RSA-1024 challenge number be factored by March 31, 2027? | $0.108 | 0 | 3.6% |
+| Government shutdown by December 31, 2027? | $0.107 | 0 | 3.4% |
 | Will TIME's Person of the Year for 2026 be a woman? | $0.107 | 0 | 2.6% |
 | Will Applied Digital default before 2028? | $0.106 | 0 | 1.3% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
@@ -95,7 +96,6 @@
 | Will the RSA-1024 challenge number be factored by December 31, 2027? | $0.074 | 0 | 7.2% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
-| Government shutdown by December 31, 2027? | $0.070 | 0 | 3.4% |
 | Will the next Claude Opus model (5.6+) debut at a score of at least 15 | $0.068 | 0 | 5.4% |
 | Israel x Iran ceasefire continues through December 31? | $0.061 | 0 | 0.9% |
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Re | $0.060 | 0 | 3.8% |
@@ -126,6 +126,7 @@
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 7.9% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | Will The Odyssey be the #1 searched movie on Google this year? | $0.030 | 1 | 1.1% |
+| Mohammad Reza Sheibani leaves Lebanon by March 31, 2027? | $0.029 | 0 | 3.5% |
 | Will Avengers: Doomsday be the top grossing movie of 2026? | $0.029 | 0 | 0.6% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
