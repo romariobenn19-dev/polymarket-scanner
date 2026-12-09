@@ -1,4 +1,4 @@
-# Paper test comparison (2026-12-08 23:49 UTC)
+# Paper test comparison (2026-12-09 11:16 UTC)
 
 Same live order books, no real orders. A uses $50; F runs with $50, $100, $200 and $500.
 
