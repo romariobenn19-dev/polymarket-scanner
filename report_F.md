@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-645.0 hours, 2026-11-12 15:14:49 → 2026-12-09 12:16:41 UTC, budget $50
+645.5 hours, 2026-11-12 15:14:49 → 2026-12-09 12:47:25 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+3.57 |
+| Rewards earned | $+3.59 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.25 |
-| **Net result** | **$+0.33** (+0.7%) |
+| **Net result** | **$+0.34** (+0.7%) |
 | At this rate, per day | $+0.01 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -24,9 +24,9 @@
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.113 | 0 | 2.9% |
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Re | $0.097 | 2 | 4.1% |
 | Russian missile or drone impact in an EU country by December 31, 2026? | $0.089 | 0 | 5.4% |
+| Next Claude Opus (5.6+) released by December 31, 2026? | $0.086 | 0 | 3.5% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.080 | 0 | 6.2% |
 | Will Luka Doncic lead the NBA in three-pointers made per game in 2026- | $0.079 | 0 | 8.4% |
-| Next Claude Opus (5.6+) released by December 31, 2026? | $0.072 | 0 | 3.8% |
 | Will Gemini Krypton debut in the top 3 of the Text Arena leaderboard b | $0.070 | 0 | 8.0% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
 | Next GPT Sol (6.3+) released by December 31, 2026? | $0.066 | 0 | 6.4% |

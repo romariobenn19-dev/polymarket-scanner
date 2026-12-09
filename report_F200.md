@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-643.3 hours, 2026-11-12 16:57:15 → 2026-12-09 12:16:43 UTC, budget $200
+643.8 hours, 2026-11-12 16:57:15 → 2026-12-09 12:47:05 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+27.77 |
+| Rewards earned | $+27.82 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-11.69 |
-| **Net result** | **$+16.08** (+8.0%) |
+| **Net result** | **$+16.12** (+8.1%) |
 | At this rate, per day | $+0.60 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -41,7 +41,7 @@
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
-| Will Elon Musk post 1400+ tweets in December 2026? | $0.277 | 0 | 2.2% |
+| Will Elon Musk post 1400+ tweets in December 2026? | $0.278 | 0 | 2.2% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
@@ -78,6 +78,7 @@
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.087 | 0 | 2.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.084 | 0 | 1.9% |
+| Will a single person become TIME's 2026 Person of the Year? | $0.081 | 0 | 1.4% |
 | Will Luka Doncic lead the NBA in three-pointers made per game in 2026- | $0.081 | 0 | 8.6% |
 | Tesla and SpaceX merger officially announced by December 31? | $0.081 | 0 | 1.3% |
 | Will it be confirmed that a software or configuration error caused the | $0.076 | 0 | 2.9% |
@@ -94,7 +95,6 @@
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
-| Will a single person become TIME's 2026 Person of the Year? | $0.057 | 0 | 1.4% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.055 | 0 | 3.6% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.053 | 0 | 1.4% |
@@ -128,11 +128,12 @@
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.2% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
+| Will the Central Bank of Chile make no change to the monetary policy r | $0.017 | 0 | 1.5% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.002 | 0 | 0.0% |
 
-127 times it pulled its orders for safety (fast move or other makers leaving).
+128 times it pulled its orders for safety (fast move or other makers leaving).
 
 27 paper fills (price moved through our order).
 

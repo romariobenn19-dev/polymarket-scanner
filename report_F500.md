@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-362.4 hours, 2026-11-24 09:52:24 → 2026-12-09 12:16:41 UTC, budget $500
+362.9 hours, 2026-11-24 09:52:24 → 2026-12-09 12:47:11 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+35.08 |
+| Rewards earned | $+35.20 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-21.22 |
-| **Net result** | **$+13.86** (+2.8%) |
+| **Net result** | **$+13.97** (+2.8%) |
 | At this rate, per day | $+0.92 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -26,7 +26,7 @@
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.931 | 0 | 2.4% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.881 | 2 | 3.9% |
-| Will Elon Musk post 1400+ tweets in December 2026? | $0.866 | 2 | 2.1% |
+| Will Elon Musk post 1400+ tweets in December 2026? | $0.867 | 2 | 2.1% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.781 | 0 | 5.2% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.707 | 0 | 0.8% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.677 | 0 | 2.0% |
@@ -44,7 +44,7 @@
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.362 | 2 | 1.3% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.336 | 0 | 3.8% |
-| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.299 | 0 | 2.9% |
+| Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.322 | 0 | 2.8% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.299 | 0 | 4.3% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
@@ -88,6 +88,7 @@
 | Next Grok Model (4.8+) released by December 22, 2026? | $0.098 | 0 | 4.7% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | Will Luka Doncic lead the NBA in three-pointers made per game in 2026- | $0.080 | 0 | 8.5% |
+| Will a single person become TIME's 2026 Person of the Year? | $0.077 | 0 | 1.3% |
 | Will Donald Trump post 40-59 Truth Social posts from December 4 to Dec | $0.076 | 0 | 13.7% |
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
 | Will the RSA-1024 challenge number be factored by December 31, 2027? | $0.074 | 0 | 7.2% |
@@ -103,7 +104,6 @@
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.057 | 0 | 3.7% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.056 | 0 | 2.0% |
-| Will a single person become TIME's 2026 Person of the Year? | $0.056 | 0 | 1.4% |
 | Iran full airspace closure by February 28, 2027? | $0.055 | 0 | 1.1% |
 | Will Anna Kelly be the next White House Press Secretary? | $0.055 | 0 | 0.9% |
 | Will the next Claude Sonnet model (5.6+) debut at a score of at least  | $0.052 | 0 | 4.2% |
@@ -121,8 +121,10 @@
 | Russia x Ukraine ceasefire agreement by February 28, 2027? | $0.039 | 0 | 0.8% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
+| Will the Central Bank of Chile make no change to the monetary policy r | $0.035 | 0 | 3.1% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 7.9% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
+| Government shutdown by December 31, 2027? | $0.031 | 0 | 3.0% |
 | Will The Odyssey be the #1 searched movie on Google this year? | $0.030 | 1 | 1.1% |
 | Will Avengers: Doomsday be the top grossing movie of 2026? | $0.029 | 0 | 0.6% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
@@ -136,7 +138,7 @@
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
 
-139 times it pulled its orders for safety (fast move or other makers leaving).
+140 times it pulled its orders for safety (fast move or other makers leaving).
 
 35 paper fills (price moved through our order).
 
