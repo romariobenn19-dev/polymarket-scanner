@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-643.8 hours, 2026-11-12 16:57:15 → 2026-12-09 12:47:05 UTC, budget $200
+644.3 hours, 2026-11-12 16:57:15 → 2026-12-09 13:16:53 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+27.82 |
+| Rewards earned | $+27.87 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-11.69 |
-| **Net result** | **$+16.12** (+8.1%) |
+| **Net result** | **$+16.18** (+8.1%) |
 | At this rate, per day | $+0.60 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -68,6 +68,7 @@
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.113 | 0 | 0.4% |
 | Israel x Iran ceasefire continues through December 31, 2027? | $0.112 | 0 | 3.3% |
+| Will a single person become TIME's 2026 Person of the Year? | $0.108 | 0 | 1.4% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.102 | 0 | 4.1% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
@@ -78,7 +79,6 @@
 | Will Elon Musk post 1000+ tweets in November 2026? | $0.087 | 0 | 2.0% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.085 | 0 | 2.0% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.084 | 0 | 1.9% |
-| Will a single person become TIME's 2026 Person of the Year? | $0.081 | 0 | 1.4% |
 | Will Luka Doncic lead the NBA in three-pointers made per game in 2026- | $0.081 | 0 | 8.6% |
 | Tesla and SpaceX merger officially announced by December 31? | $0.081 | 0 | 1.3% |
 | Will it be confirmed that a software or configuration error caused the | $0.076 | 0 | 2.9% |
@@ -104,6 +104,7 @@
 | Russia x Ukraine ceasefire agreement by December 31, 2027? | $0.050 | 0 | 3.7% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.049 | 0 | 3.2% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.046 | 0 | 1.4% |
+| Will the Central Bank of Chile make no change to the monetary policy r | $0.046 | 0 | 2.0% |
 | Will the RSA-1024 challenge number be factored by March 31, 2027? | $0.045 | 0 | 4.4% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.043 | 0 | 2.5% |
 | US x Iran effective ceasefire continues through January 15, 2027? | $0.043 | 0 | 3.4% |
@@ -128,7 +129,6 @@
 | Israel x Iran ceasefire continues through December 15? | $0.020 | 0 | 0.5% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.019 | 0 | 2.2% |
 | Will Georgia Bulldogs win the 2027 CFP National Championship? | $0.019 | 0 | 1.3% |
-| Will the Central Bank of Chile make no change to the monetary policy r | $0.017 | 0 | 1.5% |
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.002 | 0 | 0.0% |

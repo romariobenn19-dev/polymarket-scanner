@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-643.8 hours, 2026-11-12 16:57:15 → 2026-12-09 12:47:02 UTC, budget $100
+644.3 hours, 2026-11-12 16:57:15 → 2026-12-09 13:16:44 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+16.98 |
+| Rewards earned | $+17.02 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-10.84 |
-| **Net result** | **$+6.14** (+6.1%) |
+| **Net result** | **$+6.18** (+6.2%) |
 | At this rate, per day | $+0.23 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -56,6 +56,7 @@
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.082 | 0 | 3.7% |
 | Will Luka Doncic lead the NBA in three-pointers made per game in 2026- | $0.079 | 0 | 8.5% |
 | Jack Lowden announced as next James Bond? | $0.077 | 0 | 2.6% |
+| Will the Central Bank of Chile make no change to the monetary policy r | $0.077 | 0 | 3.4% |
 | AI lab announces Riemann Hypothesis solution next? | $0.074 | 2 | 1.7% |
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
@@ -86,7 +87,6 @@
 | Will Chovy win Worlds 2026 Finals MVP? | $0.038 | 0 | 5.5% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.036 | 0 | 0.9% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.036 | 0 | 1.6% |
-| Will the Central Bank of Chile make no change to the monetary policy r | $0.036 | 0 | 3.1% |
 | Will Nate Sheppard be the 2026 D1 Rushing Yards Leader? | $0.035 | 0 | 5.9% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.034 | 0 | 8.1% |
 | Next Claude Opus (5.6+) released by December 14, 2026? | $0.033 | 0 | 3.1% |
