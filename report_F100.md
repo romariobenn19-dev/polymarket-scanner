@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-642.8 hours, 2026-11-12 16:57:15 → 2026-12-09 11:46:46 UTC, budget $100
+643.3 hours, 2026-11-12 16:57:15 → 2026-12-09 12:16:36 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+16.92 |
+| Rewards earned | $+16.95 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-10.84 |
-| **Net result** | **$+6.08** (+6.1%) |
+| **Net result** | **$+6.11** (+6.1%) |
 | At this rate, per day | $+0.23 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -48,6 +48,7 @@
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.107 | 0 | 4.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
 | Next Grok Model (4.8+) released by December 22, 2026? | $0.097 | 0 | 4.7% |
+| Will Elon Musk post 1400+ tweets in December 2026? | $0.095 | 0 | 1.5% |
 | JD Vance Republican nomination odds leader on March 31? | $0.091 | 0 | 2.8% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.087 | 0 | 1.7% |
@@ -60,7 +61,6 @@
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.070 | 0 | 3.6% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
-| Will Elon Musk post 1400+ tweets in December 2026? | $0.068 | 0 | 1.4% |
 | Next Claude Opus (5.6+) released by December 31, 2026? | $0.066 | 0 | 3.5% |
 | Will Riyadh airport be closed by December 15, 2026? | $0.065 | 0 | 15.7% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
@@ -111,7 +111,7 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
 
-107 times it pulled its orders for safety (fast move or other makers leaving).
+108 times it pulled its orders for safety (fast move or other makers leaving).
 
 21 paper fills (price moved through our order).
 

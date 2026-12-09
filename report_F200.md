@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-642.8 hours, 2026-11-12 16:57:15 → 2026-12-09 11:46:32 UTC, budget $200
+643.3 hours, 2026-11-12 16:57:15 → 2026-12-09 12:16:43 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+27.72 |
+| Rewards earned | $+27.77 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-11.69 |
-| **Net result** | **$+16.03** (+8.0%) |
+| **Net result** | **$+16.08** (+8.0%) |
 | At this rate, per day | $+0.60 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -41,10 +41,10 @@
 | Will "Encore" be played last at the 2027 Big Game halftime show? | $0.324 | 0 | 0.6% |
 | US x Iran Effective Ceasefire by November 30? | $0.310 | 0 | 1.0% |
 | Houthis capture Taiz city by December 31? | $0.308 | 0 | 1.3% |
+| Will Elon Musk post 1400+ tweets in December 2026? | $0.277 | 0 | 2.2% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.268 | 0 | 4.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.268 | 0 | 0.9% |
 | US x Iran Effective Ceasefire by December 31? | $0.251 | 0 | 1.9% |
-| Will Elon Musk post 1400+ tweets in December 2026? | $0.250 | 0 | 2.2% |
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.242 | 0 | 4.4% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.224 | 0 | 2.8% |
 | JD Vance Republican nomination odds leader on March 31? | $0.209 | 0 | 2.6% |
@@ -94,6 +94,7 @@
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
+| Will a single person become TIME's 2026 Person of the Year? | $0.057 | 0 | 1.4% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.055 | 0 | 3.6% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.053 | 0 | 1.4% |
@@ -118,7 +119,6 @@
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
 | Will The Odyssey be the #1 searched movie on Google this year? | $0.030 | 1 | 1.1% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
-| Will a single person become TIME's 2026 Person of the Year? | $0.029 | 0 | 1.4% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.1% |
@@ -132,7 +132,7 @@
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.002 | 0 | 0.0% |
 
-126 times it pulled its orders for safety (fast move or other makers leaving).
+127 times it pulled its orders for safety (fast move or other makers leaving).
 
 27 paper fills (price moved through our order).
 
