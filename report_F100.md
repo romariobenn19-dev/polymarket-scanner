@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-658.5 hours, 2026-11-12 16:57:15 → 2026-12-10 03:29:03 UTC, budget $100
+659.0 hours, 2026-11-12 16:57:15 → 2026-12-10 03:58:59 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+17.43 |
+| Rewards earned | $+17.48 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-10.84 |
-| **Net result** | **$+6.59** (+6.6%) |
+| **Net result** | **$+6.64** (+6.6%) |
 | At this rate, per day | $+0.24 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -19,7 +19,7 @@
 | Will the Iranian regime fall before 2028? | $1.111 | 2 | 5.8% |
 | Next Israeli government formed by December 31, 2026? | $0.945 | 2 | 5.6% |
 | Another GTA VI trailer released by November 30? | $0.822 | 0 | 4.0% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.706 | 0 | 6.1% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.737 | 0 | 5.8% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.673 | 2 | 3.8% |
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
@@ -97,6 +97,7 @@
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.031 | 0 | 0.8% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.029 | 0 | 1.3% |
+| Will Anthropic be the best AI lab on February 15, 2027? | $0.029 | 0 | 2.1% |
 | Will Rockstar release GTA VI on PC in January 2027 (ET)? | $0.029 | 0 | 5.5% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will Fernando Mendoza win the 2026 NFL Offensive Rookie of the Year aw | $0.028 | 0 | 4.7% |
@@ -112,7 +113,6 @@
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 22, 2027? | $0.014 | 0 | 0.7% |
-| Will Anthropic be the best AI lab on February 15, 2027? | $0.011 | 0 | 1.7% |
 | Taylor Swift pregnant before 2027? | $0.010 | 0 | 1.6% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |

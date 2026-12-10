@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-377.6 hours, 2026-11-24 09:52:24 → 2026-12-10 03:29:04 UTC, budget $500
+378.1 hours, 2026-11-24 09:52:24 → 2026-12-10 03:58:53 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+36.40 |
+| Rewards earned | $+36.61 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-21.22 |
-| **Net result** | **$+15.18** (+3.0%) |
-| At this rate, per day | $+0.96 |
+| **Net result** | **$+15.39** (+3.1%) |
+| At this rate, per day | $+0.98 |
 | Still holding (at midpoint) | $4.00 |
 
 ## Markets quoted
@@ -26,11 +26,11 @@
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.968 | 2 | 3.2% |
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.931 | 0 | 2.4% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.891 | 0 | 5.0% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.881 | 2 | 3.9% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.852 | 0 | 5.1% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.707 | 0 | 0.8% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.677 | 0 | 2.0% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.608 | 0 | 0.8% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.664 | 0 | 0.8% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.479 | 0 | 1.6% |
@@ -53,8 +53,8 @@
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.278 | 0 | 4.9% |
 | Will Take-Two report between 30 million and 33 million GTA VI units so | $0.264 | 0 | 3.3% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.246 | 0 | 3.5% |
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.240 | 2 | 1.9% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.214 | 0 | 3.6% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.203 | 0 | 4.0% |
 | Will the Ornn H200 Index be at least $6.50 on December 31, 2026? | $0.203 | 0 | 4.7% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
@@ -98,6 +98,7 @@
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will the next Claude Opus model (5.6+) debut at a score of at least 15 | $0.068 | 0 | 5.4% |
+| Will Anthropic be the best AI lab on February 15, 2027? | $0.065 | 0 | 4.7% |
 | Mohammad Reza Sheibani leaves Lebanon by March 31, 2027? | $0.065 | 0 | 3.9% |
 | Israel x Iran ceasefire continues through December 31? | $0.061 | 0 | 0.9% |
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Re | $0.060 | 0 | 3.8% |
@@ -108,6 +109,7 @@
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.057 | 0 | 3.7% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.056 | 0 | 2.0% |
+| Next Claude Opus (5.6+) released by December 16, 2026? | $0.056 | 0 | 6.5% |
 | Iran full airspace closure by February 28, 2027? | $0.055 | 0 | 1.1% |
 | Will Anna Kelly be the next White House Press Secretary? | $0.055 | 0 | 0.9% |
 | Taylor Swift pregnant before 2027? | $0.053 | 0 | 5.2% |
@@ -120,24 +122,22 @@
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.050 | 0 | 0.5% |
 | Anthropic announces it has achieved AGI before 2028? | $0.048 | 0 | 2.3% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.047 | 0 | 1.4% |
+| Will US births in 2026 be between 3.56 million and 3.59 million? | $0.047 | 0 | 3.9% |
+| Will Anthropic have the best Math AI model at the end of February 2027 | $0.045 | 0 | 3.9% |
 | US x Iran effective ceasefire continues through January 15, 2027? | $0.043 | 0 | 3.4% |
 | Ilhan Omar arrested by June 30, 2027? | $0.043 | 0 | 2.0% |
 | Israel x Iran ceasefire continues through December 18? | $0.042 | 0 | 1.2% |
 | Russia x Ukraine ceasefire agreement by February 28, 2027? | $0.039 | 0 | 0.8% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
-| Will Anthropic be the best AI lab on February 15, 2027? | $0.033 | 0 | 4.8% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 7.9% |
-| Next Claude Opus (5.6+) released by December 16, 2026? | $0.032 | 0 | 6.2% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
-| Will US births in 2026 be between 3.56 million and 3.59 million? | $0.032 | 0 | 5.2% |
 | Jensen Huang publicly testifies before Congress again by January 31, 2 | $0.031 | 0 | 3.9% |
 | Will The Odyssey be the #1 searched movie on Google this year? | $0.030 | 1 | 1.1% |
 | Will Avengers: Doomsday be the top grossing movie of 2026? | $0.029 | 0 | 0.6% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
-| Will Anthropic have the best Math AI model at the end of February 2027 | $0.026 | 0 | 4.5% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Etched deal with a major AI lab announced before 2028? | $0.023 | 0 | 1.2% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
@@ -148,7 +148,7 @@
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
 
-149 times it pulled its orders for safety (fast move or other makers leaving).
+151 times it pulled its orders for safety (fast move or other makers leaving).
 
 37 paper fills (price moved through our order).
 

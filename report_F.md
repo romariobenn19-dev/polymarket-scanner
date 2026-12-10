@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-660.2 hours, 2026-11-12 15:14:49 → 2026-12-10 03:29:14 UTC, budget $50
+660.7 hours, 2026-11-12 15:14:49 → 2026-12-10 03:59:02 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+3.77 |
+| Rewards earned | $+3.80 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.25 |
-| **Net result** | **$+0.53** (+1.1%) |
+| **Net result** | **$+0.56** (+1.1%) |
 | At this rate, per day | $+0.02 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -31,6 +31,7 @@
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
 | Next GPT Sol (6.3+) released by December 31, 2026? | $0.066 | 0 | 6.4% |
 | Will Riyadh airport be closed by December 15, 2026? | $0.066 | 0 | 15.8% |
+| Will Anthropic be the best AI lab on February 15, 2027? | $0.065 | 0 | 4.7% |
 | Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.065 | 0 | 0.5% |
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.057 | 0 | 3.7% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
@@ -51,7 +52,6 @@
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
 | Cloudflare warning finding revealed as Anthropic's by March 31? | $0.037 | 0 | 5.9% |
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
-| Will Anthropic be the best AI lab on February 15, 2027? | $0.033 | 0 | 4.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
 | Will The Odyssey be the #1 searched movie on Google this year? | $0.032 | 1 | 1.1% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.031 | 0 | 0.8% |

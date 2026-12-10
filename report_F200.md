@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-658.5 hours, 2026-11-12 16:57:15 → 2026-12-10 03:29:00 UTC, budget $200
+659.0 hours, 2026-11-12 16:57:15 → 2026-12-10 03:58:54 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+28.41 |
+| Rewards earned | $+28.48 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-11.69 |
-| **Net result** | **$+16.72** (+8.4%) |
+| **Net result** | **$+16.79** (+8.4%) |
 | At this rate, per day | $+0.61 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -20,7 +20,7 @@
 | Iran leadership change by June 30, 2027? | $1.532 | 2 | 3.7% |
 | Next Israeli government formed by December 31, 2026? | $0.985 | 2 | 5.8% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.910 | 2 | 3.8% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.853 | 0 | 1.9% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.891 | 0 | 1.9% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.816 | 0 | 1.2% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
@@ -93,6 +93,7 @@
 | Etched deal with a major AI lab announced before 2028? | $0.070 | 0 | 1.7% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.068 | 0 | 5.8% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.065 | 0 | 0.4% |
+| Will Anthropic be the best AI lab on February 15, 2027? | $0.065 | 0 | 4.7% |
 | Mohammad Reza Sheibani leaves Lebanon by March 31, 2027? | $0.065 | 0 | 3.9% |
 | Taylor Swift pregnant before 2028? | $0.064 | 0 | 1.6% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
@@ -120,7 +121,6 @@
 | AI labs announce 1 Millennium solution in 2026? | $0.035 | 0 | 0.5% |
 | Will Take-Two report between 30 million and 33 million GTA VI units so | $0.034 | 0 | 1.9% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 8.0% |
-| Will Anthropic be the best AI lab on February 15, 2027? | $0.033 | 0 | 4.8% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.033 | 0 | 0.5% |
 | Taylor Swift pregnant before 2027? | $0.032 | 0 | 4.7% |
 | Will The Odyssey be the #1 searched movie on Google this year? | $0.030 | 1 | 1.1% |
