@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-662.1 hours, 2026-11-12 16:57:15 → 2026-12-10 07:00:54 UTC, budget $200
+662.6 hours, 2026-11-12 16:57:15 → 2026-12-10 07:31:17 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+28.84 |
+| Rewards earned | $+28.89 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-11.69 |
-| **Net result** | **$+17.15** (+8.6%) |
+| **Net result** | **$+17.20** (+8.6%) |
 | At this rate, per day | $+0.62 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -62,13 +62,13 @@
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.153 | 0 | 2.9% |
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.150 | 0 | 6.0% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.149 | 0 | 2.8% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
 | Will China blockade Taiwan by December 31, 2027? | $0.139 | 2 | 4.2% |
 | Anthropic announces its own chip before 2028? | $0.128 | 0 | 1.5% |
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.125 | 0 | 1.6% |
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.113 | 0 | 0.4% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.113 | 0 | 2.7% |
 | Israel x Iran ceasefire continues through December 31, 2027? | $0.112 | 0 | 3.3% |
 | Will a single person become TIME's 2026 Person of the Year? | $0.108 | 0 | 1.4% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
@@ -138,8 +138,8 @@
 | Claude 6 released by March 31, 2027? | $0.015 | 0 | 1.0% |
 | Will Scott Colom be TIME Person of the Year 2026? | $0.015 | 0 | 1.2% |
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
+| Will secp256k1 be broken by June 30, 2027? | $0.014 | 0 | 1.6% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.002 | 0 | 0.0% |
-| Will secp256k1 be broken by June 30, 2027? | $0.001 | 0 | 1.4% |
 
 136 times it pulled its orders for safety (fast move or other makers leaving).
 

@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-662.1 hours, 2026-11-12 16:57:15 → 2026-12-10 07:01:09 UTC, budget $100
+662.6 hours, 2026-11-12 16:57:15 → 2026-12-10 07:31:17 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+17.71 |
+| Rewards earned | $+17.74 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-10.84 |
-| **Net result** | **$+6.87** (+6.9%) |
+| **Net result** | **$+6.90** (+6.9%) |
 | At this rate, per day | $+0.25 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -33,12 +33,12 @@
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.254 | 2 | 1.8% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.207 | 0 | 2.8% |
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.200 | 2 | 7.7% |
 | Anthropic announces its own chip before 2028? | $0.197 | 0 | 1.6% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.175 | 2 | 1.0% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.172 | 0 | 2.7% |
 | Israel x Iran ceasefire continues through January 31, 2027? | $0.165 | 0 | 4.0% |
 | Will the Bank of England make no change to the Bank Rate at the Februa | $0.152 | 0 | 5.3% |
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |

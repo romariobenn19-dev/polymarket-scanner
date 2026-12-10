@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-381.1 hours, 2026-11-24 09:52:24 → 2026-12-10 07:00:58 UTC, budget $500
+381.6 hours, 2026-11-24 09:52:24 → 2026-12-10 07:31:14 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+37.52 |
+| Rewards earned | $+37.64 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-21.22 |
-| **Net result** | **$+16.30** (+3.3%) |
+| **Net result** | **$+16.41** (+3.3%) |
 | At this rate, per day | $+1.03 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -28,27 +28,27 @@
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.931 | 0 | 2.4% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.891 | 0 | 5.0% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.881 | 2 | 3.9% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.779 | 0 | 0.8% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.836 | 0 | 0.8% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.707 | 0 | 0.8% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.677 | 0 | 2.0% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.479 | 0 | 1.6% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.478 | 0 | 0.6% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.454 | 0 | 3.1% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.451 | 0 | 0.5% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.436 | 0 | 2.5% |
 | Netanyahu out by December 13, 2026? | $0.425 | 0 | 1.2% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.425 | 0 | 1.4% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.418 | 0 | 3.1% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.391 | 0 | 3.8% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.362 | 2 | 1.3% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.344 | 0 | 2.8% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.336 | 0 | 3.8% |
+| Cuban regime falls by December 31, 2027? | $0.313 | 0 | 2.5% |
 | Government shutdown by December 31, 2027? | $0.299 | 0 | 3.6% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.299 | 0 | 4.3% |
-| Cuban regime falls by December 31, 2027? | $0.289 | 0 | 2.5% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.280 | 0 | 3.6% |
