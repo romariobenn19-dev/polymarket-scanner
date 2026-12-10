@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-660.5 hours, 2026-11-12 16:57:15 → 2026-12-10 05:30:14 UTC, budget $100
+661.1 hours, 2026-11-12 16:57:15 → 2026-12-10 06:00:30 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+17.60 |
+| Rewards earned | $+17.65 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-10.84 |
-| **Net result** | **$+6.76** (+6.8%) |
+| **Net result** | **$+6.81** (+6.8%) |
 | At this rate, per day | $+0.25 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -27,10 +27,10 @@
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Next Israeli government formed by December 15, 2026? | $0.351 | 0 | 3.4% |
 | Netanyahu out by December 13, 2026? | $0.321 | 0 | 1.1% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.297 | 0 | 1.1% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.280 | 0 | 2.4% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.279 | 0 | 3.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.267 | 0 | 1.0% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.254 | 2 | 1.8% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.200 | 2 | 7.7% |
@@ -38,10 +38,10 @@
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.175 | 2 | 1.0% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.170 | 0 | 2.7% |
 | Israel x Iran ceasefire continues through January 31, 2027? | $0.165 | 0 | 4.0% |
 | Will the Bank of England make no change to the Bank Rate at the Februa | $0.152 | 0 | 5.3% |
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.148 | 0 | 2.9% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.142 | 0 | 4.5% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |

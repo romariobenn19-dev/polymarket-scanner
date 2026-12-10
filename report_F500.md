@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-379.6 hours, 2026-11-24 09:52:24 → 2026-12-10 05:30:16 UTC, budget $500
+380.1 hours, 2026-11-24 09:52:24 → 2026-12-10 06:00:24 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+37.05 |
+| Rewards earned | $+37.20 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-21.22 |
-| **Net result** | **$+15.83** (+3.2%) |
-| At this rate, per day | $+1.00 |
+| **Net result** | **$+15.98** (+3.2%) |
+| At this rate, per day | $+1.01 |
 | Still holding (at midpoint) | $4.00 |
 
 ## Markets quoted
@@ -19,7 +19,7 @@
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $1.568 | 0 | 0.9% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.114 | 0 | 1.6% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.115 | 0 | 1.6% |
 | JD Vance Republican nomination odds leader on March 31? | $1.063 | 0 | 1.9% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $1.018 | 0 | 0.6% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.980 | 4 | 2.1% |
@@ -28,8 +28,8 @@
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.931 | 0 | 2.4% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.891 | 0 | 5.0% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.881 | 2 | 3.9% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.721 | 0 | 0.8% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.707 | 0 | 0.8% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.691 | 0 | 0.8% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.677 | 0 | 2.0% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
@@ -42,18 +42,18 @@
 | Will Predict.fun launch a token by December 31, 2026? | $0.391 | 0 | 3.8% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.362 | 2 | 1.3% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.359 | 0 | 3.2% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.344 | 0 | 2.8% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.336 | 0 | 3.8% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.336 | 0 | 3.3% |
 | Government shutdown by December 31, 2027? | $0.299 | 0 | 3.6% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.299 | 0 | 4.3% |
+| Cuban regime falls by December 31, 2027? | $0.288 | 0 | 2.5% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.280 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.278 | 0 | 4.9% |
 | Will Take-Two report between 30 million and 33 million GTA VI units so | $0.264 | 0 | 3.3% |
-| Cuban regime falls by December 31, 2027? | $0.262 | 0 | 2.5% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.240 | 2 | 1.9% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.203 | 0 | 4.0% |
@@ -67,11 +67,11 @@
 | US announces end of Iranian blockade by January 31, 2027? | $0.180 | 0 | 1.1% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Will the Bank of England make no change to the Bank Rate at the Februa | $0.162 | 0 | 5.5% |
+| Will Anthropic be the best AI lab on February 15, 2027? | $0.161 | 0 | 3.9% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.161 | 2 | 3.7% |
 | Will NVIDIA resume China AI chip shipments by December 31, 2027? | $0.159 | 0 | 0.3% |
 | Anthropic announces its own chip before 2028? | $0.154 | 0 | 1.5% |
 | Russia x Ukraine ceasefire agreement by May 31, 2027? | $0.139 | 0 | 3.2% |
-| Will Anthropic be the best AI lab on February 15, 2027? | $0.137 | 0 | 3.9% |
 | US-Iran Hormuz Agreement by January 31, 2027? | $0.135 | 0 | 1.6% |
 | Will Donald Trump post 60-79 Truth Social posts from November 27 to De | $0.130 | 0 | 4.2% |
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.124 | 0 | 1.6% |
@@ -98,6 +98,7 @@
 | Will Discord not IPO by December 31, 2027? | $0.075 | 0 | 3.6% |
 | Will the RSA-1024 challenge number be factored by December 31, 2027? | $0.074 | 0 | 7.2% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
+| Will Google be the best AI lab at the end of February 2027? | $0.071 | 0 | 3.6% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will the next Claude Opus model (5.6+) debut at a score of at least 15 | $0.068 | 0 | 5.4% |
 | Mohammad Reza Sheibani leaves Lebanon by March 31, 2027? | $0.065 | 0 | 3.9% |
@@ -131,7 +132,6 @@
 | Russia x Ukraine ceasefire agreement by February 28, 2027? | $0.039 | 0 | 0.8% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
-| Will Google be the best AI lab at the end of February 2027? | $0.035 | 0 | 3.3% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 7.9% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
 | Jensen Huang publicly testifies before Congress again by January 31, 2 | $0.031 | 0 | 3.9% |
@@ -149,6 +149,7 @@
 | Will Scott Colom be TIME Person of the Year 2026? | $0.015 | 0 | 1.2% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
+| Russia x Ukraine major prisoner exchange by December 31, 2026? | $0.001 | 0 | 3.3% |
 
 153 times it pulled its orders for safety (fast move or other makers leaving).
 

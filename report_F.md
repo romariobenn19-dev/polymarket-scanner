@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-662.3 hours, 2026-11-12 15:14:49 → 2026-12-10 05:30:20 UTC, budget $50
+662.8 hours, 2026-11-12 15:14:49 → 2026-12-10 06:00:42 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+3.87 |
+| Rewards earned | $+3.90 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.25 |
-| **Net result** | **$+0.63** (+1.3%) |
+| **Net result** | **$+0.66** (+1.3%) |
 | At this rate, per day | $+0.02 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -21,11 +21,11 @@
 | Israel x Iran ceasefire continues through January 31, 2027? | $0.151 | 0 | 3.6% |
 | AI lab announces Riemann Hypothesis solution next? | $0.149 | 0 | 2.7% |
 | Will a Meta AI model reach 1515 Overall Arena Score by March 31, 2027? | $0.139 | 0 | 6.7% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.122 | 0 | 0.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.113 | 0 | 2.9% |
-| Will Anthropic be the best AI lab on February 15, 2027? | $0.107 | 0 | 3.8% |
+| Will Anthropic be the best AI lab on February 15, 2027? | $0.108 | 0 | 3.8% |
 | Next Claude Opus (5.6+) released by December 31, 2026? | $0.102 | 0 | 3.4% |
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Re | $0.097 | 2 | 4.1% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.092 | 0 | 0.6% |
 | Russian missile or drone impact in an EU country by December 31, 2026? | $0.089 | 0 | 5.4% |
 | Will the next Russia-Ukraine senior diplomatic meeting take place in t | $0.080 | 0 | 6.2% |
 | Will Luka Doncic lead the NBA in three-pointers made per game in 2026- | $0.079 | 0 | 8.4% |

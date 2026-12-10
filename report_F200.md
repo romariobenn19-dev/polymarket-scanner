@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-660.5 hours, 2026-11-12 16:57:15 → 2026-12-10 05:30:13 UTC, budget $200
+661.1 hours, 2026-11-12 16:57:15 → 2026-12-10 06:00:21 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+28.64 |
+| Rewards earned | $+28.69 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-11.69 |
-| **Net result** | **$+16.95** (+8.5%) |
+| **Net result** | **$+17.00** (+8.5%) |
 | At this rate, per day | $+0.62 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -24,7 +24,7 @@
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.816 | 0 | 1.2% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.653 | 0 | 0.8% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.682 | 0 | 0.8% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.610 | 0 | 2.0% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.560 | 0 | 7.1% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
@@ -68,13 +68,13 @@
 | Will Rockstar release GTA VI on PC after March 2027? | $0.114 | 0 | 1.6% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.113 | 0 | 0.4% |
 | Israel x Iran ceasefire continues through December 31, 2027? | $0.112 | 0 | 3.3% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.111 | 0 | 2.7% |
 | Will a single person become TIME's 2026 Person of the Year? | $0.108 | 0 | 1.4% |
 | Will Anthropic be the best AI lab on February 15, 2027? | $0.107 | 0 | 3.8% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.102 | 0 | 4.1% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
 | GTA VI Online released by June 30, 2027? | $0.097 | 0 | 0.5% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.090 | 0 | 2.8% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.088 | 0 | 1.5% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.087 | 0 | 1.3% |
