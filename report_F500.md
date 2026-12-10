@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-380.6 hours, 2026-11-24 09:52:24 → 2026-12-10 06:30:45 UTC, budget $500
+381.1 hours, 2026-11-24 09:52:24 → 2026-12-10 07:00:58 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+37.36 |
+| Rewards earned | $+37.52 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-21.22 |
-| **Net result** | **$+16.14** (+3.2%) |
-| At this rate, per day | $+1.02 |
+| **Net result** | **$+16.30** (+3.3%) |
+| At this rate, per day | $+1.03 |
 | Still holding (at midpoint) | $4.00 |
 
 ## Markets quoted
@@ -18,7 +18,7 @@
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $1.568 | 0 | 0.9% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.159 | 0 | 1.6% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.187 | 0 | 1.6% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | JD Vance Republican nomination odds leader on March 31? | $1.063 | 0 | 1.9% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $1.018 | 0 | 0.6% |
@@ -28,7 +28,7 @@
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.931 | 0 | 2.4% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.891 | 0 | 5.0% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.881 | 2 | 3.9% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.752 | 0 | 0.8% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.779 | 0 | 0.8% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.707 | 0 | 0.8% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.677 | 0 | 2.0% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
@@ -39,8 +39,8 @@
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.436 | 0 | 2.5% |
 | Netanyahu out by December 13, 2026? | $0.425 | 0 | 1.2% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.425 | 0 | 1.4% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.418 | 0 | 3.1% |
 | Will Predict.fun launch a token by December 31, 2026? | $0.391 | 0 | 3.8% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.387 | 0 | 3.1% |
 | Will Ulf Kristersson be the next Prime Minister of Sweden? | $0.365 | 0 | 1.8% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.362 | 2 | 1.3% |
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
@@ -48,13 +48,14 @@
 | US announces end of Iranian blockade by February 28, 2027? | $0.336 | 0 | 3.8% |
 | Government shutdown by December 31, 2027? | $0.299 | 0 | 3.6% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.299 | 0 | 4.3% |
-| Cuban regime falls by December 31, 2027? | $0.288 | 0 | 2.5% |
+| Cuban regime falls by December 31, 2027? | $0.289 | 0 | 2.5% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.280 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.278 | 0 | 4.9% |
 | Will Take-Two report between 30 million and 33 million GTA VI units so | $0.264 | 0 | 3.3% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
+| Will Anthropic be the best AI lab on February 15, 2027? | $0.247 | 0 | 4.9% |
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.240 | 2 | 1.9% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.203 | 0 | 4.0% |
 | Will the Ornn H200 Index be at least $6.50 on December 31, 2026? | $0.203 | 0 | 4.7% |
@@ -62,7 +63,6 @@
 | Taylor Swift pregnant before 2028? | $0.200 | 0 | 2.7% |
 | Will China blockade Taiwan by December 31, 2027? | $0.199 | 0 | 5.7% |
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.199 | 2 | 7.4% |
-| Will Anthropic be the best AI lab on February 15, 2027? | $0.198 | 0 | 4.3% |
 | Israel x Iran ceasefire continues through January 31, 2027? | $0.193 | 0 | 3.3% |
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.180 | 0 | 1.1% |
@@ -124,6 +124,7 @@
 | Will an AI lab announce another Millennium Prize solution by December  | $0.050 | 0 | 2.7% |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.050 | 0 | 0.5% |
 | Anthropic announces it has achieved AGI before 2028? | $0.048 | 0 | 2.3% |
+| Russia x Ukraine major prisoner exchange by December 31, 2026? | $0.047 | 0 | 2.5% |
 | Will US births in 2026 be between 3.56 million and 3.59 million? | $0.047 | 0 | 3.9% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.047 | 0 | 1.4% |
 | US x Iran effective ceasefire continues through January 15, 2027? | $0.043 | 0 | 3.4% |
@@ -140,7 +141,6 @@
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
-| Russia x Ukraine major prisoner exchange by December 31, 2026? | $0.026 | 0 | 2.7% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Etched deal with a major AI lab announced before 2028? | $0.023 | 0 | 1.2% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |

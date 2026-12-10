@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-661.6 hours, 2026-11-12 16:57:15 → 2026-12-10 06:30:52 UTC, budget $100
+662.1 hours, 2026-11-12 16:57:15 → 2026-12-10 07:01:09 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+17.68 |
+| Rewards earned | $+17.71 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-10.84 |
-| **Net result** | **$+6.84** (+6.8%) |
+| **Net result** | **$+6.87** (+6.9%) |
 | At this rate, per day | $+0.25 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -25,8 +25,8 @@
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.433 | 0 | 0.5% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.354 | 0 | 1.1% |
 | Next Israeli government formed by December 15, 2026? | $0.351 | 0 | 3.4% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.328 | 0 | 1.1% |
 | Netanyahu out by December 13, 2026? | $0.321 | 0 | 1.1% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.280 | 0 | 2.4% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.279 | 0 | 3.6% |
@@ -38,7 +38,7 @@
 | Kimberly Powell announced resignation or removal by December 31, 2026? | $0.195 | 0 | 1.3% |
 | Will Donald Trump post 60-79 Truth Social posts from November 24 to De | $0.191 | 2 | 6.1% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.175 | 2 | 1.0% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.170 | 0 | 2.7% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.172 | 0 | 2.7% |
 | Israel x Iran ceasefire continues through January 31, 2027? | $0.165 | 0 | 4.0% |
 | Will the Bank of England make no change to the Bank Rate at the Februa | $0.152 | 0 | 5.3% |
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
