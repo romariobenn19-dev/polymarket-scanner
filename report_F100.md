@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-659.0 hours, 2026-11-12 16:57:15 → 2026-12-10 03:58:59 UTC, budget $100
+659.5 hours, 2026-11-12 16:57:15 → 2026-12-10 04:29:47 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+17.48 |
+| Rewards earned | $+17.52 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-10.84 |
-| **Net result** | **$+6.64** (+6.6%) |
+| **Net result** | **$+6.68** (+6.7%) |
 | At this rate, per day | $+0.24 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -19,7 +19,7 @@
 | Will the Iranian regime fall before 2028? | $1.111 | 2 | 5.8% |
 | Next Israeli government formed by December 31, 2026? | $0.945 | 2 | 5.6% |
 | Another GTA VI trailer released by November 30? | $0.822 | 0 | 4.0% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.737 | 0 | 5.8% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.738 | 0 | 5.8% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.673 | 2 | 3.8% |
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
@@ -46,9 +46,9 @@
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.118 | 0 | 2.6% |
 | Israel x Iran ceasefire continues through December 31, 2027? | $0.111 | 0 | 3.3% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.111 | 0 | 3.6% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.107 | 0 | 4.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.097 | 0 | 4.7% |
 | JD Vance Republican nomination odds leader on March 31? | $0.091 | 0 | 2.8% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.087 | 0 | 1.7% |
@@ -70,6 +70,7 @@
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.056 | 0 | 3.7% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
+| Will Anthropic be the best AI lab on February 15, 2027? | $0.055 | 0 | 2.7% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.055 | 0 | 1.1% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.053 | 0 | 2.5% |
 | Jensen Huang publicly testifies before Congress again by January 31, 2 | $0.053 | 0 | 3.1% |
@@ -97,7 +98,6 @@
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.031 | 0 | 0.8% |
 | Kimberly Powell announced resignation or removal by November 30, 2026? | $0.030 | 0 | 1.4% |
 | Will Anthropic have a #1 AI model by December 31, 2026? | $0.029 | 0 | 1.3% |
-| Will Anthropic be the best AI lab on February 15, 2027? | $0.029 | 0 | 2.1% |
 | Will Rockstar release GTA VI on PC in January 2027 (ET)? | $0.029 | 0 | 5.5% |
 | Will Anthropic sell between 6% and 7% of its shares in its IPO? | $0.028 | 0 | 2.0% |
 | Will Fernando Mendoza win the 2026 NFL Offensive Rookie of the Year aw | $0.028 | 0 | 4.7% |
