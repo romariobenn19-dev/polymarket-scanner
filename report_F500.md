@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-366.9 hours, 2026-11-24 09:52:24 → 2026-12-09 16:46:29 UTC, budget $500
+377.6 hours, 2026-11-24 09:52:24 → 2026-12-10 03:29:04 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+36.14 |
+| Rewards earned | $+36.40 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-21.22 |
-| **Net result** | **$+14.91** (+3.0%) |
-| At this rate, per day | $+0.98 |
+| **Net result** | **$+15.18** (+3.0%) |
+| At this rate, per day | $+0.96 |
 | Still holding (at midpoint) | $4.00 |
 
 ## Markets quoted
@@ -27,10 +27,10 @@
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.931 | 0 | 2.4% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.881 | 2 | 3.9% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.781 | 0 | 5.2% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.852 | 0 | 5.1% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.707 | 0 | 0.8% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.677 | 0 | 2.0% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.576 | 0 | 0.7% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.608 | 0 | 0.8% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.479 | 0 | 1.6% |
@@ -54,6 +54,7 @@
 | Will Take-Two report between 30 million and 33 million GTA VI units so | $0.264 | 0 | 3.3% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.240 | 2 | 1.9% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.214 | 0 | 3.6% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.203 | 0 | 4.0% |
 | Will the Ornn H200 Index be at least $6.50 on December 31, 2026? | $0.203 | 0 | 4.7% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
@@ -64,7 +65,6 @@
 | Will Donald Trump post 60-79 Truth Social posts from December 1 to Dec | $0.189 | 0 | 5.4% |
 | US announces end of Iranian blockade by January 31, 2027? | $0.180 | 0 | 1.1% |
 | Cuban regime falls by December 31, 2027? | $0.180 | 0 | 2.6% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.179 | 0 | 3.6% |
 | Will AI solve 2 more Millennium Prize Problems in 2026? | $0.165 | 0 | 2.5% |
 | Will the Bank of England make no change to the Bank Rate at the Februa | $0.162 | 0 | 5.5% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.161 | 2 | 3.7% |
@@ -126,14 +126,18 @@
 | Russia x Ukraine ceasefire agreement by February 28, 2027? | $0.039 | 0 | 0.8% |
 | Russia x Ukraine Peace Combo by December 31, 2027? | $0.037 | 0 | 2.2% |
 | Netanyahu out by March 31, 2027? | $0.036 | 0 | 1.7% |
+| Will Anthropic be the best AI lab on February 15, 2027? | $0.033 | 0 | 4.8% |
 | US x Iran effective ceasefire continues through December 31, 2026? | $0.033 | 0 | 7.9% |
+| Next Claude Opus (5.6+) released by December 16, 2026? | $0.032 | 0 | 6.2% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.032 | 0 | 1.5% |
+| Will US births in 2026 be between 3.56 million and 3.59 million? | $0.032 | 0 | 5.2% |
 | Jensen Huang publicly testifies before Congress again by January 31, 2 | $0.031 | 0 | 3.9% |
 | Will The Odyssey be the #1 searched movie on Google this year? | $0.030 | 1 | 1.1% |
 | Will Avengers: Doomsday be the top grossing movie of 2026? | $0.029 | 0 | 0.6% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
+| Will Anthropic have the best Math AI model at the end of February 2027 | $0.026 | 0 | 4.5% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Etched deal with a major AI lab announced before 2028? | $0.023 | 0 | 1.2% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |

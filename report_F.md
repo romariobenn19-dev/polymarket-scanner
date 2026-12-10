@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-649.5 hours, 2026-11-12 15:14:49 → 2026-12-09 16:46:41 UTC, budget $50
+660.2 hours, 2026-11-12 15:14:49 → 2026-12-10 03:29:14 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+3.74 |
+| Rewards earned | $+3.77 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.25 |
-| **Net result** | **$+0.49** (+1.0%) |
+| **Net result** | **$+0.53** (+1.1%) |
 | At this rate, per day | $+0.02 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -51,6 +51,7 @@
 | Will Nscale IPO by December 31, 2027? | $0.038 | 0 | 4.5% |
 | Cloudflare warning finding revealed as Anthropic's by March 31? | $0.037 | 0 | 5.9% |
 | Will Russia capture Rai-Oleksandrivka by December 31? | $0.034 | 0 | 10.8% |
+| Will Anthropic be the best AI lab on February 15, 2027? | $0.033 | 0 | 4.8% |
 | Will "End of Beginning – Djo" be the top song for 2026? | $0.033 | 0 | 5.6% |
 | Will The Odyssey be the #1 searched movie on Google this year? | $0.032 | 1 | 1.1% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.031 | 0 | 0.8% |

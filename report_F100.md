@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-647.8 hours, 2026-11-12 16:57:15 → 2026-12-09 16:46:44 UTC, budget $100
+658.5 hours, 2026-11-12 16:57:15 → 2026-12-10 03:29:03 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+17.35 |
+| Rewards earned | $+17.43 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-10.84 |
-| **Net result** | **$+6.51** (+6.5%) |
+| **Net result** | **$+6.59** (+6.6%) |
 | At this rate, per day | $+0.24 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -19,10 +19,10 @@
 | Will the Iranian regime fall before 2028? | $1.111 | 2 | 5.8% |
 | Next Israeli government formed by December 31, 2026? | $0.945 | 2 | 5.6% |
 | Another GTA VI trailer released by November 30? | $0.822 | 0 | 4.0% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.706 | 0 | 6.1% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.673 | 2 | 3.8% |
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.636 | 0 | 6.3% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.433 | 0 | 0.5% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Next Israeli government formed by December 15, 2026? | $0.351 | 0 | 3.4% |
@@ -112,6 +112,7 @@
 | Claude 6 released by March 31, 2027? | $0.016 | 0 | 1.0% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.014 | 0 | 1.0% |
 | Pedro Sánchez out as PM of Spain by January 22, 2027? | $0.014 | 0 | 0.7% |
+| Will Anthropic be the best AI lab on February 15, 2027? | $0.011 | 0 | 1.7% |
 | Taylor Swift pregnant before 2027? | $0.010 | 0 | 1.6% |
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
