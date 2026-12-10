@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-381.6 hours, 2026-11-24 09:52:24 → 2026-12-10 07:31:14 UTC, budget $500
+382.2 hours, 2026-11-24 09:52:24 → 2026-12-10 08:01:32 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+37.64 |
+| Rewards earned | $+37.72 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-21.22 |
-| **Net result** | **$+16.41** (+3.3%) |
-| At this rate, per day | $+1.03 |
+| **Net result** | **$+16.50** (+3.3%) |
+| At this rate, per day | $+1.04 |
 | Still holding (at midpoint) | $4.00 |
 
 ## Markets quoted
@@ -18,7 +18,7 @@
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $1.568 | 0 | 0.9% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.187 | 0 | 1.6% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.189 | 0 | 1.6% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | JD Vance Republican nomination odds leader on March 31? | $1.063 | 0 | 1.9% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $1.018 | 0 | 0.6% |
@@ -28,14 +28,14 @@
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.931 | 0 | 2.4% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.891 | 0 | 5.0% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.881 | 2 | 3.9% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.836 | 0 | 0.8% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.871 | 0 | 0.8% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.707 | 0 | 0.8% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.677 | 0 | 2.0% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.487 | 0 | 3.1% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.479 | 0 | 1.6% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.478 | 0 | 0.6% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.454 | 0 | 3.1% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.451 | 0 | 0.5% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.436 | 0 | 2.5% |
 | Netanyahu out by December 13, 2026? | $0.425 | 0 | 1.2% |
@@ -46,7 +46,7 @@
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.344 | 0 | 2.8% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.336 | 0 | 3.8% |
-| Cuban regime falls by December 31, 2027? | $0.313 | 0 | 2.5% |
+| Cuban regime falls by December 31, 2027? | $0.328 | 0 | 2.4% |
 | Government shutdown by December 31, 2027? | $0.299 | 0 | 3.6% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.299 | 0 | 4.3% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
@@ -150,6 +150,7 @@
 | Will Scott Colom be TIME Person of the Year 2026? | $0.015 | 0 | 1.2% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
+| Will secp256k1 be broken by June 30, 2027? | $0.002 | 0 | 3.5% |
 
 155 times it pulled its orders for safety (fast move or other makers leaving).
 
