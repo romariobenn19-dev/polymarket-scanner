@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-661.1 hours, 2026-11-12 16:57:15 → 2026-12-10 06:00:30 UTC, budget $100
+661.6 hours, 2026-11-12 16:57:15 → 2026-12-10 06:30:52 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+17.65 |
+| Rewards earned | $+17.68 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-10.84 |
-| **Net result** | **$+6.81** (+6.8%) |
+| **Net result** | **$+6.84** (+6.8%) |
 | At this rate, per day | $+0.25 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -26,8 +26,8 @@
 | Will AI solve the Riemann Hypothesis in 2026? | $0.433 | 0 | 0.5% |
 | US x Iran Effective Ceasefire by November 30? | $0.371 | 0 | 1.1% |
 | Next Israeli government formed by December 15, 2026? | $0.351 | 0 | 3.4% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.328 | 0 | 1.1% |
 | Netanyahu out by December 13, 2026? | $0.321 | 0 | 1.1% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.297 | 0 | 1.1% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.280 | 0 | 2.4% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.279 | 0 | 3.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |

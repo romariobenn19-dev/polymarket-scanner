@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-661.1 hours, 2026-11-12 16:57:15 → 2026-12-10 06:00:21 UTC, budget $200
+661.6 hours, 2026-11-12 16:57:15 → 2026-12-10 06:30:52 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+28.69 |
+| Rewards earned | $+28.76 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-11.69 |
-| **Net result** | **$+17.00** (+8.5%) |
+| **Net result** | **$+17.07** (+8.5%) |
 | At this rate, per day | $+0.62 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -22,9 +22,9 @@
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.910 | 2 | 3.8% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.892 | 0 | 1.9% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.816 | 0 | 1.2% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.713 | 0 | 0.8% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.682 | 0 | 0.8% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.610 | 0 | 2.0% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.560 | 0 | 7.1% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
@@ -62,6 +62,7 @@
 | Will the next Fable model (5.2+) debut in the top 10 of the Text Arena | $0.151 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.150 | 0 | 6.0% |
 | Will Anthropic's IPO valuation be between $1.50T and $1.75T? | $0.146 | 0 | 3.6% |
+| Will Anthropic be the best AI lab on February 15, 2027? | $0.144 | 0 | 4.5% |
 | Will China blockade Taiwan by December 31, 2027? | $0.139 | 2 | 4.2% |
 | Anthropic announces its own chip before 2028? | $0.128 | 0 | 1.5% |
 | Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia | $0.125 | 0 | 1.6% |
@@ -70,7 +71,6 @@
 | Israel x Iran ceasefire continues through December 31, 2027? | $0.112 | 0 | 3.3% |
 | Next Grok Model (4.8+) released by December 22, 2026? | $0.111 | 0 | 2.7% |
 | Will a single person become TIME's 2026 Person of the Year? | $0.108 | 0 | 1.4% |
-| Will Anthropic be the best AI lab on February 15, 2027? | $0.107 | 0 | 3.8% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.102 | 0 | 4.1% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
@@ -140,7 +140,7 @@
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.002 | 0 | 0.0% |
 
-134 times it pulled its orders for safety (fast move or other makers leaving).
+136 times it pulled its orders for safety (fast move or other makers leaving).
 
 29 paper fills (price moved through our order).
 
