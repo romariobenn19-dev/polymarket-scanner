@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-659.5 hours, 2026-11-12 16:57:15 → 2026-12-10 04:29:47 UTC, budget $100
+660.0 hours, 2026-11-12 16:57:15 → 2026-12-10 05:00:00 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+17.52 |
+| Rewards earned | $+17.55 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-10.84 |
-| **Net result** | **$+6.68** (+6.7%) |
+| **Net result** | **$+6.70** (+6.7%) |
 | At this rate, per day | $+0.24 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -44,9 +44,9 @@
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.142 | 0 | 4.5% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.123 | 0 | 3.0% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.118 | 0 | 2.6% |
 | Israel x Iran ceasefire continues through December 31, 2027? | $0.111 | 0 | 3.3% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.111 | 0 | 3.6% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.107 | 0 | 4.5% |
 | US x Iran Effective Ceasefire by December 31? | $0.105 | 0 | 1.3% |
 | JD Vance Republican nomination odds leader on March 31? | $0.091 | 0 | 2.8% |
@@ -60,6 +60,7 @@
 | Will Discord not IPO by December 31, 2027? | $0.074 | 0 | 3.6% |
 | AI lab announces Riemann Hypothesis solution next? | $0.074 | 2 | 1.7% |
 | Will no Israeli government be formed after the 2026 Knesset election? | $0.074 | 0 | 4.6% |
+| Will Anthropic be the best AI lab on February 15, 2027? | $0.071 | 0 | 2.6% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.070 | 0 | 3.6% |
 | Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026? | $0.068 | 0 | 8.0% |
@@ -70,7 +71,6 @@
 | Will CDU win the most seats in the 2027 Schleswig-Holstein parliamenta | $0.056 | 0 | 3.7% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.056 | 0 | 2.6% |
-| Will Anthropic be the best AI lab on February 15, 2027? | $0.055 | 0 | 2.7% |
 | Russia x Ukraine energy ceasefire agreement by January 31, 2027? | $0.055 | 0 | 1.1% |
 | Zelenskyy out as Ukraine president by June 30, 2027? | $0.053 | 0 | 2.5% |
 | Jensen Huang publicly testifies before Congress again by January 31, 2 | $0.053 | 0 | 3.1% |

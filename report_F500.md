@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-378.6 hours, 2026-11-24 09:52:24 → 2026-12-10 04:29:34 UTC, budget $500
+379.1 hours, 2026-11-24 09:52:24 → 2026-12-10 04:59:49 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+36.78 |
+| Rewards earned | $+36.91 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-21.22 |
-| **Net result** | **$+15.56** (+3.1%) |
+| **Net result** | **$+15.69** (+3.1%) |
 | At this rate, per day | $+0.99 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -19,7 +19,7 @@
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $1.568 | 0 | 0.9% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.107 | 0 | 1.6% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.114 | 0 | 1.6% |
 | JD Vance Republican nomination odds leader on March 31? | $1.063 | 0 | 1.9% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $1.018 | 0 | 0.6% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.980 | 4 | 2.1% |
@@ -45,17 +45,17 @@
 | Next Israeli government formed by December 15, 2026? | $0.352 | 0 | 3.4% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.344 | 0 | 2.8% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.336 | 0 | 3.8% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.309 | 0 | 3.4% |
 | Government shutdown by December 31, 2027? | $0.299 | 0 | 3.6% |
 | Will the South African Reserve Bank make no change to the repo rate at | $0.299 | 0 | 4.3% |
 | Will no qualifying US-Iran senior diplomatic meeting take place by Dec | $0.285 | 0 | 3.0% |
 | Israel x Iran ceasefire continues through December 15? | $0.284 | 0 | 1.0% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.280 | 0 | 3.6% |
 | US x Iran effective ceasefire continues through December 22, 2026? | $0.278 | 0 | 4.9% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.278 | 0 | 3.4% |
 | Will Take-Two report between 30 million and 33 million GTA VI units so | $0.264 | 0 | 3.3% |
 | Another NVIDIA board member announced resignation or removal by Decemb | $0.261 | 0 | 0.3% |
 | Will Anthropic's valuation hit (HIGH) $1.75T by December 31? | $0.240 | 2 | 1.9% |
-| Cuban regime falls by December 31, 2027? | $0.206 | 0 | 2.5% |
+| Cuban regime falls by December 31, 2027? | $0.233 | 0 | 2.5% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.203 | 0 | 4.0% |
 | Will the Ornn H200 Index be at least $6.50 on December 31, 2026? | $0.203 | 0 | 4.7% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.202 | 0 | 2.4% |
@@ -85,10 +85,11 @@
 | Jon Ossoff 2028 presidential odds leader on December 31? | $0.109 | 0 | 1.8% |
 | Will the RSA-1024 challenge number be factored by March 31, 2027? | $0.108 | 0 | 3.6% |
 | Will TIME's Person of the Year for 2026 be a woman? | $0.107 | 0 | 2.6% |
+| Will Anthropic be the best AI lab on February 15, 2027? | $0.106 | 0 | 3.8% |
 | Will Applied Digital default before 2028? | $0.106 | 0 | 1.3% |
 | AI lab announces Riemann Hypothesis solution next? | $0.106 | 2 | 2.4% |
 | Pedro Sánchez out as PM of Spain by January 22, 2027? | $0.104 | 0 | 1.8% |
-| Will Anthropic be the best AI lab on February 15, 2027? | $0.091 | 0 | 4.4% |
+| Will Anthropic have the best Math AI model at the end of February 2027 | $0.096 | 0 | 3.8% |
 | US x Iran Effective Ceasefire by December 31? | $0.085 | 0 | 1.7% |
 | Will Luka Doncic lead the NBA in three-pointers made per game in 2026- | $0.080 | 0 | 8.5% |
 | Will the Central Bank of Chile make no change to the monetary policy r | $0.078 | 0 | 3.4% |
@@ -96,7 +97,6 @@
 | GTA VI Online released by March 31, 2027? | $0.075 | 0 | 1.1% |
 | Will Discord not IPO by December 31, 2027? | $0.075 | 0 | 3.6% |
 | Will the RSA-1024 challenge number be factored by December 31, 2027? | $0.074 | 0 | 7.2% |
-| Will Anthropic have the best Math AI model at the end of February 2027 | $0.073 | 0 | 4.0% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | $0.073 | 0 | 5.7% |
 | Will Fluidstack default before 2028? | $0.070 | 0 | 1.7% |
 | Will the next Claude Opus model (5.6+) debut at a score of at least 15 | $0.068 | 0 | 5.4% |
@@ -113,6 +113,7 @@
 | Next Claude Opus (5.6+) released by December 16, 2026? | $0.056 | 0 | 6.5% |
 | Iran full airspace closure by February 28, 2027? | $0.055 | 0 | 1.1% |
 | Will Anna Kelly be the next White House Press Secretary? | $0.055 | 0 | 0.9% |
+| Cloudflare warning revealed as an elliptic-curve weakness by March 31? | $0.055 | 0 | 0.9% |
 | Taylor Swift pregnant before 2027? | $0.053 | 0 | 5.2% |
 | Will the next Claude Sonnet model (5.6+) debut at a score of at least  | $0.052 | 0 | 4.2% |
 | Will a polynomial-time classical factoring algorithm be found by Decem | $0.052 | 0 | 0.6% |
@@ -138,7 +139,6 @@
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
-| Cloudflare warning revealed as an elliptic-curve weakness by March 31? | $0.026 | 0 | 1.3% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Etched deal with a major AI lab announced before 2028? | $0.023 | 0 | 1.2% |
 | Will Kuwait join the Abraham Accords before 2028? | $0.023 | 0 | 2.8% |
