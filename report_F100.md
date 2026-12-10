@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-663.1 hours, 2026-11-12 16:57:15 → 2026-12-10 08:01:36 UTC, budget $100
+663.5 hours, 2026-11-12 16:57:15 → 2026-12-10 08:29:03 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+17.78 |
+| Rewards earned | $+17.81 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-10.84 |
-| **Net result** | **$+6.94** (+6.9%) |
+| **Net result** | **$+6.96** (+7.0%) |
 | At this rate, per day | $+0.25 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -19,7 +19,7 @@
 | Will the Iranian regime fall before 2028? | $1.111 | 2 | 5.8% |
 | Next Israeli government formed by December 31, 2026? | $0.945 | 2 | 5.6% |
 | Another GTA VI trailer released by November 30? | $0.822 | 0 | 4.0% |
-| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.738 | 0 | 5.8% |
+| Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.745 | 0 | 5.5% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.673 | 2 | 3.8% |
 | Iran leadership change by June 30, 2027? | $0.646 | 0 | 3.8% |
@@ -31,8 +31,8 @@
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.280 | 0 | 2.4% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.279 | 0 | 3.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.263 | 0 | 2.8% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.254 | 2 | 1.8% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.240 | 0 | 2.9% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.200 | 2 | 7.7% |
 | Anthropic announces its own chip before 2028? | $0.197 | 0 | 1.6% |

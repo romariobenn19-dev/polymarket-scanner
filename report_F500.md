@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-382.2 hours, 2026-11-24 09:52:24 → 2026-12-10 08:01:32 UTC, budget $500
+382.6 hours, 2026-11-24 09:52:24 → 2026-12-10 08:28:52 UTC, budget $500
 
 | | |
 |---|---|
-| Rewards earned | $+37.72 |
+| Rewards earned | $+37.84 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-21.22 |
-| **Net result** | **$+16.50** (+3.3%) |
+| **Net result** | **$+16.62** (+3.3%) |
 | At this rate, per day | $+1.04 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -18,7 +18,7 @@
 | Cuban regime falls by June 30, 2027? | $2.171 | 0 | 10.4% |
 | Iran leadership change by June 30, 2027? | $1.658 | 2 | 3.7% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $1.568 | 0 | 0.9% |
-| Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.189 | 0 | 1.6% |
+| Pedro Sánchez out as PM of Spain by January 15, 2027? | $1.207 | 0 | 1.6% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $1.138 | 2 | 4.6% |
 | JD Vance Republican nomination odds leader on March 31? | $1.063 | 0 | 1.9% |
 | Will Lindsay Clancy be the #1 searched person on Google this year? | $1.018 | 0 | 0.6% |
@@ -26,14 +26,14 @@
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.968 | 2 | 3.2% |
 | Next Israeli government formed by December 31, 2026? | $0.968 | 2 | 4.0% |
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.931 | 0 | 2.4% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.927 | 0 | 0.9% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.891 | 0 | 5.0% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.881 | 2 | 3.9% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.871 | 0 | 0.8% |
 | Will Aaron Rodgers not sign with a team by January 11, 2027? | $0.707 | 0 | 0.8% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.677 | 0 | 2.0% |
 | Netanyahu out by end of 2026? | $0.572 | 6 | 6.5% |
 | GTA VI Online released by June 30, 2027? | $0.530 | 0 | 0.8% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.487 | 0 | 3.1% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.509 | 0 | 3.1% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.479 | 0 | 1.6% |
 | Howard Lutnick out as Secretary of Commerce by December 31? | $0.478 | 0 | 0.6% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.451 | 0 | 0.5% |
@@ -140,6 +140,7 @@
 | Will Avengers: Doomsday be the top grossing movie of 2026? | $0.029 | 0 | 0.6% |
 | AI labs announce 1 Millennium solution in 2026? | $0.028 | 0 | 0.5% |
 | Will ZywOo be the PGL Major Singapore 2026 MVP? | $0.027 | 0 | 2.0% |
+| Will secp256k1 be broken by June 30, 2027? | $0.027 | 0 | 3.3% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
 | Will "GTA VI: The Album" first week sales be at least 150k? | $0.023 | 2 | 3.0% |
 | Etched deal with a major AI lab announced before 2028? | $0.023 | 0 | 1.2% |
@@ -150,7 +151,6 @@
 | Will Scott Colom be TIME Person of the Year 2026? | $0.015 | 0 | 1.2% |
 | Will Tesla sell a Cybercab for 30k or less in 2026? | $0.013 | 0 | 1.4% |
 | Claude 6 released by March 31, 2027? | $0.005 | 0 | 0.3% |
-| Will secp256k1 be broken by June 30, 2027? | $0.002 | 0 | 3.5% |
 
 155 times it pulled its orders for safety (fast move or other makers leaving).
 

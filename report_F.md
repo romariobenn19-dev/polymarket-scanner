@@ -1,12 +1,12 @@
 # Rewards bot: paper results
 
-664.8 hours, 2026-11-12 15:14:49 → 2026-12-10 08:01:48 UTC, budget $50
+665.2 hours, 2026-11-12 15:14:49 → 2026-12-10 08:29:01 UTC, budget $50
 
 | | |
 |---|---|
-| Rewards earned | $+3.99 |
+| Rewards earned | $+4.01 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-3.25 |
-| **Net result** | **$+0.74** (+1.5%) |
+| **Net result** | **$+0.77** (+1.5%) |
 | At this rate, per day | $+0.03 |
 | Still holding (at midpoint) | $4.00 |
 
@@ -58,6 +58,7 @@
 | Israel x Iran ceasefire continues through December 31, 2027? | $0.029 | 0 | 1.8% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.027 | 0 | 4.2% |
 | Will Anyone's Legend win LPL 2027 Split 1? | $0.027 | 0 | 3.0% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.024 | 0 | 2.3% |
 | Next Claude Opus (5.6+) released by December 15, 2026? | $0.019 | 0 | 1.8% |
 | Netanyahu out by June 30, 2027? | $0.019 | 0 | 5.5% |
 | Will no next Israeli Minister of Interior be appointed by February 28, | $0.018 | 0 | 2.2% |
@@ -67,7 +68,6 @@
 | Will Nicolás Maduro be sentenced to no prison time? | $0.012 | 0 | 1.9% |
 | Tom Holland as Spider-Man? | $0.008 | 0 | 4.4% |
 | Will Drake be the second most streamed artist for 2026? | $0.005 | 0 | 1.1% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.002 | 0 | 2.5% |
 
 41 times it pulled its orders for safety (fast move or other makers leaving).
 

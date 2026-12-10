@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-663.1 hours, 2026-11-12 16:57:15 → 2026-12-10 08:01:40 UTC, budget $200
+663.5 hours, 2026-11-12 16:57:15 → 2026-12-10 08:29:06 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+28.94 |
+| Rewards earned | $+28.99 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-11.69 |
-| **Net result** | **$+17.25** (+8.6%) |
-| At this rate, per day | $+0.62 |
+| **Net result** | **$+17.30** (+8.7%) |
+| At this rate, per day | $+0.63 |
 | Still holding (at midpoint) | $4.00 |
 
 ## Markets quoted
@@ -22,7 +22,7 @@
 | Marco Rubio out as Secretary of State by March 31, 2027? | $0.910 | 2 | 3.8% |
 | Will Anthropic's valuation hit (HIGH) $2.0T by December 31? | $0.892 | 0 | 1.9% |
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.816 | 0 | 1.2% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.741 | 0 | 0.8% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.773 | 0 | 0.8% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.610 | 0 | 2.0% |
@@ -49,10 +49,10 @@
 | Marco Rubio Republican nomination odds runner-up on December 31? | $0.224 | 0 | 2.8% |
 | JD Vance Republican nomination odds leader on March 31? | $0.209 | 0 | 2.6% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.204 | 0 | 4.0% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.202 | 0 | 2.8% |
 | Will Anthropic be the best AI lab on February 15, 2027? | $0.193 | 0 | 5.3% |
 | Jon Ossoff Democratic nomination odds leader on December 31? | $0.181 | 2 | 3.9% |
 | Will Gina Hinojosa be TIME Person of the Year 2026? | $0.180 | 0 | 1.5% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.180 | 0 | 2.8% |
 | Pedro Sánchez out as PM of Spain by January 31, 2027? | $0.176 | 2 | 1.0% |
 | Will Donald Trump post 80-99 Truth Social posts from November 24 to De | $0.171 | 0 | 3.9% |
 | Cuban regime falls by December 31, 2027? | $0.165 | 0 | 2.6% |
