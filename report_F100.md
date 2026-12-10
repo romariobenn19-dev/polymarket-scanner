@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-660.0 hours, 2026-11-12 16:57:15 → 2026-12-10 05:00:00 UTC, budget $100
+660.5 hours, 2026-11-12 16:57:15 → 2026-12-10 05:30:14 UTC, budget $100
 
 | | |
 |---|---|
-| Rewards earned | $+17.55 |
+| Rewards earned | $+17.60 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-10.84 |
-| **Net result** | **$+6.70** (+6.7%) |
-| At this rate, per day | $+0.24 |
+| **Net result** | **$+6.76** (+6.8%) |
+| At this rate, per day | $+0.25 |
 | Still holding (at midpoint) | $4.00 |
 
 ## Markets quoted
@@ -30,8 +30,8 @@
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.280 | 0 | 2.4% |
 | Will the ECB make no change to the deposit facility rate at the March  | $0.279 | 0 | 3.6% |
 | Will Putin and Zelenskyy not meet by December 31, 2027? | $0.278 | 0 | 2.8% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.267 | 0 | 1.0% |
 | Will Elon Musk post 1400+ tweets in December 2026? | $0.254 | 2 | 1.8% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.241 | 0 | 1.0% |
 | Will the US Section 232 tariff rate on Canadian primary aluminum be >2 | $0.236 | 0 | 2.5% |
 | Next Astra Model (6.3+) released by December 31, 2026? | $0.200 | 2 | 7.7% |
 | Anthropic announces its own chip before 2028? | $0.197 | 0 | 1.6% |
@@ -41,10 +41,10 @@
 | Israel x Iran ceasefire continues through January 31, 2027? | $0.165 | 0 | 4.0% |
 | Will the Bank of England make no change to the Bank Rate at the Februa | $0.152 | 0 | 5.3% |
 | Will China blockade Taiwan by December 31, 2027? | $0.150 | 0 | 4.3% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.148 | 0 | 2.9% |
 | Will Jalen Brunson be TIME's Athlete of the Year for 2026? | $0.142 | 0 | 4.5% |
 | Will Anthropic's IPO valuation be between $1.25T and $1.50T? | $0.140 | 0 | 3.9% |
 | Hodge Conjecture solved by end of 2027? | $0.128 | 0 | 1.5% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.123 | 0 | 3.0% |
 | Will Anthropic announce a Millennium Prize solution by December 31, 20 | $0.118 | 0 | 2.6% |
 | Israel x Iran ceasefire continues through December 31, 2027? | $0.111 | 0 | 3.3% |
 | Will Benjamin Netanyahu be the next leader out before 2027? | $0.107 | 0 | 4.5% |
@@ -117,7 +117,7 @@
 | Pedro Sánchez out as PM of Spain by January 15, 2027? | $0.009 | 0 | 0.9% |
 | Will Denmark be 2nd in the World Happiness Report 2027? | $0.008 | 0 | 0.4% |
 
-113 times it pulled its orders for safety (fast move or other makers leaving).
+114 times it pulled its orders for safety (fast move or other makers leaving).
 
 23 paper fills (price moved through our order).
 

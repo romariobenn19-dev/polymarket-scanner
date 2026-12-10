@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-660.0 hours, 2026-11-12 16:57:15 → 2026-12-10 04:59:49 UTC, budget $200
+660.5 hours, 2026-11-12 16:57:15 → 2026-12-10 05:30:13 UTC, budget $200
 
 | | |
 |---|---|
-| Rewards earned | $+28.59 |
+| Rewards earned | $+28.64 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-11.69 |
-| **Net result** | **$+16.90** (+8.4%) |
-| At this rate, per day | $+0.61 |
+| **Net result** | **$+16.95** (+8.5%) |
+| At this rate, per day | $+0.62 |
 | Still holding (at midpoint) | $4.00 |
 
 ## Markets quoted
@@ -24,7 +24,7 @@
 | Will 4 Jensen Huang affairs be reported by December 31? | $0.816 | 0 | 1.2% |
 | Another GTA VI trailer released by November 30? | $0.694 | 0 | 4.4% |
 | Netanyahu out by end of 2026? | $0.693 | 6 | 5.2% |
-| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.626 | 0 | 0.8% |
+| Howard Lutnick out as Secretary of Commerce by March 31, 2027? | $0.653 | 0 | 0.8% |
 | Will Vesna Spasojević Brkić be the next Prime Minister of Serbia? | $0.610 | 0 | 2.0% |
 | Will Dejan Šoškić be the next Prime Minister of Serbia? | $0.560 | 0 | 7.1% |
 | Will AI solve the Riemann Hypothesis in 2026? | $0.452 | 0 | 0.5% |
@@ -74,6 +74,7 @@
 | US x Iran effective ceasefire continues through January 31, 2027? | $0.102 | 0 | 4.1% |
 | Will the Xi and Takaichi handshake last 2–6 seconds during the summit? | $0.097 | 0 | 2.8% |
 | GTA VI Online released by June 30, 2027? | $0.097 | 0 | 0.5% |
+| Next Grok Model (4.8+) released by December 22, 2026? | $0.090 | 0 | 2.8% |
 | Will Ben Ferguson be the next White House Press Secretary? | $0.089 | 0 | 2.0% |
 | Alexandria Ocasio-Cortez Democratic nomination odds leader on December | $0.088 | 0 | 1.5% |
 | Will an AI lab announce another Millennium Prize solution by December  | $0.087 | 0 | 1.3% |
@@ -97,7 +98,6 @@
 | Mohammad Reza Sheibani leaves Lebanon by March 31, 2027? | $0.065 | 0 | 3.9% |
 | Taylor Swift pregnant before 2028? | $0.064 | 0 | 1.6% |
 | Will AI solve 0 more Millennium Prize Problems in 2026? | $0.064 | 0 | 0.5% |
-| Next Grok Model (4.8+) released by December 22, 2026? | $0.063 | 0 | 3.0% |
 | Netanyahu out by June 30, 2027? | $0.059 | 0 | 2.2% |
 | Iran full airspace closure by December 31? | $0.057 | 0 | 1.1% |
 | Will Donald Trump post 80-99 Truth Social posts from November 20 to No | $0.056 | 0 | 7.9% |
@@ -140,7 +140,7 @@
 | Russia x Ukraine ceasefire agreement by April 30, 2027? | $0.014 | 0 | 0.9% |
 | US announces end of Iranian blockade by February 28, 2027? | $0.002 | 0 | 0.0% |
 
-133 times it pulled its orders for safety (fast move or other makers leaving).
+134 times it pulled its orders for safety (fast move or other makers leaving).
 
 29 paper fills (price moved through our order).
 
