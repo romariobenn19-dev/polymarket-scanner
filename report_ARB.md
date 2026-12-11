@@ -1,20 +1,20 @@
 # Sum-to-one gaps (watch only, no trades)
 
-273 scans over 479.6 hours. A gap = buying 5 shares of every outcome costs under $0.99.
+274 scans over 480.1 hours. A gap = buying 5 shares of every outcome costs under $0.99.
 
 **Different markets with a gap: 20. Of those, settling within 14 days and not open to new outcomes: 4.**
 
 | Market | Outcomes | Best cost | Profit | Days to end | Yearly | New outcomes possible | Times seen |
 |---|---|---|---|---|---|---|---|
 | Bank of England Decision in April? | 5 | $0.866 | 13.4% | 143 | 44% | yes | 6 |
-| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 386 | 6% | yes | 97 |
+| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 386 | 6% | yes | 98 |
 | Maduro Prison Time? | 5 | $0.940 | 6.0% | 392 | 6% | no | 25 |
 | South Africa Annual Inflation 2026 | 10 | $0.942 | 5.8% | 46 | 52% | no | 17 |
 | Where will the next Russia-Ukraine senior diplomatic me | 29 | $0.942 | 5.8% | 388 | 6% | no | 12 |
 | Next leader out of power before 2027? | 22 | $0.943 | 5.7% | 36 | 69% | no | 2 |
 | Gavin Newsom 2028 election exact outcome? | 4 | $0.944 | 5.6% | 717 | 3% | no | 7 |
 | How many tropical cyclones will make landfall in China  | 6 | $0.945 | 5.5% | 213 | 10% | no | 9 |
-| Which Millennium Prize Problem will AI solve next? | 6 | $0.946 | 5.4% | 386 | 5% | no | 26 |
+| Which Millennium Prize Problem will AI solve next? | 6 | $0.946 | 5.4% | 386 | 5% | no | 27 |
 | Jon Ossoff 2028 election exact outcome? | 4 | $0.946 | 5.4% | 716 | 3% | no | 5 |
 | Perplexity IPO Closing Market Cap | 8 | $0.949 | 5.1% | 397 | 5% | no | 6 |
 | Tucker Carlson 2028 election exact outcome? | 4 | $0.952 | 4.8% | 715 | 3% | no | 40 |
