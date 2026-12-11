@@ -1,14 +1,14 @@
 # Rewards bot: paper results
 
-683.4 hours, 2026-11-12 15:14:48 → 2026-12-11 02:38:56 UTC, budget $50
+683.9 hours, 2026-11-12 15:14:48 → 2026-12-11 03:09:11 UTC, budget $50
 
 | | |
 |---|---|
 | Rewards earned | $+1.34 |
-| Gain/loss on shares bought and sold (valued at midpoint) | $+21.17 |
-| **Net result** | **$+22.51** (+45.0%) |
+| Gain/loss on shares bought and sold (valued at midpoint) | $+21.20 |
+| **Net result** | **$+22.54** (+45.1%) |
 | At this rate, per day | $+0.79 |
-| Still holding (at midpoint) | $70.97 |
+| Still holding (at midpoint) | $71.00 |
 
 ## Markets quoted
 
@@ -35,7 +35,7 @@
 | Next Gemini Flash Model (3.9+) released by December 31, 2026? | $0.006 | 1 | 10.2% |
 | Belgium snap election called by December 31? | $0.003 | 0 | 3.5% |
 
-10259 times it pulled its orders for safety (fast move or other makers leaving).
+10289 times it pulled its orders for safety (fast move or other makers leaving).
 
 5 paper fills (price moved through our order).
 
