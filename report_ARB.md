@@ -1,6 +1,6 @@
 # Sum-to-one gaps (watch only, no trades)
 
-316 scans over 552.5 hours. A gap = buying 5 shares of every outcome costs under $0.99.
+317 scans over 553.0 hours. A gap = buying 5 shares of every outcome costs under $0.99.
 
 **Different markets with a gap: 20. Of those, settling within 14 days and not open to new outcomes: 4.**
 
@@ -8,10 +8,10 @@
 |---|---|---|---|---|---|---|---|
 | Bank of England Decision in April? | 5 | $0.866 | 13.4% | 143 | 44% | yes | 6 |
 | Reserve Bank of New Zealand Decision in May? | 5 | $0.874 | 12.6% | 144 | 41% | yes | 2 |
-| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 383 | 6% | yes | 142 |
+| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 383 | 6% | yes | 143 |
 | Bank of Brazil Decision in April? | 5 | $0.937 | 6.3% | 136 | 19% | yes | 8 |
 | Maduro Prison Time? | 5 | $0.940 | 6.0% | 392 | 6% | no | 25 |
-| Pete Buttigieg 2028 election exact outcome? | 4 | $0.940 | 6.0% | 695 | 3% | no | 47 |
+| Pete Buttigieg 2028 election exact outcome? | 4 | $0.940 | 6.0% | 695 | 3% | no | 48 |
 | South Africa Annual Inflation 2026 | 10 | $0.942 | 5.8% | 46 | 52% | no | 17 |
 | Where will the next Russia-Ukraine senior diplomatic me | 29 | $0.942 | 5.8% | 388 | 6% | no | 12 |
 | Next leader out of power before 2027? | 22 | $0.943 | 5.7% | 36 | 69% | no | 2 |
