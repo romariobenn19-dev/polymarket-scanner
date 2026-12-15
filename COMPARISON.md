@@ -1,4 +1,4 @@
-# Paper test comparison (2026-12-15 15:25 UTC)
+# Paper test comparison (2026-12-15 15:55 UTC)
 
 Same live order books, no real orders. A uses $50; F runs with $50, $100, $200 and $500.
 
@@ -6,12 +6,12 @@ Same live order books, no real orders. A uses $50; F runs with $50, $100, $200 a
 |---|---|---|---|---|
 | What it does | Version 2 as is: both sides, halfway out | E + realistic fills, $1 payout floor, adjusted midpoint, 1 market per event, exit ramp, minute-level risk | Version F with $100 | Version F with $200 |
 | Budget | $50 | $50 | $100 | $200 |
-| Hours running | 254.2 | 253.7 | 251.7 | 251.1 |
+| Hours running | 254.7 | 254.2 | 252.2 | 251.6 |
 | Rewards (estimated) | $+1.34 | $+4.01 | $+17.81 | $+28.99 |
 | Rewards Polymarket would pay ($1+/market/day) | $+0.00 | $+0.00 | $+1.73 | $+1.73 |
 | Gain/loss on shares | $+21.29 | $-3.25 | $-10.84 | $-11.69 |
 | **Net result** | **$+22.63** | **$+0.77** | **$+6.96** | **$+17.30** |
-| Net per day (at this pace) | $+2.14 | $+0.07 | $+0.66 | $+1.65 |
+| Net per day (at this pace) | $+2.13 | $+0.07 | $+0.66 | $+1.65 |
 | Worst point | $-4.40 | $-1.29 | $-5.59 | $-6.60 |
 | Fills | 5 | 5 | 23 | 29 |
 | Safety pauses | 12540 | 41 | 115 | 136 |
