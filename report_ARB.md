@@ -1,6 +1,6 @@
 # Sum-to-one gaps (watch only, no trades)
 
-339 scans over 609.0 hours. A gap = buying 5 shares of every outcome costs under $0.99.
+340 scans over 609.5 hours. A gap = buying 5 shares of every outcome costs under $0.99.
 
 **Different markets with a gap: 20. Of those, settling within 14 days and not open to new outcomes: 4.**
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|---|---|
 | Bank of England Decision in April? | 5 | $0.866 | 13.4% | 136 | 44% | yes | 9 |
 | Reserve Bank of New Zealand Decision in May? | 5 | $0.874 | 12.6% | 144 | 41% | yes | 2 |
-| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 381 | 6% | yes | 165 |
+| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 381 | 6% | yes | 166 |
 | Bank of Brazil Decision in April? | 5 | $0.937 | 6.3% | 135 | 19% | yes | 19 |
 | Maduro Prison Time? | 5 | $0.940 | 6.0% | 392 | 6% | no | 25 |
 | Pete Buttigieg 2028 election exact outcome? | 4 | $0.940 | 6.0% | 695 | 3% | no | 50 |
@@ -21,8 +21,8 @@
 | Jon Ossoff 2028 election exact outcome? | 4 | $0.946 | 5.4% | 716 | 3% | no | 5 |
 | "Godzilla x Kong: Supernova" Opening Weekend Box Office | 7 | $0.948 | 5.2% | 105 | 20% | yes | 4 |
 | Perplexity IPO Closing Market Cap | 8 | $0.949 | 5.1% | 397 | 5% | no | 6 |
+| Big Game: Gatorade Shower Color | 7 | $0.949 | 5.1% | 61 | 37% | no | 4 |
 | Swiss National Bank Decision in September? | 5 | $0.949 | 5.1% | 282 | 7% | yes | 11 |
-| Big Game: Gatorade Shower Color | 7 | $0.950 | 5.0% | 61 | 36% | no | 3 |
 | Tucker Carlson 2028 election exact outcome? | 4 | $0.952 | 4.8% | 715 | 3% | no | 40 |
 | Josh Shapiro 2028 election exact outcome? | 4 | $0.954 | 4.6% | 699 | 3% | no | 9 |
 | Andy Beshear 2028 election exact outcome? | 4 | $0.954 | 4.6% | 717 | 2% | no | 2 |
