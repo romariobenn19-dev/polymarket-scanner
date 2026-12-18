@@ -1,6 +1,6 @@
 # Sum-to-one gaps (watch only, no trades)
 
-373 scans over 646.6 hours. A gap = buying 5 shares of every outcome costs under $0.99.
+374 scans over 647.1 hours. A gap = buying 5 shares of every outcome costs under $0.99.
 
 **Different markets with a gap: 20. Of those, settling within 14 days and not open to new outcomes: 4.**
 
@@ -8,8 +8,8 @@
 |---|---|---|---|---|---|---|---|
 | Bank of England Decision in April? | 5 | $0.866 | 13.4% | 136 | 44% | yes | 9 |
 | Reserve Bank of New Zealand Decision in May? | 5 | $0.874 | 12.6% | 144 | 41% | yes | 2 |
-| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 379 | 6% | yes | 207 |
-| ECB Interest Rates: April 2027 | 5 | $0.907 | 9.3% | 133 | 31% | yes | 3 |
+| ECB Interest Rates: April 2027 | 5 | $0.896 | 10.4% | 133 | 35% | yes | 4 |
+| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 379 | 6% | yes | 208 |
 | Bank of Brazil Decision in April? | 5 | $0.937 | 6.3% | 135 | 19% | yes | 19 |
 | Maduro Prison Time? | 5 | $0.940 | 6.0% | 392 | 6% | no | 25 |
 | Pete Buttigieg 2028 election exact outcome? | 4 | $0.940 | 6.0% | 695 | 3% | no | 50 |
@@ -25,5 +25,5 @@
 | Big Game: Gatorade Shower Color | 7 | $0.949 | 5.1% | 61 | 37% | no | 6 |
 | What will OpenAI's IPO valuation be? | 8 | $0.949 | 5.1% | 381 | 5% | no | 7 |
 | Swiss National Bank Decision in September? | 5 | $0.949 | 5.1% | 282 | 7% | yes | 11 |
-| OpenAI IPO Closing Market Cap | 7 | $0.952 | 4.8% | 380 | 5% | no | 17 |
+| OpenAI IPO Closing Market Cap | 7 | $0.952 | 4.8% | 379 | 5% | no | 18 |
 
