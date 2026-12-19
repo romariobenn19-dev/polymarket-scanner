@@ -1,6 +1,6 @@
 # Sum-to-one gaps (watch only, no trades)
 
-431 scans over 694.1 hours. A gap = buying 5 shares of every outcome costs under $0.99.
+432 scans over 694.6 hours. A gap = buying 5 shares of every outcome costs under $0.99.
 
 **Different markets with a gap: 20. Of those, settling within 14 days and not open to new outcomes: 5.**
 
@@ -9,8 +9,8 @@
 | Bank of England Decision in April? | 5 | $0.866 | 13.4% | 136 | 44% | yes | 9 |
 | Reserve Bank of New Zealand Decision in May? | 5 | $0.874 | 12.6% | 137 | 41% | yes | 3 |
 | ECB Interest Rates: April 2027 | 5 | $0.875 | 12.5% | 133 | 44% | yes | 6 |
-| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 377 | 6% | yes | 281 |
-| Bank of Brazil Decision in April? | 5 | $0.923 | 7.7% | 130 | 25% | yes | 28 |
+| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 377 | 6% | yes | 282 |
+| Bank of Brazil Decision in April? | 5 | $0.923 | 7.7% | 130 | 25% | yes | 29 |
 | Discord IPO Closing Market Cap | 8 | $0.934 | 6.6% | 378 | 7% | no | 8 |
 | Maduro Prison Time? | 5 | $0.940 | 6.0% | 392 | 6% | no | 25 |
 | Pete Buttigieg 2028 election exact outcome? | 4 | $0.940 | 6.0% | 695 | 3% | no | 50 |
@@ -24,6 +24,6 @@
 | "Godzilla x Kong: Supernova" Opening Weekend Box Office | 7 | $0.948 | 5.2% | 101 | 20% | yes | 5 |
 | Perplexity IPO Closing Market Cap | 8 | $0.949 | 5.1% | 397 | 5% | no | 6 |
 | Big Game: Gatorade Shower Color | 7 | $0.949 | 5.1% | 61 | 37% | no | 6 |
-| What will OpenAI's IPO valuation be? | 8 | $0.949 | 5.1% | 377 | 5% | no | 39 |
-| Swiss National Bank Decision in September? | 5 | $0.949 | 5.1% | 278 | 7% | yes | 45 |
+| What will OpenAI's IPO valuation be? | 8 | $0.949 | 5.1% | 377 | 5% | no | 40 |
+| Swiss National Bank Decision in September? | 5 | $0.949 | 5.1% | 278 | 7% | yes | 46 |
 
