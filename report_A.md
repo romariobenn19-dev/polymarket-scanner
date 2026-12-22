@@ -1,6 +1,6 @@
 # Rewards bot: paper results
 
-961.3 hours, 2026-11-12 15:14:48 → 2026-12-22 16:30:35 UTC, budget $50
+961.8 hours, 2026-11-12 15:14:48 → 2026-12-22 17:00:57 UTC, budget $50
 
 | | |
 |---|---|
@@ -35,7 +35,7 @@
 | Next Gemini Flash Model (3.9+) released by December 31, 2026? | $0.006 | 1 | 10.2% |
 | Belgium snap election called by December 31? | $0.003 | 0 | 3.5% |
 
-25815 times it pulled its orders for safety (fast move or other makers leaving).
+25875 times it pulled its orders for safety (fast move or other makers leaving).
 
 5 paper fills (price moved through our order).
 
