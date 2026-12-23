@@ -1,17 +1,17 @@
 # Sum-to-one gaps (watch only, no trades)
 
-523 scans over 774.5 hours. A gap = buying 5 shares of every outcome costs under $0.99.
+524 scans over 775.5 hours. A gap = buying 5 shares of every outcome costs under $0.99.
 
 **Different markets with a gap: 20. Of those, settling within 14 days and not open to new outcomes: 6.**
 
 | Market | Outcomes | Best cost | Profit | Days to end | Yearly | New outcomes possible | Times seen |
 |---|---|---|---|---|---|---|---|
 | Bank of England Decision in April? | 5 | $0.866 | 13.4% | 136 | 44% | yes | 9 |
-| Reserve Bank of New Zealand Decision in May? | 5 | $0.874 | 12.6% | 134 | 41% | yes | 8 |
+| Reserve Bank of New Zealand Decision in May? | 5 | $0.874 | 12.6% | 134 | 41% | yes | 9 |
 | ECB Interest Rates: April 2027 | 5 | $0.875 | 12.5% | 133 | 44% | yes | 6 |
-| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 374 | 6% | yes | 374 |
+| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 374 | 6% | yes | 376 |
 | Brazil GDP Growth in Q4 2026 (QoQ)? | 7 | $0.912 | 8.8% | 70 | 61% | yes | 3 |
-| Bank of Brazil Decision in April? | 5 | $0.923 | 7.7% | 127 | 25% | yes | 39 |
+| Bank of Brazil Decision in April? | 5 | $0.923 | 7.7% | 127 | 25% | yes | 40 |
 | Discord IPO Closing Market Cap | 8 | $0.934 | 6.6% | 378 | 7% | no | 8 |
 | Maduro Prison Time? | 5 | $0.940 | 6.0% | 392 | 6% | no | 25 |
 | Pete Buttigieg 2028 election exact outcome? | 4 | $0.940 | 6.0% | 695 | 3% | no | 50 |
