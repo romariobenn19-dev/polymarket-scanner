@@ -1,6 +1,6 @@
 # Sum-to-one gaps (watch only, no trades)
 
-624 scans over 862.8 hours. A gap = buying 5 shares of every outcome costs under $0.99.
+625 scans over 863.3 hours. A gap = buying 5 shares of every outcome costs under $0.99.
 
 **Different markets with a gap: 20. Of those, settling within 14 days and not open to new outcomes: 6.**
 
@@ -9,12 +9,12 @@
 | Bank of England Decision in April? | 5 | $0.866 | 13.4% | 136 | 44% | yes | 9 |
 | Reserve Bank of New Zealand Decision in May? | 5 | $0.874 | 12.6% | 131 | 41% | yes | 68 |
 | ECB Interest Rates: April 2027 | 5 | $0.875 | 12.5% | 133 | 44% | yes | 6 |
-| Swiss National Bank Decision in September? | 5 | $0.893 | 10.7% | 271 | 16% | yes | 105 |
-| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 370 | 6% | yes | 479 |
+| Swiss National Bank Decision in September? | 5 | $0.893 | 10.7% | 271 | 16% | yes | 106 |
+| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 370 | 6% | yes | 480 |
 | Brazil GDP Growth in Q4 2026 (QoQ)? | 7 | $0.912 | 8.8% | 68 | 61% | yes | 4 |
 | Bank of Brazil Decision in April? | 5 | $0.923 | 7.7% | 125 | 25% | yes | 54 |
 | Discord IPO Closing Market Cap | 8 | $0.934 | 6.6% | 378 | 7% | no | 8 |
-| Raphael Warnock 2028 election exact outcome? | 4 | $0.938 | 6.2% | 682 | 3% | yes | 25 |
+| Raphael Warnock 2028 election exact outcome? | 4 | $0.937 | 6.3% | 682 | 4% | yes | 26 |
 | Maduro Prison Time? | 5 | $0.940 | 6.0% | 392 | 6% | no | 25 |
 | Pete Buttigieg 2028 election exact outcome? | 4 | $0.940 | 6.0% | 695 | 3% | no | 50 |
 | South Africa Annual Inflation 2026 | 10 | $0.942 | 5.8% | 46 | 52% | no | 17 |
