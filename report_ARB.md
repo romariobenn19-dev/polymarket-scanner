@@ -1,6 +1,6 @@
 # Sum-to-one gaps (watch only, no trades)
 
-689 scans over 955.1 hours. A gap = buying 5 shares of every outcome costs under $0.99.
+690 scans over 955.6 hours. A gap = buying 5 shares of every outcome costs under $0.99.
 
 **Different markets with a gap: 20. Of those, settling within 14 days and not open to new outcomes: 7.**
 
@@ -10,7 +10,7 @@
 | Reserve Bank of New Zealand Decision in May? | 5 | $0.874 | 12.6% | 128 | 41% | yes | 69 |
 | ECB Interest Rates: April 2027 | 5 | $0.875 | 12.5% | 133 | 44% | yes | 6 |
 | Swiss National Bank Decision in September? | 5 | $0.893 | 10.7% | 270 | 16% | yes | 124 |
-| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 366 | 7% | yes | 548 |
+| World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 366 | 7% | yes | 549 |
 | Brazil GDP Growth in Q4 2026 (QoQ)? | 7 | $0.912 | 8.8% | 68 | 61% | yes | 4 |
 | Bank of Brazil Decision in April? | 5 | $0.923 | 7.7% | 120 | 25% | yes | 56 |
 | Discord IPO Closing Market Cap | 8 | $0.934 | 6.6% | 378 | 7% | no | 8 |
