@@ -1,13 +1,13 @@
 # Rewards bot: paper results
 
-876.7 hours, 2026-11-24 09:52:24 → 2026-12-30 22:32:18 UTC, budget $500
+877.2 hours, 2026-11-24 09:52:24 → 2026-12-30 23:04:40 UTC, budget $500
 
 | | |
 |---|---|
 | Rewards earned | $+37.84 |
 | Gain/loss on shares bought and sold (valued at midpoint) | $-21.22 |
 | **Net result** | **$+16.62** (+3.3%) |
-| At this rate, per day | $+0.46 |
+| At this rate, per day | $+0.45 |
 | Still holding (at midpoint) | $4.00 |
 
 ## Markets quoted
