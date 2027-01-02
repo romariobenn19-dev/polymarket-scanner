@@ -1,6 +1,6 @@
 # Sum-to-one gaps (watch only, no trades)
 
-721 scans over 1017.7 hours. A gap = buying 5 shares of every outcome costs under $0.99.
+722 scans over 1018.7 hours. A gap = buying 5 shares of every outcome costs under $0.99.
 
 **Different markets with a gap: 20. Of those, settling within 14 days and not open to new outcomes: 7.**
 
@@ -9,12 +9,12 @@
 | Bank of England Decision in April? | 5 | $0.866 | 13.4% | 118 | 44% | yes | 25 |
 | Reserve Bank of New Zealand Decision in May? | 5 | $0.874 | 12.6% | 124 | 41% | yes | 73 |
 | ECB Interest Rates: April 2027 | 5 | $0.875 | 12.5% | 133 | 44% | yes | 6 |
-| Swiss National Bank Decision in September? | 5 | $0.893 | 10.7% | 265 | 16% | yes | 132 |
+| Swiss National Bank Decision in September? | 5 | $0.893 | 10.7% | 265 | 16% | yes | 133 |
 | World Cup 2030: Location of Final | 5 | $0.899 | 10.1% | 365 | 7% | yes | 587 |
 | Brazil GDP Growth in Q4 2026 (QoQ)? | 7 | $0.912 | 8.8% | 60 | 61% | yes | 5 |
 | How many Yes votes will Feijóo get in his first investi | 10 | $0.914 | 8.6% | 90 | 44% | no | 3 |
 | Bank of Brazil Decision in April? | 5 | $0.923 | 7.7% | 120 | 25% | yes | 56 |
-| Discord IPO Closing Market Cap | 8 | $0.934 | 6.6% | 364 | 7% | no | 28 |
+| Discord IPO Closing Market Cap | 8 | $0.934 | 6.6% | 364 | 7% | no | 29 |
 | Raphael Warnock 2028 election exact outcome? | 4 | $0.937 | 6.3% | 676 | 4% | yes | 67 |
 | Ro Khanna 2028 election exact outcome? | 4 | $0.940 | 6.0% | 678 | 3% | yes | 7 |
 | Maduro Prison Time? | 5 | $0.940 | 6.0% | 392 | 6% | no | 25 |
